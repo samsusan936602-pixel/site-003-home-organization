@@ -1,0 +1,28 @@
+{
+  "siteDir": "D:\\site-factory\\sites\\site-003-home-organization\\nextjs",
+  "passed": true,
+  "checks": {
+    "color-contrast": {
+      "status": "pass",
+      "details": "all contrast ratios meet WCAG 2.1 AA (4.5:1)"
+    },
+    "font-readability": {
+      "status": "pass",
+      "details": "display + body fonts defined and loaded"
+    },
+    "spacing-consistency": {
+      "status": "pass",
+      "details": "spacing, radius, shadow, transition tokens defined"
+    },
+    "component-quality": {
+      "status": "pass",
+      "details": "all required components present with UI library"
+    },
+    "animation-quality": {
+      "status": "pass",
+      "details": "animations present with reduced-motion support"
+    }
+  },
+  "errors": [],
+  "timestamp": "2026-07-22T16:58:55.930Z"
+}

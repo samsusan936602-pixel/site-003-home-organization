@@ -1,0 +1,28 @@
+{
+  "siteDir": "D:\\site-factory\\sites\\site-003-home-organization\\nextjs",
+  "passed": true,
+  "checks": {
+    "meta-tags": {
+      "status": "pass",
+      "details": "metadata, title, description present"
+    },
+    "image-alt": {
+      "status": "pass",
+      "details": "all images have alt text"
+    },
+    "url-structure": {
+      "status": "pass",
+      "details": "all required routes present"
+    },
+    "internal-links": {
+      "status": "pass",
+      "details": "8/10 internal links"
+    },
+    "sitemap-robots": {
+      "status": "pass",
+      "details": "sitemap and robots.txt present"
+    }
+  },
+  "errors": [],
+  "timestamp": "2026-07-22T16:58:57.527Z"
+}

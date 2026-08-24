@@ -1,0 +1,40 @@
+{
+  "categories": [
+    {
+      "id": "kitchen",
+      "slug": "kitchen",
+      "name": "Kitchen & Pantry",
+      "description": "Order for everyday cooking, prep, and pantry staples."
+    },
+    {
+      "id": "bathroom",
+      "slug": "bathroom",
+      "name": "Bathroom Storage",
+      "description": "Calm counters, cabinets, and shower essentials."
+    },
+    {
+      "id": "storage",
+      "slug": "storage",
+      "name": "Baskets & Bins",
+      "description": "Flexible containers for the things that move with life."
+    },
+    {
+      "id": "office",
+      "slug": "office",
+      "name": "Office & Desk",
+      "description": "Focused storage for paperwork, cables, and supplies."
+    },
+    {
+      "id": "closet",
+      "slug": "closet",
+      "name": "Closet & Entryway",
+      "description": "A better landing place for clothes, shoes, and daily carry."
+    },
+    {
+      "id": "garage",
+      "slug": "garage",
+      "name": "Garage & Utility",
+      "description": "Practical systems for tools, cleaning, and utility zones."
+    }
+  ]
+}

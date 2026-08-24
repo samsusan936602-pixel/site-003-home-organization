@@ -1,0 +1,169 @@
+- generic [active] [ref=f16e1]:
+  - link "Skip to content" [ref=f16e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f16e3]:
+    - generic [ref=f16e4]: Planned free shipping over $50
+    - generic [ref=f16e5]:
+      - link "Organize Home, home" [ref=f16e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - navigation "Room categories" [ref=f16e7]:
+        - link "Kitchen & Pantry" [ref=f16e8] [cursor=pointer]:
+          - /url: /shop?cat=kitchen
+        - link "Bathroom Storage" [ref=f16e9] [cursor=pointer]:
+          - /url: /shop?cat=bathroom
+        - link "Baskets & Bins" [ref=f16e10] [cursor=pointer]:
+          - /url: /shop?cat=storage
+        - link "Office & Desk" [ref=f16e11] [cursor=pointer]:
+          - /url: /shop?cat=office
+        - link "Closet & Entryway" [ref=f16e12] [cursor=pointer]:
+          - /url: /shop?cat=closet
+        - link "Garage & Utility" [ref=f16e13] [cursor=pointer]:
+          - /url: /shop?cat=garage
+      - generic [ref=f16e14]:
+        - button "Search products" [ref=f16e15] [cursor=pointer]
+        - link "Account" [ref=f16e19] [cursor=pointer]:
+          - /url: /account
+        - button "Open cart with 0 items" [ref=f16e23] [cursor=pointer]
+  - main [ref=f16e27]:
+    - generic [ref=f16e28]:
+      - generic [ref=f16e29]:
+        - paragraph [ref=f16e30]: Store policy
+        - heading "Shipping and delivery" [level=1] [ref=f16e31]
+        - paragraph [ref=f16e32]: This page separates the storefront preview from the delivery promises that must be verified before Organize Home accepts real orders.
+        - paragraph [ref=f16e33]: Last reviewed July 23, 2026 · Development policy pending pre-launch legal and operational review
+      - generic [ref=f16e34]:
+        - generic [ref=f16e35]:
+          - heading "Processing and delivery estimates" [level=2] [ref=f16e36]
+          - paragraph [ref=f16e37]: No processing or delivery estimate is active in this preview. Before launch, every displayed estimate must be supported by the production fulfillment workflow and must distinguish order processing from carrier transit time.
+        - generic [ref=f16e38]:
+          - heading "Destinations and shipping fees" [level=2] [ref=f16e39]
+          - paragraph [ref=f16e40]: The interface currently shows a planned free-shipping threshold of $50. Eligible destinations, excluded regions, rate calculation, oversized-item treatment, and expedited options have not been finalized.
+        - generic [ref=f16e41]:
+          - heading "Tracking and delivery issues" [level=2] [ref=f16e42]
+          - paragraph [ref=f16e43]:
+            - text: Tracking notifications, carrier links, split-shipment handling, and the process for late or missing deliveries require a verified fulfillment provider. Damaged, incorrect, incomplete, or missing deliveries will follow the separate
+            - link "Order issues process" [ref=f16e44] [cursor=pointer]:
+              - /url: /order-issues
+            - text: .
+        - generic [ref=f16e45]:
+          - heading "Address changes and cancellation" [level=2] [ref=f16e46]
+          - paragraph [ref=f16e47]: No order-edit or cancellation cutoff is promised in the preview. The production policy must explain when an address can be corrected, when an order enters fulfillment, and what happens when a shipment can no longer be stopped.
+        - generic [ref=f16e48]:
+          - heading "Delays and customer choice" [level=2] [ref=f16e49]
+          - paragraph [ref=f16e50]: If a production order cannot ship within a promised time, the delay-notice and cancellation process must follow applicable law and provide a supported revised date rather than an unsupported estimate.
+        - generic [ref=f16e51]:
+          - heading "Taxes, duties, and risk" [level=2] [ref=f16e52]
+          - paragraph [ref=f16e53]: Sales-tax calculation, international duties, import fees, title, and risk-of-loss terms depend on the final seller, checkout, destination, and carrier arrangements. None is active or represented by this development page.
+  - contentinfo [ref=f16e54]:
+    - generic [ref=f16e55]:
+      - generic [ref=f16e56]:
+        - generic [ref=f16e57]:
+          - paragraph [ref=f16e58]: Less searching. More settling in.
+          - paragraph [ref=f16e59]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f16e60]:
+          - generic [ref=f16e61]: Email address
+          - textbox "Email address" [ref=f16e66]
+          - button "Join the edit" [ref=f16e67] [cursor=pointer]
+      - generic [ref=f16e70]:
+        - generic [ref=f16e71]:
+          - heading "Brand" [level=2] [ref=f16e72]
+          - list [ref=f16e73]:
+            - listitem [ref=f16e74]:
+              - link "Our story" [ref=f16e75] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f16e76]:
+              - link "Selection standards" [ref=f16e77] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f16e78]:
+              - link "Guides" [ref=f16e79] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f16e80]:
+          - heading "Shop" [level=2] [ref=f16e81]
+          - list [ref=f16e82]:
+            - listitem [ref=f16e83]:
+              - link "All products" [ref=f16e84] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f16e85]:
+              - link "Featured" [ref=f16e86] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f16e87]:
+              - link "Top rated" [ref=f16e88] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f16e89]:
+          - heading "Rooms" [level=2] [ref=f16e90]
+          - list [ref=f16e91]:
+            - listitem [ref=f16e92]:
+              - link "Kitchen & Pantry" [ref=f16e93] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f16e94]:
+              - link "Bathroom Storage" [ref=f16e95] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f16e96]:
+              - link "Baskets & Bins" [ref=f16e97] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f16e98]:
+              - link "Office & Desk" [ref=f16e99] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f16e100]:
+              - link "Closet & Entryway" [ref=f16e101] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f16e102]:
+              - link "Garage & Utility" [ref=f16e103] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f16e104]:
+          - heading "Help" [level=2] [ref=f16e105]
+          - list [ref=f16e106]:
+            - listitem [ref=f16e107]:
+              - link "Returns" [ref=f16e108] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f16e109]:
+              - link "Refunds" [ref=f16e110] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f16e111]:
+              - link "Shipping & delivery" [ref=f16e112] [cursor=pointer]:
+                - /url: /shipping
+            - listitem [ref=f16e113]:
+              - link "Order issues" [ref=f16e114] [cursor=pointer]:
+                - /url: /order-issues
+            - listitem [ref=f16e115]:
+              - link "Warranty" [ref=f16e116] [cursor=pointer]:
+                - /url: /warranty
+        - generic [ref=f16e117]:
+          - heading "Legal" [level=2] [ref=f16e118]
+          - list [ref=f16e119]:
+            - listitem [ref=f16e120]:
+              - link "Privacy" [ref=f16e121] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f16e122]:
+              - link "Terms" [ref=f16e123] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f16e124]:
+              - link "Accessibility" [ref=f16e125] [cursor=pointer]:
+                - /url: /accessibility
+            - listitem [ref=f16e126]:
+              - link "Review transparency" [ref=f16e127] [cursor=pointer]:
+                - /url: /review-policy
+            - listitem [ref=f16e128]:
+              - button "Cookie information" [ref=f16e129] [cursor=pointer]
+      - generic [ref=f16e130]:
+        - generic [ref=f16e131]:
+          - link "Organize Home" [ref=f16e132] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f16e133]: © 2026 Organize Home. All rights reserved.
+        - generic [ref=f16e134]:
+          - paragraph [ref=f16e135]: Planned payment methods
+          - list "Planned payment methods" [ref=f16e136]:
+            - listitem [ref=f16e137]:
+              - generic [ref=f16e140]: Visa
+            - listitem [ref=f16e141]:
+              - generic [ref=f16e144]: Mastercard
+            - listitem [ref=f16e145]:
+              - generic [ref=f16e148]: American Express
+            - listitem [ref=f16e149]:
+              - generic [ref=f16e152]: Discover
+            - listitem [ref=f16e153]:
+              - generic [ref=f16e156]: PayPal
+            - listitem [ref=f16e157]:
+              - generic [ref=f16e160]: Apple Pay
+  - alert [ref=f16e161]

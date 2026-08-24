@@ -1,0 +1,13 @@
+{
+  "currentPhase": "READY_FOR_DEPLOY",
+  "lastHeartbeat": "2026-07-22T16:58:37.915Z",
+  "phases": {
+    "PLANNING": { "status": "completed" },
+    "DESIGN_GENERATING": { "status": "completed" },
+    "DESIGN_READY": { "status": "completed" },
+    "PRODUCT_SOURCING": { "status": "completed" },
+    "BUILDING": { "status": "completed" },
+    "SELF_REVIEW": { "status": "completed" },
+    "READY_FOR_DEPLOY": { "status": "in_progress" }
+  }
+}

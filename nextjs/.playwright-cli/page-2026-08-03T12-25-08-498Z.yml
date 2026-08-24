@@ -1,0 +1,160 @@
+- generic [active] [ref=f6e1]:
+  - link "Skip to content" [ref=f6e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f6e3]:
+    - generic [ref=f6e4]: Planned free shipping over $50
+    - generic [ref=f6e5]:
+      - link "Organize Home, home" [ref=f6e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - generic [ref=f6e7]:
+        - button "Search products" [ref=f6e8] [cursor=pointer]
+        - button "Open cart with 0 items" [ref=f6e12] [cursor=pointer]
+        - button "Open menu" [ref=f6e16] [cursor=pointer]
+  - main [ref=f6e18]:
+    - generic [ref=f6e19]:
+      - generic [ref=f6e20]:
+        - paragraph [ref=f6e21]: Support
+        - heading "Contact Organize Home" [level=1] [ref=f6e22]
+        - paragraph [ref=f6e23]: Email is the current public support channel for this storefront.
+        - paragraph [ref=f6e24]: Last reviewed August 3, 2026 · Development policy pending pre-launch legal and operational review
+      - generic [ref=f6e25]:
+        - generic [ref=f6e26]:
+          - heading "Email support" [level=2] [ref=f6e27]
+          - paragraph [ref=f6e28]:
+            - link "support@ramireztrade.com" [ref=f6e29] [cursor=pointer]:
+              - /url: mailto:support@ramireztrade.com
+        - generic [ref=f6e30]:
+          - heading "Business mailing address" [level=2] [ref=f6e31]
+          - generic [ref=f6e32]:
+            - generic [ref=f6e33]: 5701 Truxtun Ave, Suite 200
+            - generic [ref=f6e34]: Bakersfield, CA 93309
+            - generic [ref=f6e35]: United States
+        - generic [ref=f6e36]:
+          - heading "Returns require instructions" [level=2] [ref=f6e37]
+          - paragraph [ref=f6e38]: Do not mail returns to the business mailing address unless support has provided written return instructions and confirmed the correct destination.
+        - generic [ref=f6e39]:
+          - heading "Storefront status" [level=2] [ref=f6e40]
+          - paragraph [ref=f6e41]: No real orders, payments, accounts, or newsletter delivery are active in this development storefront.
+  - contentinfo [ref=f6e42]:
+    - generic [ref=f6e43]:
+      - generic [ref=f6e44]:
+        - generic [ref=f6e45]:
+          - paragraph [ref=f6e46]: Less searching. More settling in.
+          - paragraph [ref=f6e47]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f6e48]:
+          - generic [ref=f6e49]: Email address
+          - textbox "Email address" [ref=f6e54]
+          - button "Join the edit" [ref=f6e55] [cursor=pointer]
+      - generic [ref=f6e58]:
+        - generic [ref=f6e59]:
+          - heading "Brand" [level=2] [ref=f6e60]
+          - list [ref=f6e61]:
+            - listitem [ref=f6e62]:
+              - link "Our story" [ref=f6e63] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f6e64]:
+              - link "Selection standards" [ref=f6e65] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f6e66]:
+              - link "Guides" [ref=f6e67] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f6e68]:
+          - heading "Shop" [level=2] [ref=f6e69]
+          - list [ref=f6e70]:
+            - listitem [ref=f6e71]:
+              - link "All products" [ref=f6e72] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f6e73]:
+              - link "Featured" [ref=f6e74] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f6e75]:
+              - link "Top rated" [ref=f6e76] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f6e77]:
+          - heading "Rooms" [level=2] [ref=f6e78]
+          - list [ref=f6e79]:
+            - listitem [ref=f6e80]:
+              - link "Kitchen & Pantry" [ref=f6e81] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f6e82]:
+              - link "Bathroom Storage" [ref=f6e83] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f6e84]:
+              - link "Baskets & Bins" [ref=f6e85] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f6e86]:
+              - link "Office & Desk" [ref=f6e87] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f6e88]:
+              - link "Closet & Entryway" [ref=f6e89] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f6e90]:
+              - link "Garage & Utility" [ref=f6e91] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f6e92]:
+          - heading "Help" [level=2] [ref=f6e93]
+          - list [ref=f6e94]:
+            - listitem [ref=f6e95]:
+              - link "Contact" [ref=f6e96] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=f6e97]:
+              - link "Returns" [ref=f6e98] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f6e99]:
+              - link "Refunds" [ref=f6e100] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f6e101]:
+              - link "Shipping & delivery" [ref=f6e102] [cursor=pointer]:
+                - /url: /shipping
+            - listitem [ref=f6e103]:
+              - link "Order issues" [ref=f6e104] [cursor=pointer]:
+                - /url: /order-issues
+            - listitem [ref=f6e105]:
+              - link "Warranty" [ref=f6e106] [cursor=pointer]:
+                - /url: /warranty
+        - generic [ref=f6e107]:
+          - heading "Legal" [level=2] [ref=f6e108]
+          - list [ref=f6e109]:
+            - listitem [ref=f6e110]:
+              - link "Privacy" [ref=f6e111] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f6e112]:
+              - link "Terms" [ref=f6e113] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f6e114]:
+              - link "Accessibility" [ref=f6e115] [cursor=pointer]:
+                - /url: /accessibility
+            - listitem [ref=f6e116]:
+              - link "Review transparency" [ref=f6e117] [cursor=pointer]:
+                - /url: /review-policy
+            - listitem [ref=f6e118]:
+              - button "Cookie information" [ref=f6e119] [cursor=pointer]
+      - generic [ref=f6e120]:
+        - generic [ref=f6e121]:
+          - link "Organize Home" [ref=f6e122] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f6e123]: Operated by RAMIREZ TRADE LLC
+          - generic [ref=f6e124]:
+            - generic [ref=f6e125]: 5701 Truxtun Ave, Suite 200
+            - generic [ref=f6e126]: Bakersfield, CA 93309
+            - generic [ref=f6e127]: United States
+          - link "support@ramireztrade.com" [ref=f6e128] [cursor=pointer]:
+            - /url: mailto:support@ramireztrade.com
+          - paragraph [ref=f6e129]: © 2026 RAMIREZ TRADE LLC. All rights reserved.
+        - generic [ref=f6e130]:
+          - paragraph [ref=f6e131]: Planned payment methods
+          - list "Planned payment methods" [ref=f6e132]:
+            - listitem [ref=f6e133]:
+              - generic [ref=f6e136]: Visa
+            - listitem [ref=f6e137]:
+              - generic [ref=f6e140]: Mastercard
+            - listitem [ref=f6e141]:
+              - generic [ref=f6e144]: American Express
+            - listitem [ref=f6e145]:
+              - generic [ref=f6e148]: Discover
+            - listitem [ref=f6e149]:
+              - generic [ref=f6e152]: PayPal
+            - listitem [ref=f6e153]:
+              - generic [ref=f6e156]: Apple Pay
+  - alert [ref=f6e157]

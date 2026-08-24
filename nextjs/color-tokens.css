@@ -1,0 +1,14 @@
+:root {
+  --paper: #faf8f5;
+  --ink: #27231f;
+  --primary: #9a5c45;
+  --primary-hover: #7d4633;
+  --accent: #5f765d;
+  --surface: #f3eee8;
+  --elevated: #fffdfc;
+  --border: #d8cec4;
+  --muted: #746d66;
+  --success: #47634a;
+  --warning: #a76b32;
+  --danger: #9a433d;
+}

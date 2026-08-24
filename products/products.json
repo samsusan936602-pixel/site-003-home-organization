@@ -1,0 +1,4847 @@
+{
+  "site": {
+    "slug": "unknown",
+    "defaultCurrency": "USD"
+  },
+  "products": [
+    {
+      "id": "ceramic-gift-message-pops",
+      "slug": "ceramic-gift-message-pops",
+      "sku": "ceramic-gift-message-pops",
+      "title": "Ceramic Gift Message Pops",
+      "description": "Ceramic Gift Message Pops",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/ceramic-gift-message-pops/main.webp",
+        "/images/products/ceramic-gift-message-pops/gallery-1.webp"
+      ],
+      "materials": [
+        "ceramic"
+      ],
+      "specs": {
+        "Source": "https://www.thesill.com",
+        "Source Type": "generic",
+        "Image Width": "1200",
+        "Image Height": "1553"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "I Dig You",
+            "Happy Birthday"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "ceramic-gift-message-pops-v1",
+          "sku": "AC-POP-IDY",
+          "title": "I Dig You",
+          "options": {
+            "Variant": "I Dig You"
+          },
+          "price": 8,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/products/the-sill_ceramic-message-pops_gallery_all_03.jpg?v=1769132200",
+            "width": 1200,
+            "height": 1553,
+            "size": 186916,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6824339064320947,
+            "blurScore": 198,
+            "aspectRatio": 0.77,
+            "imageHash": "69f46f41eb016560e0ab0914cb06e8be",
+            "passed": true
+          }
+        },
+        {
+          "id": "ceramic-gift-message-pops-v2",
+          "sku": "AC-POP-HBD",
+          "title": "Happy Birthday",
+          "options": {
+            "Variant": "Happy Birthday"
+          },
+          "price": 8,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/products/the-sill_ceramic-message-pops_gallery_all_03.jpg?v=1769132200",
+            "width": 1200,
+            "height": 1553,
+            "size": 186916,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6824339064320947,
+            "blurScore": 198,
+            "aspectRatio": 0.77,
+            "imageHash": "69f46f41eb016560e0ab0914cb06e8be",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.thesill.com",
+        "capturedAt": "2026-07-18T18:37:52.310Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "plant-of-the-month-club",
+      "slug": "plant-of-the-month-club",
+      "sku": "plant-of-the-month-club",
+      "title": "Plant Of The Month Club",
+      "description": "Plant Of The Month Club",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/plant-of-the-month-club/main.webp",
+        "/images/products/plant-of-the-month-club/gallery-1.webp",
+        "/images/products/plant-of-the-month-club/gallery-2.webp",
+        "/images/products/plant-of-the-month-club/gallery-3.webp",
+        "/images/products/plant-of-the-month-club/gallery-4.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.thesill.com",
+        "Source Type": "generic",
+        "Image Width": "1200",
+        "Image Height": "1553"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Classic / Isabella (6.25\" wide) / Bubblegum",
+            "Classic / Isabella (6.25\" wide) / White Sesame",
+            "Classic / Isabella (6.25\" wide) / Midnight",
+            "Classic / Isabella (6.25\" wide) / Mustard",
+            "Classic / Isabella (6.25\" wide) / Black",
+            "Classic / Isabella (6.25\" wide) / Rust",
+            "Classic / Isabella (6.25\" wide) / White",
+            "Classic / Isabella (6.25\" wide) / Blush",
+            "Classic / Isabella (6.25\" wide) / Lavender",
+            "Classic / Isabella (6.25\" wide) / Sage",
+            "Classic / Grant (7\" wide) / Black",
+            "Classic / Grant (7\" wide) / Cream",
+            "Classic / Hyde (7.5\" wide) / Black",
+            "Classic / Hyde (7.5\" wide) / Cream",
+            "Pet Friendly / Isabella (6.25\" wide) / Bubblegum",
+            "Pet Friendly / Isabella (6.25\" wide) / White Sesame",
+            "Pet Friendly / Isabella (6.25\" wide) / Midnight",
+            "Pet Friendly / Isabella (6.25\" wide) / Mustard",
+            "Pet Friendly / Isabella (6.25\" wide) / Black",
+            "Pet Friendly / Isabella (6.25\" wide) / Rust",
+            "Pet Friendly / Isabella (6.25\" wide) / White",
+            "Pet Friendly / Isabella (6.25\" wide) / Blush",
+            "Pet Friendly / Isabella (6.25\" wide) / Lavender",
+            "Pet Friendly / Isabella (6.25\" wide) / Sage",
+            "Pet Friendly / Grant (7\" wide) / Black",
+            "Pet Friendly / Grant (7\" wide) / Cream",
+            "Pet Friendly / Hyde (7.5\" wide) / Black",
+            "Pet Friendly / Hyde (7.5\" wide) / Cream"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "plant-of-the-month-club-v1",
+          "sku": "SUB-POTM-IS6BG",
+          "title": "Classic / Isabella (6.25\" wide) / Bubblegum",
+          "options": {
+            "Variant": "Classic / Isabella (6.25\" wide) / Bubblegum"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v2",
+          "sku": "SUB-POTM-IS6SM",
+          "title": "Classic / Isabella (6.25\" wide) / White Sesame",
+          "options": {
+            "Variant": "Classic / Isabella (6.25\" wide) / White Sesame"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v3",
+          "sku": "SUB-POTM-IS6MD",
+          "title": "Classic / Isabella (6.25\" wide) / Midnight",
+          "options": {
+            "Variant": "Classic / Isabella (6.25\" wide) / Midnight"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v4",
+          "sku": "SUB-POTM-IS6MS",
+          "title": "Classic / Isabella (6.25\" wide) / Mustard",
+          "options": {
+            "Variant": "Classic / Isabella (6.25\" wide) / Mustard"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v5",
+          "sku": "SUB-POTM-IS6BK",
+          "title": "Classic / Isabella (6.25\" wide) / Black",
+          "options": {
+            "Variant": "Classic / Isabella (6.25\" wide) / Black"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v6",
+          "sku": "SUB-POTM-IS6RS",
+          "title": "Classic / Isabella (6.25\" wide) / Rust",
+          "options": {
+            "Variant": "Classic / Isabella (6.25\" wide) / Rust"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v7",
+          "sku": "SUB-POTM-IS6WT",
+          "title": "Classic / Isabella (6.25\" wide) / White",
+          "options": {
+            "Variant": "Classic / Isabella (6.25\" wide) / White"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v8",
+          "sku": "SUB-POTM-IS6BS",
+          "title": "Classic / Isabella (6.25\" wide) / Blush",
+          "options": {
+            "Variant": "Classic / Isabella (6.25\" wide) / Blush"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v9",
+          "sku": "SUB-POTM-IS6LAV",
+          "title": "Classic / Isabella (6.25\" wide) / Lavender",
+          "options": {
+            "Variant": "Classic / Isabella (6.25\" wide) / Lavender"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v10",
+          "sku": "SUB-POTM-IS6SA",
+          "title": "Classic / Isabella (6.25\" wide) / Sage",
+          "options": {
+            "Variant": "Classic / Isabella (6.25\" wide) / Sage"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v11",
+          "sku": "SUB-POTM-GR7BK",
+          "title": "Classic / Grant (7\" wide) / Black",
+          "options": {
+            "Variant": "Classic / Grant (7\" wide) / Black"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v12",
+          "sku": "SUB-POTM-GR7CR",
+          "title": "Classic / Grant (7\" wide) / Cream",
+          "options": {
+            "Variant": "Classic / Grant (7\" wide) / Cream"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v13",
+          "sku": "SUB-POTM-HY7BK",
+          "title": "Classic / Hyde (7.5\" wide) / Black",
+          "options": {
+            "Variant": "Classic / Hyde (7.5\" wide) / Black"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v14",
+          "sku": "SUB-POTM-HY7CR",
+          "title": "Classic / Hyde (7.5\" wide) / Cream",
+          "options": {
+            "Variant": "Classic / Hyde (7.5\" wide) / Cream"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v15",
+          "sku": "SUB-POTM-PF-IS6BG",
+          "title": "Pet Friendly / Isabella (6.25\" wide) / Bubblegum",
+          "options": {
+            "Variant": "Pet Friendly / Isabella (6.25\" wide) / Bubblegum"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v16",
+          "sku": "SUB-POTM-PF-IS6SM",
+          "title": "Pet Friendly / Isabella (6.25\" wide) / White Sesame",
+          "options": {
+            "Variant": "Pet Friendly / Isabella (6.25\" wide) / White Sesame"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v17",
+          "sku": "SUB-POTM-PF-IS6MD",
+          "title": "Pet Friendly / Isabella (6.25\" wide) / Midnight",
+          "options": {
+            "Variant": "Pet Friendly / Isabella (6.25\" wide) / Midnight"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v18",
+          "sku": "SUB-POTM-PF-IS6MS",
+          "title": "Pet Friendly / Isabella (6.25\" wide) / Mustard",
+          "options": {
+            "Variant": "Pet Friendly / Isabella (6.25\" wide) / Mustard"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v19",
+          "sku": "SUB-POTM-PF-IS6BK",
+          "title": "Pet Friendly / Isabella (6.25\" wide) / Black",
+          "options": {
+            "Variant": "Pet Friendly / Isabella (6.25\" wide) / Black"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v20",
+          "sku": "SUB-POTM-PF-IS6RS",
+          "title": "Pet Friendly / Isabella (6.25\" wide) / Rust",
+          "options": {
+            "Variant": "Pet Friendly / Isabella (6.25\" wide) / Rust"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v21",
+          "sku": "SUB-POTM-PF-IS6WT",
+          "title": "Pet Friendly / Isabella (6.25\" wide) / White",
+          "options": {
+            "Variant": "Pet Friendly / Isabella (6.25\" wide) / White"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v22",
+          "sku": "SUB-POTM-PF-IS6BS",
+          "title": "Pet Friendly / Isabella (6.25\" wide) / Blush",
+          "options": {
+            "Variant": "Pet Friendly / Isabella (6.25\" wide) / Blush"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v23",
+          "sku": "SUB-POTM-PF-IS6LAV",
+          "title": "Pet Friendly / Isabella (6.25\" wide) / Lavender",
+          "options": {
+            "Variant": "Pet Friendly / Isabella (6.25\" wide) / Lavender"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v24",
+          "sku": "SUB-POTM-PF-IS6SA",
+          "title": "Pet Friendly / Isabella (6.25\" wide) / Sage",
+          "options": {
+            "Variant": "Pet Friendly / Isabella (6.25\" wide) / Sage"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v25",
+          "sku": "SUB-POTM-PF-GR7BK",
+          "title": "Pet Friendly / Grant (7\" wide) / Black",
+          "options": {
+            "Variant": "Pet Friendly / Grant (7\" wide) / Black"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v26",
+          "sku": "SUB-POTM-PF-GR7CR",
+          "title": "Pet Friendly / Grant (7\" wide) / Cream",
+          "options": {
+            "Variant": "Pet Friendly / Grant (7\" wide) / Cream"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v27",
+          "sku": "SUB-POTM-PF-HY7BK",
+          "title": "Pet Friendly / Hyde (7.5\" wide) / Black",
+          "options": {
+            "Variant": "Pet Friendly / Hyde (7.5\" wide) / Black"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        },
+        {
+          "id": "plant-of-the-month-club-v28",
+          "sku": "SUB-POTM-PF-HY7CR",
+          "title": "Pet Friendly / Hyde (7.5\" wide) / Cream",
+          "options": {
+            "Variant": "Pet Friendly / Hyde (7.5\" wide) / Cream"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/small-subscriptions_gift-card.jpg?v=1755879517",
+            "width": 1200,
+            "height": 1553,
+            "size": 422982,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.49262820475231045,
+            "blurScore": 691,
+            "aspectRatio": 0.77,
+            "imageHash": "67aedc4aaae713e33f2a53c54906a38c",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.thesill.com",
+        "capturedAt": "2026-07-18T18:37:52.311Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "virtual-plant-appointment",
+      "slug": "virtual-plant-appointment",
+      "sku": "virtual-plant-appointment",
+      "title": "Virtual Plant Appointment",
+      "description": "Virtual Plant Appointment",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/virtual-plant-appointment/main.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.thesill.com",
+        "Source Type": "generic",
+        "Image Width": "1200",
+        "Image Height": "1553"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "15 minutes (on us!)",
+            "30 minutes"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "virtual-plant-appointment-v1",
+          "sku": "MS-VPC-15m",
+          "title": "15 minutes (on us!)",
+          "options": {
+            "Variant": "15 minutes (on us!)"
+          },
+          "price": 0,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/products/the-sill_virtual-plant-appointment_featured.jpg?v=1771520653",
+            "width": 1200,
+            "height": 1553,
+            "size": 390225,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.674703048684965,
+            "blurScore": 897,
+            "aspectRatio": 0.77,
+            "imageHash": "67ed4e1d39b610d11025bd58a4f657e0",
+            "passed": true
+          }
+        },
+        {
+          "id": "virtual-plant-appointment-v2",
+          "sku": "MS-VPC-30m",
+          "title": "30 minutes",
+          "options": {
+            "Variant": "30 minutes"
+          },
+          "price": 19,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/products/the-sill_virtual-plant-appointment_featured.jpg?v=1771520653",
+            "width": 1200,
+            "height": 1553,
+            "size": 390225,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.674703048684965,
+            "blurScore": 897,
+            "aspectRatio": 0.77,
+            "imageHash": "67ed4e1d39b610d11025bd58a4f657e0",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.thesill.com",
+        "capturedAt": "2026-07-18T18:37:52.312Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "passion-fruit-vine",
+      "slug": "passion-fruit-vine",
+      "sku": "passion-fruit-vine",
+      "title": "Passion Fruit Vine",
+      "description": "Passion Fruit Vine",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/passion-fruit-vine/main.webp",
+        "/images/products/passion-fruit-vine/gallery-1.webp",
+        "/images/products/passion-fruit-vine/gallery-2.webp",
+        "/images/products/passion-fruit-vine/gallery-3.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.thesill.com",
+        "Source Type": "generic",
+        "Image Width": "1200",
+        "Image Height": "1553"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "3 Gallon / Mexia (13\" wide) / Cream",
+            "3 Gallon / Mexia (13\" wide) / Black",
+            "3 Gallon / Mexia (13\" wide) / Cement Grey",
+            "3 Gallon / Grow Pot / Plastic",
+            "3 Gallon / Agnes (9.75\" wide) / Cream",
+            "3 Gallon / Agnes (9.75\" wide) / Black",
+            "3 Gallon / Agnes (9.75\" wide) / Cement Grey"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "passion-fruit-vine-v1",
+          "sku": "BN-EDB-TRO-PAS-NA-3G-ME12CRD",
+          "title": "3 Gallon / Mexia (13\" wide) / Cream",
+          "options": {
+            "Variant": "3 Gallon / Mexia (13\" wide) / Cream"
+          },
+          "price": 249,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_Large-Passion-Fruit-_3-Gallon__Large-Mexia-Cream_Variant.jpg?v=1756418197",
+            "width": 1200,
+            "height": 1553,
+            "size": 394221,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6636001947639444,
+            "blurScore": 1157,
+            "aspectRatio": 0.77,
+            "imageHash": "9001d42b628e6b828069f8ff6d882477",
+            "passed": true
+          }
+        },
+        {
+          "id": "passion-fruit-vine-v2",
+          "sku": "BN-EDB-TRO-PAS-NA-3G-ME12BKD",
+          "title": "3 Gallon / Mexia (13\" wide) / Black",
+          "options": {
+            "Variant": "3 Gallon / Mexia (13\" wide) / Black"
+          },
+          "price": 249,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_Large-Passion-Fruit-_3-Gallon__Large-Mexia-Cream_Variant.jpg?v=1756418197",
+            "width": 1200,
+            "height": 1553,
+            "size": 394221,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6636001947639444,
+            "blurScore": 1157,
+            "aspectRatio": 0.77,
+            "imageHash": "9001d42b628e6b828069f8ff6d882477",
+            "passed": true
+          }
+        },
+        {
+          "id": "passion-fruit-vine-v3",
+          "sku": "BN-EDB-TRO-PAS-NA-3G-ME12CGD",
+          "title": "3 Gallon / Mexia (13\" wide) / Cement Grey",
+          "options": {
+            "Variant": "3 Gallon / Mexia (13\" wide) / Cement Grey"
+          },
+          "price": 249,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_Large-Passion-Fruit-_3-Gallon__Large-Mexia-Cream_Variant.jpg?v=1756418197",
+            "width": 1200,
+            "height": 1553,
+            "size": 394221,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6636001947639444,
+            "blurScore": 1157,
+            "aspectRatio": 0.77,
+            "imageHash": "9001d42b628e6b828069f8ff6d882477",
+            "passed": true
+          }
+        },
+        {
+          "id": "passion-fruit-vine-v4",
+          "sku": "EDB-TRO-PAS-NA-3G",
+          "title": "3 Gallon / Grow Pot / Plastic",
+          "options": {
+            "Variant": "3 Gallon / Grow Pot / Plastic"
+          },
+          "price": 159,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_Large-Passion-Fruit-_3-Gallon__Large-Mexia-Cream_Variant.jpg?v=1756418197",
+            "width": 1200,
+            "height": 1553,
+            "size": 394221,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6636001947639444,
+            "blurScore": 1157,
+            "aspectRatio": 0.77,
+            "imageHash": "9001d42b628e6b828069f8ff6d882477",
+            "passed": true
+          }
+        },
+        {
+          "id": "passion-fruit-vine-v5",
+          "sku": "BN-EDB-TRO-PAS-NA-3G-AG10CRD",
+          "title": "3 Gallon / Agnes (9.75\" wide) / Cream",
+          "options": {
+            "Variant": "3 Gallon / Agnes (9.75\" wide) / Cream"
+          },
+          "price": 229,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_Large-Passion-Fruit-_3-Gallon__Large-Mexia-Cream_Variant.jpg?v=1756418197",
+            "width": 1200,
+            "height": 1553,
+            "size": 394221,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6636001947639444,
+            "blurScore": 1157,
+            "aspectRatio": 0.77,
+            "imageHash": "9001d42b628e6b828069f8ff6d882477",
+            "passed": true
+          }
+        },
+        {
+          "id": "passion-fruit-vine-v6",
+          "sku": "BN-EDB-TRO-PAS-NA-3G-AG10BKD",
+          "title": "3 Gallon / Agnes (9.75\" wide) / Black",
+          "options": {
+            "Variant": "3 Gallon / Agnes (9.75\" wide) / Black"
+          },
+          "price": 229,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_Large-Passion-Fruit-_3-Gallon__Large-Mexia-Cream_Variant.jpg?v=1756418197",
+            "width": 1200,
+            "height": 1553,
+            "size": 394221,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6636001947639444,
+            "blurScore": 1157,
+            "aspectRatio": 0.77,
+            "imageHash": "9001d42b628e6b828069f8ff6d882477",
+            "passed": true
+          }
+        },
+        {
+          "id": "passion-fruit-vine-v7",
+          "sku": "BN-EDB-TRO-PAS-NA-3G-AG10CGD",
+          "title": "3 Gallon / Agnes (9.75\" wide) / Cement Grey",
+          "options": {
+            "Variant": "3 Gallon / Agnes (9.75\" wide) / Cement Grey"
+          },
+          "price": 229,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_Large-Passion-Fruit-_3-Gallon__Large-Mexia-Cream_Variant.jpg?v=1756418197",
+            "width": 1200,
+            "height": 1553,
+            "size": 394221,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6636001947639444,
+            "blurScore": 1157,
+            "aspectRatio": 0.77,
+            "imageHash": "9001d42b628e6b828069f8ff6d882477",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.thesill.com",
+        "capturedAt": "2026-07-18T18:37:52.312Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "fiddle-leaf-fig",
+      "slug": "fiddle-leaf-fig",
+      "sku": "fiddle-leaf-fig",
+      "title": "Fiddle Leaf Fig",
+      "description": "Fiddle Leaf Fig",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/fiddle-leaf-fig/main.webp",
+        "/images/products/fiddle-leaf-fig/gallery-1.webp",
+        "/images/products/fiddle-leaf-fig/gallery-2.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.thesill.com",
+        "Source Type": "generic",
+        "Image Width": "1200",
+        "Image Height": "1553"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Extra Large (4' to 5' tall) / Mexia (13\" wide) / Cement Grey",
+            "Extra Large (4' to 5' tall) / Mexia (13\" wide) / Black",
+            "Extra Large (4' to 5' tall) / Mexia (13\" wide) / Cream",
+            "Extra Large (4' to 5' tall) / Grow Pot / Plastic",
+            "Extra Large (5' to 6' tall) / Mexia (13\" wide) / Cement Grey",
+            "Extra Large (5' to 6' tall) / Mexia (13\" wide) / Black",
+            "Extra Large (5' to 6' tall) / Mexia (13\" wide) / Cream",
+            "Extra Large (5' to 6' tall) / Grow Pot / Plastic",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Black",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Rust",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Mustard",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Blush",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Top Half Dusty Rose",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Sea Glass",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Almond",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Chocolate",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Dusty Rose",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Top Half Black",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Top Half Mustard",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / White Sesame",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / White",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Top Half White",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Antique Teal",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Midnight",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Rose Gold",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Bubblegum",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Lavender",
+            "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Sage",
+            "Medium (7\" to 12\" tall) / Grow Pot (6\" wide) / Plastic",
+            "Medium (7\" to 12\" tall) / Hyde (7.5\" wide) / Black",
+            "Medium (7\" to 12\" tall) / Hyde (7.5\" wide) / Cream",
+            "Medium (7\" to 12\" tall) / Grant (7\" wide) / Black",
+            "Giant (7' to 8' tall) / Grow Pot / Plastic",
+            "Giant (7' to 8' tall) / Revival (17\" wide) / Black",
+            "Giant (7' to 8' tall) / Revival (17\" wide) / Forest Green",
+            "Giant (7' to 8' tall) / Revival (17\" wide) / Mustard",
+            "Giant (7' to 8' tall) / Revival (17\" wide) / White"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "fiddle-leaf-fig-v1",
+          "sku": "BN-IND-HOU-FID-45-5G-ME12CGD",
+          "title": "Extra Large (4' to 5' tall) / Mexia (13\" wide) / Cement Grey",
+          "options": {
+            "Variant": "Extra Large (4' to 5' tall) / Mexia (13\" wide) / Cement Grey"
+          },
+          "price": 299,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v2",
+          "sku": "BN-IND-HOU-FID-45-5G-ME12BKD",
+          "title": "Extra Large (4' to 5' tall) / Mexia (13\" wide) / Black",
+          "options": {
+            "Variant": "Extra Large (4' to 5' tall) / Mexia (13\" wide) / Black"
+          },
+          "price": 299,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v3",
+          "sku": "BN-IND-HOU-FID-45-5G-ME12CRD",
+          "title": "Extra Large (4' to 5' tall) / Mexia (13\" wide) / Cream",
+          "options": {
+            "Variant": "Extra Large (4' to 5' tall) / Mexia (13\" wide) / Cream"
+          },
+          "price": 299,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v4",
+          "sku": "IND-HOU-FID-45-5G",
+          "title": "Extra Large (4' to 5' tall) / Grow Pot / Plastic",
+          "options": {
+            "Variant": "Extra Large (4' to 5' tall) / Grow Pot / Plastic"
+          },
+          "price": 179,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v5",
+          "sku": "PL-FIC-FLT-12-ME12CGD",
+          "title": "Extra Large (5' to 6' tall) / Mexia (13\" wide) / Cement Grey",
+          "options": {
+            "Variant": "Extra Large (5' to 6' tall) / Mexia (13\" wide) / Cement Grey"
+          },
+          "price": 249,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v6",
+          "sku": "PL-FIC-FLT-12-ME12BKD",
+          "title": "Extra Large (5' to 6' tall) / Mexia (13\" wide) / Black",
+          "options": {
+            "Variant": "Extra Large (5' to 6' tall) / Mexia (13\" wide) / Black"
+          },
+          "price": 299,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v7",
+          "sku": "PL-FIC-FLT-12-ME12CRD",
+          "title": "Extra Large (5' to 6' tall) / Mexia (13\" wide) / Cream",
+          "options": {
+            "Variant": "Extra Large (5' to 6' tall) / Mexia (13\" wide) / Cream"
+          },
+          "price": 299,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v8",
+          "sku": "IND-HOU-FID-56-5G",
+          "title": "Extra Large (5' to 6' tall) / Grow Pot / Plastic",
+          "options": {
+            "Variant": "Extra Large (5' to 6' tall) / Grow Pot / Plastic"
+          },
+          "price": 199,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v9",
+          "sku": "BN-FIC-FLL-6-IS6BK",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Black",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Black"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v10",
+          "sku": "BN-FIC-FLL-6-IS6RS",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Rust",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Rust"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v11",
+          "sku": "BN-FIC-FLL-6-IS6MS",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Mustard",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Mustard"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v12",
+          "sku": "BN-FIC-FLL-6-IS6BS",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Blush",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Blush"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v13",
+          "sku": "BN-FIC-FLL-6-IS6HDR",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Top Half Dusty Rose",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Top Half Dusty Rose"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v14",
+          "sku": "BN-FIC-FLL-6-IS6SG",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Sea Glass",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Sea Glass"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v15",
+          "sku": "BN-FIC-FLL-6-IS6AL",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Almond",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Almond"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v16",
+          "sku": "BN-FIC-FLL-6-IS6CH",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Chocolate",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Chocolate"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v17",
+          "sku": "BN-FIC-FLL-6-IS6DR",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Dusty Rose",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Dusty Rose"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v18",
+          "sku": "BN-FIC-FLL-6-IS6HBK",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Top Half Black",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Top Half Black"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v19",
+          "sku": "BN-FIC-FLL-6-IS6HMS",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Top Half Mustard",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Top Half Mustard"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v20",
+          "sku": "BN-FIC-FLL-6-IS6SM",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / White Sesame",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / White Sesame"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v21",
+          "sku": "BN-FIC-FLL-6-IS6WT",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / White",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / White"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v22",
+          "sku": "BN-FIC-FLL-6-IS6HWT",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Top Half White",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Top Half White"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v23",
+          "sku": "BN-FIC-FLL-6-IS6AT",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Antique Teal",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Antique Teal"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v24",
+          "sku": "BN-FIC-FLL-6-IS6MD",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Midnight",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Midnight"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v25",
+          "sku": "BN-FIC-FLL-6-IS6RG",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Rose Gold",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Rose Gold"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v26",
+          "sku": "BN-FIC-FLL-6-IS6BG",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Bubblegum",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Bubblegum"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v27",
+          "sku": "BN-FIC-FLL-6-IS6LAV",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Lavender",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Lavender"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v28",
+          "sku": "BN-FIC-FLL-6-IS6SA",
+          "title": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Sage",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Isabella (6.25\" wide) / Sage"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v29",
+          "sku": "PL-FIC-FLL-6",
+          "title": "Medium (7\" to 12\" tall) / Grow Pot (6\" wide) / Plastic",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Grow Pot (6\" wide) / Plastic"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v30",
+          "sku": "BN-FIC-FLL-6-HY7BK",
+          "title": "Medium (7\" to 12\" tall) / Hyde (7.5\" wide) / Black",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Hyde (7.5\" wide) / Black"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v31",
+          "sku": "BN-FIC-FLL-6-HY7CR",
+          "title": "Medium (7\" to 12\" tall) / Hyde (7.5\" wide) / Cream",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Hyde (7.5\" wide) / Cream"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v32",
+          "sku": "BN-FIC-FLL-6-GR7BK",
+          "title": "Medium (7\" to 12\" tall) / Grant (7\" wide) / Black",
+          "options": {
+            "Variant": "Medium (7\" to 12\" tall) / Grant (7\" wide) / Black"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v33",
+          "sku": "IND-HOU-FID-78-7G",
+          "title": "Giant (7' to 8' tall) / Grow Pot / Plastic",
+          "options": {
+            "Variant": "Giant (7' to 8' tall) / Grow Pot / Plastic"
+          },
+          "price": 499,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v34",
+          "sku": "BN-IND-HOU-FID-78-7G-RE17BK-SC",
+          "title": "Giant (7' to 8' tall) / Revival (17\" wide) / Black",
+          "options": {
+            "Variant": "Giant (7' to 8' tall) / Revival (17\" wide) / Black"
+          },
+          "price": 799,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v35",
+          "sku": "BN-IND-HOU-FID-78-7G-RE17FG-SC",
+          "title": "Giant (7' to 8' tall) / Revival (17\" wide) / Forest Green",
+          "options": {
+            "Variant": "Giant (7' to 8' tall) / Revival (17\" wide) / Forest Green"
+          },
+          "price": 799,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v36",
+          "sku": "BN-IND-HOU-FID-78-7G-RE17MS-SC",
+          "title": "Giant (7' to 8' tall) / Revival (17\" wide) / Mustard",
+          "options": {
+            "Variant": "Giant (7' to 8' tall) / Revival (17\" wide) / Mustard"
+          },
+          "price": 799,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        },
+        {
+          "id": "fiddle-leaf-fig-v37",
+          "sku": "BN-IND-HOU-FID-78-7G-RE17WT-SC",
+          "title": "Giant (7' to 8' tall) / Revival (17\" wide) / White",
+          "options": {
+            "Variant": "Giant (7' to 8' tall) / Revival (17\" wide) / White"
+          },
+          "price": 799,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/the-sill_fiddle-leaf-fig_Gallery.jpg?v=1773768298",
+            "width": 1200,
+            "height": 1553,
+            "size": 418952,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.5473043204732072,
+            "blurScore": 208,
+            "aspectRatio": 0.77,
+            "imageHash": "f902983253e8dcaa13396535453dfbdb",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.thesill.com",
+        "capturedAt": "2026-07-18T18:37:52.313Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "bird-of-paradise",
+      "slug": "bird-of-paradise",
+      "sku": "bird-of-paradise",
+      "title": "Bird of Paradise",
+      "description": "Bird of Paradise",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/bird-of-paradise/main.webp",
+        "/images/products/bird-of-paradise/gallery-1.webp",
+        "/images/products/bird-of-paradise/gallery-2.webp",
+        "/images/products/bird-of-paradise/gallery-3.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.thesill.com",
+        "Source Type": "generic",
+        "Image Width": "1200",
+        "Image Height": "1553"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "Extra Large (5' to 6' tall) / Mexia / Cream",
+            "Extra Large (5' to 6' tall) / Mexia / Cement Grey",
+            "Extra Large (5' to 6' tall) / Mexia / Black",
+            "Extra Large (5' to 6' tall) / Grow Pot / Plastic",
+            "Large (2' to 3' tall) / Mexia (13\" wide) / Cream",
+            "Large (2' to 3' tall) / Mexia (13\" wide) / Cement Grey",
+            "Large (2' to 3' tall) / Mexia (13\" wide) / Black",
+            "Large (2' to 3' tall) / Pallas with Dark Bamboo Stand (12\" wide) / Cream",
+            "Large (2' to 3' tall) / Pallas with Dark Bamboo Stand (12\" wide) / Cement Grey",
+            "Large (2' to 3' tall) / Pallas with Dark Bamboo Stand (12\" wide) / Black",
+            "Large (2' to 3' tall) / Pallas with Light Bamboo Stand (12\" wide) / Cream",
+            "Large (2' to 3' tall) / Pallas with Light Bamboo Stand (12\" wide) / Cement Grey",
+            "Large (2' to 3' tall) / Pallas with Light Bamboo Stand (12\" wide) / Black",
+            "Large (2' to 3' tall) / Pallas (12\" wide) / Cream",
+            "Large (2' to 3' tall) / Pallas (12\" wide) / Cement Grey",
+            "Large (2' to 3' tall) / Pallas (12\" wide) / Black",
+            "Large (2' to 3' tall) / Agnes with Dark Bamboo Stand (10\" wide) / Cream",
+            "Large (2' to 3' tall) / Agnes with Dark Bamboo Stand (10\" wide) / Cement Grey",
+            "Large (2' to 3' tall) / Agnes with Dark Bamboo Stand (10\" wide) / Black",
+            "Large (2' to 3' tall) / Agnes with Light Bamboo Stand (10\" wide) / Cream",
+            "Large (2' to 3' tall) / Agnes with Light Bamboo Stand (10\" wide) / Cement Grey",
+            "Large (2' to 3' tall) / Agnes with Light Bamboo Stand (10\" wide) / Black",
+            "Large (2' to 3' tall) / Agnes (10\" wide) / Cream",
+            "Large (2' to 3' tall) / Agnes (10\" wide) / Cement Grey",
+            "Large (2' to 3' tall) / Agnes (10\" wide) / Black",
+            "Large (2' to 3' tall) / Grow Pot (9.25\" wide) / Plastic",
+            "Giant (7'+ tall) / Grow Pot / Plastic",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Black",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Midnight",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Mustard",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Top Half Mustard",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Blush",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Bubblegum",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Dusty Rose",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Top Half Dusty Rose",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Sea Glass",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Antique Teal",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Rust",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Top Half White",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Almond",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Top Half Black",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / White",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Sesame",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Chocolate",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Rose Gold",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Lavender",
+            "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Sage",
+            "Medium (12\" to 20\" tall) / Grant (7\" wide) / Black",
+            "Medium (12\" to 20\" tall) / Hyde (7.5\" wide) / Black",
+            "Medium (12\" to 20\" tall) / Grow Pot (6\" wide) / Plastic",
+            "Medium (12\" to 20\" tall) / Hyde (7.5\" wide) / Cream",
+            "Extra Large (5' to 6' tall) / Mexia / Sand",
+            "Large (2' to 3' tall) / Agnes (10\" wide) / Sand",
+            "Large (2' to 3' tall) / Mexia (13\" wide) / Sand",
+            "Large (2' to 3' tall) / Pallas (12\" wide) / Sand",
+            "Large (2' to 3' tall) / Agnes with Light Bamboo Stand (10\" wide) / Sand",
+            "Large (2' to 3' tall) / Agnes with Dark Bamboo Stand (10\" wide) / Sand",
+            "Large (2' to 3' tall) / Pallas with Light Bamboo Stand (12\" wide) / Sand",
+            "Large (2' to 3' tall) / Pallas with Dark Bamboo Stand (12\" wide) / Sand"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "bird-of-paradise-v1",
+          "sku": "BN-BOP-12-ME12CRD",
+          "title": "Extra Large (5' to 6' tall) / Mexia / Cream",
+          "options": {
+            "Variant": "Extra Large (5' to 6' tall) / Mexia / Cream"
+          },
+          "price": 429,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v2",
+          "sku": "BN-BOP-12-ME12CGD",
+          "title": "Extra Large (5' to 6' tall) / Mexia / Cement Grey",
+          "options": {
+            "Variant": "Extra Large (5' to 6' tall) / Mexia / Cement Grey"
+          },
+          "price": 429,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v3",
+          "sku": "BN-BOP-12-ME12BKD",
+          "title": "Extra Large (5' to 6' tall) / Mexia / Black",
+          "options": {
+            "Variant": "Extra Large (5' to 6' tall) / Mexia / Black"
+          },
+          "price": 429,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v4",
+          "sku": "PL-BOP-12",
+          "title": "Extra Large (5' to 6' tall) / Grow Pot / Plastic",
+          "options": {
+            "Variant": "Extra Large (5' to 6' tall) / Grow Pot / Plastic"
+          },
+          "price": 329,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v5",
+          "sku": "BN-BOP-10-ME12CRD",
+          "title": "Large (2' to 3' tall) / Mexia (13\" wide) / Cream",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Mexia (13\" wide) / Cream"
+          },
+          "price": 229,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v6",
+          "sku": "BN-BOP-10-ME12CGD",
+          "title": "Large (2' to 3' tall) / Mexia (13\" wide) / Cement Grey",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Mexia (13\" wide) / Cement Grey"
+          },
+          "price": 229,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v7",
+          "sku": "BN-BOP-10-ME12BKD",
+          "title": "Large (2' to 3' tall) / Mexia (13\" wide) / Black",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Mexia (13\" wide) / Black"
+          },
+          "price": 229,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v8",
+          "sku": "BN-BOP-10-PA10SCR-DKBAM-ADJ",
+          "title": "Large (2' to 3' tall) / Pallas with Dark Bamboo Stand (12\" wide) / Cream",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Pallas with Dark Bamboo Stand (12\" wide) / Cream"
+          },
+          "price": 249,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v9",
+          "sku": "BN-BOP-10-PA10CG-DKBAM-ADJ",
+          "title": "Large (2' to 3' tall) / Pallas with Dark Bamboo Stand (12\" wide) / Cement Grey",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Pallas with Dark Bamboo Stand (12\" wide) / Cement Grey"
+          },
+          "price": 249,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v10",
+          "sku": "BN-BOP-10-PA10SBK-DKBAM-ADJ",
+          "title": "Large (2' to 3' tall) / Pallas with Dark Bamboo Stand (12\" wide) / Black",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Pallas with Dark Bamboo Stand (12\" wide) / Black"
+          },
+          "price": 249,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v11",
+          "sku": "BN-BOP-10-PA10SCR-BAM-ADJ",
+          "title": "Large (2' to 3' tall) / Pallas with Light Bamboo Stand (12\" wide) / Cream",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Pallas with Light Bamboo Stand (12\" wide) / Cream"
+          },
+          "price": 249,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v12",
+          "sku": "BN-BOP-10-PA10CG-BAM-ADJ",
+          "title": "Large (2' to 3' tall) / Pallas with Light Bamboo Stand (12\" wide) / Cement Grey",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Pallas with Light Bamboo Stand (12\" wide) / Cement Grey"
+          },
+          "price": 249,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v13",
+          "sku": "BN-BOP-10-PA10SBK-BAM-ADJ",
+          "title": "Large (2' to 3' tall) / Pallas with Light Bamboo Stand (12\" wide) / Black",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Pallas with Light Bamboo Stand (12\" wide) / Black"
+          },
+          "price": 249,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v14",
+          "sku": "BN-BOP-10-PA10SCR",
+          "title": "Large (2' to 3' tall) / Pallas (12\" wide) / Cream",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Pallas (12\" wide) / Cream"
+          },
+          "price": 229,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v15",
+          "sku": "BN-BOP-10-PA10CG",
+          "title": "Large (2' to 3' tall) / Pallas (12\" wide) / Cement Grey",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Pallas (12\" wide) / Cement Grey"
+          },
+          "price": 229,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v16",
+          "sku": "BN-BOP-10-PA10SBK",
+          "title": "Large (2' to 3' tall) / Pallas (12\" wide) / Black",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Pallas (12\" wide) / Black"
+          },
+          "price": 229,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v17",
+          "sku": "BN-BOP-10-AG10CRD-DKBAM-ADJ",
+          "title": "Large (2' to 3' tall) / Agnes with Dark Bamboo Stand (10\" wide) / Cream",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Agnes with Dark Bamboo Stand (10\" wide) / Cream"
+          },
+          "price": 189,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v18",
+          "sku": "BN-BOP-10-AG10CGD-DKBAM-ADJ",
+          "title": "Large (2' to 3' tall) / Agnes with Dark Bamboo Stand (10\" wide) / Cement Grey",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Agnes with Dark Bamboo Stand (10\" wide) / Cement Grey"
+          },
+          "price": 189,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v19",
+          "sku": "BN-BOP-10-AG10BKD-DKBAM-ADJ",
+          "title": "Large (2' to 3' tall) / Agnes with Dark Bamboo Stand (10\" wide) / Black",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Agnes with Dark Bamboo Stand (10\" wide) / Black"
+          },
+          "price": 189,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v20",
+          "sku": "BN-BOP-10-AG10CRD-BAM-ADJ",
+          "title": "Large (2' to 3' tall) / Agnes with Light Bamboo Stand (10\" wide) / Cream",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Agnes with Light Bamboo Stand (10\" wide) / Cream"
+          },
+          "price": 189,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v21",
+          "sku": "BN-BOP-10-AG10CGD-BAM-ADJ",
+          "title": "Large (2' to 3' tall) / Agnes with Light Bamboo Stand (10\" wide) / Cement Grey",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Agnes with Light Bamboo Stand (10\" wide) / Cement Grey"
+          },
+          "price": 189,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v22",
+          "sku": "BN-BOP-10-AG10BKD-BAM-ADJ",
+          "title": "Large (2' to 3' tall) / Agnes with Light Bamboo Stand (10\" wide) / Black",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Agnes with Light Bamboo Stand (10\" wide) / Black"
+          },
+          "price": 189,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v23",
+          "sku": "BN-BOP-10-AG10CRD",
+          "title": "Large (2' to 3' tall) / Agnes (10\" wide) / Cream",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Agnes (10\" wide) / Cream"
+          },
+          "price": 169,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v24",
+          "sku": "BN-BOP-10-AG10CGD",
+          "title": "Large (2' to 3' tall) / Agnes (10\" wide) / Cement Grey",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Agnes (10\" wide) / Cement Grey"
+          },
+          "price": 169,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v25",
+          "sku": "BN-BOP-10-AG10BKD",
+          "title": "Large (2' to 3' tall) / Agnes (10\" wide) / Black",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Agnes (10\" wide) / Black"
+          },
+          "price": 169,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v26",
+          "sku": "PL-BOP-10",
+          "title": "Large (2' to 3' tall) / Grow Pot (9.25\" wide) / Plastic",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Grow Pot (9.25\" wide) / Plastic"
+          },
+          "price": 109,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v27",
+          "sku": "bird-of-paradise",
+          "title": "Giant (7'+ tall) / Grow Pot / Plastic",
+          "options": {
+            "Variant": "Giant (7'+ tall) / Grow Pot / Plastic"
+          },
+          "price": 159,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v28",
+          "sku": "BN-BOP-6-IS6BK",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Black",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Black"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v29",
+          "sku": "BN-BOP-6-IS6MD",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Midnight",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Midnight"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v30",
+          "sku": "BN-BOP-6-IS6MS",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Mustard",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Mustard"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v31",
+          "sku": "BN-BOP-6-IS6HMS",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Top Half Mustard",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Top Half Mustard"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v32",
+          "sku": "BN-BOP-6-IS6BS",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Blush",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Blush"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v33",
+          "sku": "BN-BOP-6-IS6BG",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Bubblegum",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Bubblegum"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v34",
+          "sku": "BN-BOP-6-IS6DR",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Dusty Rose",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Dusty Rose"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v35",
+          "sku": "BN-BOP-6-IS6HDR",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Top Half Dusty Rose",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Top Half Dusty Rose"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v36",
+          "sku": "BN-BOP-6-IS6SG",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Sea Glass",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Sea Glass"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v37",
+          "sku": "BN-BOP-6-IS6AT",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Antique Teal",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Antique Teal"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v38",
+          "sku": "BN-BOP-6-IS6RS",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Rust",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Rust"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v39",
+          "sku": "BN-BOP-6-IS6HWT",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Top Half White",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Top Half White"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v40",
+          "sku": "BN-BOP-6-IS6AL",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Almond",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Almond"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v41",
+          "sku": "BN-BOP-6-IS6HBK",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Top Half Black",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Top Half Black"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v42",
+          "sku": "BN-BOP-6-IS6WT",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / White",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / White"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v43",
+          "sku": "BN-BOP-6-IS6SM",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Sesame",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Sesame"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v44",
+          "sku": "BN-BOP-6-IS6CH",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Chocolate",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Chocolate"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v45",
+          "sku": "BN-BOP-6-IS6RG",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Rose Gold",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Rose Gold"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v46",
+          "sku": "BN-BOP-6-IS6LAV",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Lavender",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Lavender"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v47",
+          "sku": "BN-BOP-6-IS6SA",
+          "title": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Sage",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Isabella (6.25\" wide) / Sage"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v48",
+          "sku": "BN-BOP-6-GR7BK",
+          "title": "Medium (12\" to 20\" tall) / Grant (7\" wide) / Black",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Grant (7\" wide) / Black"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v49",
+          "sku": "BN-BOP-6-HY7BK",
+          "title": "Medium (12\" to 20\" tall) / Hyde (7.5\" wide) / Black",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Hyde (7.5\" wide) / Black"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v50",
+          "sku": "PL-BOP-6",
+          "title": "Medium (12\" to 20\" tall) / Grow Pot (6\" wide) / Plastic",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Grow Pot (6\" wide) / Plastic"
+          },
+          "price": 69,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v51",
+          "sku": "BN-BOP-6-HY7CR",
+          "title": "Medium (12\" to 20\" tall) / Hyde (7.5\" wide) / Cream",
+          "options": {
+            "Variant": "Medium (12\" to 20\" tall) / Hyde (7.5\" wide) / Cream"
+          },
+          "price": 89,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v52",
+          "sku": "BN-BOP-12-ME12SAN",
+          "title": "Extra Large (5' to 6' tall) / Mexia / Sand",
+          "options": {
+            "Variant": "Extra Large (5' to 6' tall) / Mexia / Sand"
+          },
+          "price": 429,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v53",
+          "sku": "BN-BOP-10-AG10SAN",
+          "title": "Large (2' to 3' tall) / Agnes (10\" wide) / Sand",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Agnes (10\" wide) / Sand"
+          },
+          "price": 169,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v54",
+          "sku": "BN-BOP-10-ME12SAN",
+          "title": "Large (2' to 3' tall) / Mexia (13\" wide) / Sand",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Mexia (13\" wide) / Sand"
+          },
+          "price": 229,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v55",
+          "sku": "BN-BOP-10-PA10SAN",
+          "title": "Large (2' to 3' tall) / Pallas (12\" wide) / Sand",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Pallas (12\" wide) / Sand"
+          },
+          "price": 229,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v56",
+          "sku": "BN-BOP-10-AG10SAN-BAM-ADJ",
+          "title": "Large (2' to 3' tall) / Agnes with Light Bamboo Stand (10\" wide) / Sand",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Agnes with Light Bamboo Stand (10\" wide) / Sand"
+          },
+          "price": 189,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v57",
+          "sku": "BN-BOP-10-AG10SAN-DKBAM-ADJ",
+          "title": "Large (2' to 3' tall) / Agnes with Dark Bamboo Stand (10\" wide) / Sand",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Agnes with Dark Bamboo Stand (10\" wide) / Sand"
+          },
+          "price": 189,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v58",
+          "sku": "BN-BOP-10-PA10SAN-BAM-ADJ",
+          "title": "Large (2' to 3' tall) / Pallas with Light Bamboo Stand (12\" wide) / Sand",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Pallas with Light Bamboo Stand (12\" wide) / Sand"
+          },
+          "price": 249,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        },
+        {
+          "id": "bird-of-paradise-v59",
+          "sku": "BN-BOP-10-PA10SAN-DKBAM-ADJ",
+          "title": "Large (2' to 3' tall) / Pallas with Dark Bamboo Stand (12\" wide) / Sand",
+          "options": {
+            "Variant": "Large (2' to 3' tall) / Pallas with Dark Bamboo Stand (12\" wide) / Sand"
+          },
+          "price": 249,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/The_Sill_Shoot_5_053_1.jpg?v=1772824166",
+            "width": 1200,
+            "height": 1553,
+            "size": 213605,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6405575507356633,
+            "blurScore": 395,
+            "aspectRatio": 0.77,
+            "imageHash": "452b095f3f160c62f1f7c400dd476eae",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.thesill.com",
+        "capturedAt": "2026-07-18T18:37:52.314Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "digital-gift-card",
+      "slug": "digital-gift-card",
+      "sku": "digital-gift-card",
+      "title": "Digital Gift Card",
+      "description": "Digital Gift Card",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/digital-gift-card/main.webp",
+        "/images/products/digital-gift-card/gallery-1.webp",
+        "/images/products/digital-gift-card/gallery-2.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.thesill.com",
+        "Source Type": "generic",
+        "Image Width": "1200",
+        "Image Height": "1553"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "$50",
+            "$75",
+            "$100",
+            "$150",
+            "$200",
+            "$250",
+            "$300",
+            "$400",
+            "$500"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "digital-gift-card-v1",
+          "sku": "digital-gift-card",
+          "title": "$50",
+          "options": {
+            "Variant": "$50"
+          },
+          "price": 50,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/digital-gift-card.jpg?v=1771957808",
+            "width": 1200,
+            "height": 1553,
+            "size": 69124,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.8220544325530532,
+            "blurScore": 110,
+            "aspectRatio": 0.77,
+            "imageHash": "94415f3e31f2a5388186847e897fc5b8",
+            "passed": true
+          }
+        },
+        {
+          "id": "digital-gift-card-v2",
+          "sku": "digital-gift-card",
+          "title": "$75",
+          "options": {
+            "Variant": "$75"
+          },
+          "price": 75,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/digital-gift-card.jpg?v=1771957808",
+            "width": 1200,
+            "height": 1553,
+            "size": 69124,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.8220544325530532,
+            "blurScore": 110,
+            "aspectRatio": 0.77,
+            "imageHash": "94415f3e31f2a5388186847e897fc5b8",
+            "passed": true
+          }
+        },
+        {
+          "id": "digital-gift-card-v3",
+          "sku": "digital-gift-card",
+          "title": "$100",
+          "options": {
+            "Variant": "$100"
+          },
+          "price": 100,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/digital-gift-card.jpg?v=1771957808",
+            "width": 1200,
+            "height": 1553,
+            "size": 69124,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.8220544325530532,
+            "blurScore": 110,
+            "aspectRatio": 0.77,
+            "imageHash": "94415f3e31f2a5388186847e897fc5b8",
+            "passed": true
+          }
+        },
+        {
+          "id": "digital-gift-card-v4",
+          "sku": "digital-gift-card",
+          "title": "$150",
+          "options": {
+            "Variant": "$150"
+          },
+          "price": 150,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/digital-gift-card.jpg?v=1771957808",
+            "width": 1200,
+            "height": 1553,
+            "size": 69124,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.8220544325530532,
+            "blurScore": 110,
+            "aspectRatio": 0.77,
+            "imageHash": "94415f3e31f2a5388186847e897fc5b8",
+            "passed": true
+          }
+        },
+        {
+          "id": "digital-gift-card-v5",
+          "sku": "digital-gift-card",
+          "title": "$200",
+          "options": {
+            "Variant": "$200"
+          },
+          "price": 200,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/digital-gift-card.jpg?v=1771957808",
+            "width": 1200,
+            "height": 1553,
+            "size": 69124,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.8220544325530532,
+            "blurScore": 110,
+            "aspectRatio": 0.77,
+            "imageHash": "94415f3e31f2a5388186847e897fc5b8",
+            "passed": true
+          }
+        },
+        {
+          "id": "digital-gift-card-v6",
+          "sku": "digital-gift-card",
+          "title": "$250",
+          "options": {
+            "Variant": "$250"
+          },
+          "price": 250,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/digital-gift-card.jpg?v=1771957808",
+            "width": 1200,
+            "height": 1553,
+            "size": 69124,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.8220544325530532,
+            "blurScore": 110,
+            "aspectRatio": 0.77,
+            "imageHash": "94415f3e31f2a5388186847e897fc5b8",
+            "passed": true
+          }
+        },
+        {
+          "id": "digital-gift-card-v7",
+          "sku": "digital-gift-card",
+          "title": "$300",
+          "options": {
+            "Variant": "$300"
+          },
+          "price": 300,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/digital-gift-card.jpg?v=1771957808",
+            "width": 1200,
+            "height": 1553,
+            "size": 69124,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.8220544325530532,
+            "blurScore": 110,
+            "aspectRatio": 0.77,
+            "imageHash": "94415f3e31f2a5388186847e897fc5b8",
+            "passed": true
+          }
+        },
+        {
+          "id": "digital-gift-card-v8",
+          "sku": "digital-gift-card",
+          "title": "$400",
+          "options": {
+            "Variant": "$400"
+          },
+          "price": 400,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/digital-gift-card.jpg?v=1771957808",
+            "width": 1200,
+            "height": 1553,
+            "size": 69124,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.8220544325530532,
+            "blurScore": 110,
+            "aspectRatio": 0.77,
+            "imageHash": "94415f3e31f2a5388186847e897fc5b8",
+            "passed": true
+          }
+        },
+        {
+          "id": "digital-gift-card-v9",
+          "sku": "digital-gift-card",
+          "title": "$500",
+          "options": {
+            "Variant": "$500"
+          },
+          "price": 500,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0150/6262/files/digital-gift-card.jpg?v=1771957808",
+            "width": 1200,
+            "height": 1553,
+            "size": 69124,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.8220544325530532,
+            "blurScore": 110,
+            "aspectRatio": 0.77,
+            "imageHash": "94415f3e31f2a5388186847e897fc5b8",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.thesill.com",
+        "capturedAt": "2026-07-18T18:37:52.314Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "2",
+      "slug": "2",
+      "sku": "2",
+      "title": "이동식 화분 받침대 2단 타워",
+      "description": "이동식 화분 받침대 2단 타워",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/2/main.webp",
+        "/images/products/2/gallery-1.webp",
+        "/images/products/2/gallery-2.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.yamazakihome.com",
+        "Source Type": "generic",
+        "Image Width": "1500",
+        "Image Height": "1500"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "화이트",
+            "블랙"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "2-v1",
+          "sku": "4366",
+          "title": "화이트",
+          "options": {
+            "Variant": "화이트"
+          },
+          "price": 7000,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0906/1751/2216/files/4366-2.jpg?v=1757673586",
+            "width": 1500,
+            "height": 1500,
+            "size": 180983,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6484050054916479,
+            "blurScore": 341,
+            "aspectRatio": 1,
+            "imageHash": "5523c7af5df223013c491ecb3954b07a",
+            "passed": true
+          }
+        },
+        {
+          "id": "2-v2",
+          "sku": "4367",
+          "title": "블랙",
+          "options": {
+            "Variant": "블랙"
+          },
+          "price": 7000,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0906/1751/2216/files/4366-2.jpg?v=1757673586",
+            "width": 1500,
+            "height": 1500,
+            "size": 180983,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6484050054916479,
+            "blurScore": 341,
+            "aspectRatio": 1,
+            "imageHash": "5523c7af5df223013c491ecb3954b07a",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.yamazakihome.com",
+        "capturedAt": "2026-07-18T18:39:06.967Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "",
+      "slug": "",
+      "sku": "",
+      "title": "접이식 실내 빨래 건조대 타워",
+      "description": "접이식 실내 빨래 건조대 타워",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products//main.webp",
+        "/images/products//gallery-1.webp",
+        "/images/products//gallery-2.webp",
+        "/images/products//gallery-3.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.yamazakihome.com",
+        "Source Type": "generic",
+        "Image Width": "1500",
+        "Image Height": "1500"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "화이트",
+            "블랙"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "-v1",
+          "sku": "6619",
+          "title": "화이트",
+          "options": {
+            "Variant": "화이트"
+          },
+          "price": 11000,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0906/1751/2216/files/6619-2.jpg?v=1757672385",
+            "width": 1500,
+            "height": 1500,
+            "size": 266413,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.6445565314456265,
+            "blurScore": 900,
+            "aspectRatio": 1,
+            "imageHash": "2e66336c7acb064e9b0040a25f445f48",
+            "passed": true
+          }
+        },
+        {
+          "id": "-v2",
+          "sku": "6620",
+          "title": "블랙",
+          "options": {
+            "Variant": "블랙"
+          },
+          "price": 11000,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0906/1751/2216/files/6619-2.jpg?v=1757672385",
+            "width": 1500,
+            "height": 1500,
+            "size": 266413,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.6445565314456265,
+            "blurScore": 900,
+            "aspectRatio": 1,
+            "imageHash": "2e66336c7acb064e9b0040a25f445f48",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.yamazakihome.com",
+        "capturedAt": "2026-07-18T18:39:06.968Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "",
+      "slug": "",
+      "sku": "",
+      "title": "도어형 조미료 보관대 타워",
+      "description": "도어형 조미료 보관대 타워",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products//main.webp",
+        "/images/products//gallery-1.webp",
+        "/images/products//gallery-2.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.yamazakihome.com",
+        "Source Type": "generic",
+        "Image Width": "1500",
+        "Image Height": "1500"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "화이트",
+            "블랙"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "-v1",
+          "sku": "2009",
+          "title": "화이트",
+          "options": {
+            "Variant": "화이트"
+          },
+          "price": 10000,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0906/1751/2216/files/2009-2.jpg?v=1757673943",
+            "width": 1500,
+            "height": 1500,
+            "size": 125473,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6565701892949525,
+            "blurScore": 191,
+            "aspectRatio": 1,
+            "imageHash": "a248b1f33196f35a18bff1663688bcfe",
+            "passed": true
+          }
+        },
+        {
+          "id": "-v2",
+          "sku": "2010",
+          "title": "블랙",
+          "options": {
+            "Variant": "블랙"
+          },
+          "price": 10000,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0906/1751/2216/files/2009-2.jpg?v=1757673943",
+            "width": 1500,
+            "height": 1500,
+            "size": 125473,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6565701892949525,
+            "blurScore": 191,
+            "aspectRatio": 1,
+            "imageHash": "a248b1f33196f35a18bff1663688bcfe",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.yamazakihome.com",
+        "capturedAt": "2026-07-18T18:39:06.968Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "w45",
+      "slug": "w45",
+      "sku": "w45",
+      "title": "주방가전 하부 서랍 ＆ 슬라이드 테이블 W45 타워",
+      "description": "주방가전 하부 서랍 ＆ 슬라이드 테이블 W45 타워",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products/w45/main.webp",
+        "/images/products/w45/gallery-1.webp",
+        "/images/products/w45/gallery-2.webp",
+        "/images/products/w45/gallery-3.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.yamazakihome.com",
+        "Source Type": "generic",
+        "Image Width": "1500",
+        "Image Height": "1500"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "화이트",
+            "블랙"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "w45-v1",
+          "sku": "2007",
+          "title": "화이트",
+          "options": {
+            "Variant": "화이트"
+          },
+          "price": 11500,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0906/1751/2216/files/2007-2.jpg?v=1757673927",
+            "width": 1500,
+            "height": 1500,
+            "size": 110384,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6223796316735057,
+            "blurScore": 244,
+            "aspectRatio": 1,
+            "imageHash": "d62d9d941eb8d26749d85b4411e6af8b",
+            "passed": true
+          }
+        },
+        {
+          "id": "w45-v2",
+          "sku": "2008",
+          "title": "블랙",
+          "options": {
+            "Variant": "블랙"
+          },
+          "price": 11500,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0906/1751/2216/files/2007-2.jpg?v=1757673927",
+            "width": 1500,
+            "height": 1500,
+            "size": 110384,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": false,
+            "subjectScore": 0.6223796316735057,
+            "blurScore": 244,
+            "aspectRatio": 1,
+            "imageHash": "d62d9d941eb8d26749d85b4411e6af8b",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.yamazakihome.com",
+        "capturedAt": "2026-07-18T18:39:06.972Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "",
+      "slug": "",
+      "sku": "",
+      "title": "수세미 홀더 & 싱크대 수납 스탠드 타워",
+      "description": "수세미 홀더 & 싱크대 수납 스탠드 타워",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products//main.webp",
+        "/images/products//gallery-1.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.yamazakihome.com",
+        "Source Type": "generic",
+        "Image Width": "1500",
+        "Image Height": "1500"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "화이트",
+            "블랙"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "-v1",
+          "sku": "4993",
+          "title": "화이트",
+          "options": {
+            "Variant": "화이트"
+          },
+          "price": 2700,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0906/1751/2216/files/4993-2.jpg?v=1757668739",
+            "width": 1500,
+            "height": 1500,
+            "size": 181786,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.6483315575891592,
+            "blurScore": 759,
+            "aspectRatio": 1,
+            "imageHash": "d86ded136f941313adaa0164347a1500",
+            "passed": true
+          }
+        },
+        {
+          "id": "-v2",
+          "sku": "4994",
+          "title": "블랙",
+          "options": {
+            "Variant": "블랙"
+          },
+          "price": 2700,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0906/1751/2216/files/4993-2.jpg?v=1757668739",
+            "width": 1500,
+            "height": 1500,
+            "size": 181786,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.6483315575891592,
+            "blurScore": 759,
+            "aspectRatio": 1,
+            "imageHash": "d86ded136f941313adaa0164347a1500",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.yamazakihome.com",
+        "capturedAt": "2026-07-18T18:39:06.973Z",
+        "status": "temporary-source"
+      }
+    },
+    {
+      "id": "",
+      "slug": "",
+      "sku": "",
+      "title": "마그넷 핸들형 실리콘 브러쉬 타워",
+      "description": "마그넷 핸들형 실리콘 브러쉬 타워",
+      "price": 0,
+      "currency": "USD",
+      "images": [
+        "/images/products//main.webp",
+        "/images/products//gallery-1.webp"
+      ],
+      "materials": [],
+      "specs": {
+        "Source": "https://www.yamazakihome.com",
+        "Source Type": "generic",
+        "Image Width": "1500",
+        "Image Height": "1500"
+      },
+      "options": [
+        {
+          "name": "Variant",
+          "values": [
+            "화이트",
+            "블랙"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "-v1",
+          "sku": "1885",
+          "title": "화이트",
+          "options": {
+            "Variant": "화이트"
+          },
+          "price": 1500,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0906/1751/2216/files/1885-2.jpg?v=1757675473",
+            "width": 1500,
+            "height": 1500,
+            "size": 154567,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.6122408715830876,
+            "blurScore": 232,
+            "aspectRatio": 1,
+            "imageHash": "5a04a959e44c1b4882577ae33a6ae5e4",
+            "passed": true
+          }
+        },
+        {
+          "id": "-v2",
+          "sku": "1886",
+          "title": "블랙",
+          "options": {
+            "Variant": "블랙"
+          },
+          "price": 1500,
+          "available": true,
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0906/1751/2216/files/1885-2.jpg?v=1757675473",
+            "width": 1500,
+            "height": 1500,
+            "size": 154567,
+            "format": "jpeg",
+            "watermarkHint": false,
+            "brandOverlayHint": false,
+            "promoHint": false,
+            "genericHint": false,
+            "backgroundClean": true,
+            "subjectScore": 0.6122408715830876,
+            "blurScore": 232,
+            "aspectRatio": 1,
+            "imageHash": "5a04a959e44c1b4882577ae33a6ae5e4",
+            "passed": true
+          }
+        }
+      ],
+      "featured": false,
+      "source": {
+        "url": "https://www.yamazakihome.com",
+        "capturedAt": "2026-07-18T18:39:06.974Z",
+        "status": "temporary-source"
+      }
+    }
+  ]
+}

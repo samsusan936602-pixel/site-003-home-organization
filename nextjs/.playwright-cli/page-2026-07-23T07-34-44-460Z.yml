@@ -1,0 +1,153 @@
+- generic [active] [ref=f12e1]:
+  - link "Skip to content" [ref=f12e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f12e3]:
+    - generic [ref=f12e4]: Planned free shipping over $50
+    - generic [ref=f12e5]:
+      - link "Organize Home, home" [ref=f12e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - navigation "Room categories" [ref=f12e7]:
+        - link "Kitchen & Pantry" [ref=f12e8] [cursor=pointer]:
+          - /url: /shop?cat=kitchen
+        - link "Bathroom Storage" [ref=f12e9] [cursor=pointer]:
+          - /url: /shop?cat=bathroom
+        - link "Baskets & Bins" [ref=f12e10] [cursor=pointer]:
+          - /url: /shop?cat=storage
+        - link "Office & Desk" [ref=f12e11] [cursor=pointer]:
+          - /url: /shop?cat=office
+        - link "Closet & Entryway" [ref=f12e12] [cursor=pointer]:
+          - /url: /shop?cat=closet
+        - link "Garage & Utility" [ref=f12e13] [cursor=pointer]:
+          - /url: /shop?cat=garage
+      - generic [ref=f12e14]:
+        - button "Search products" [ref=f12e15] [cursor=pointer]
+        - link "Account" [ref=f12e19] [cursor=pointer]:
+          - /url: /account
+        - button "Open cart with 0 items" [ref=f12e23] [cursor=pointer]
+  - main [ref=f12e27]:
+    - generic [ref=f12e28]:
+      - generic [ref=f12e29]:
+        - paragraph [ref=f12e30]: Store policy
+        - heading "Privacy policy" [level=1] [ref=f12e31]
+        - paragraph [ref=f12e32]: This development storefront minimizes data collection and does not yet accept real account registrations, orders, newsletter subscriptions, or payments.
+        - paragraph [ref=f12e33]: Last reviewed July 23, 2026 · Development policy pending pre-launch legal and operational review
+      - generic [ref=f12e34]:
+        - generic [ref=f12e35]:
+          - heading "Information entered in demos" [level=2] [ref=f12e36]
+          - paragraph [ref=f12e37]: The Account and Checkout pages are interface prototypes. Their forms do not send credentials, shipping details, or payment details to a server. Do not enter sensitive information during development testing.
+        - generic [ref=f12e38]:
+          - heading "Browser storage" [level=2] [ref=f12e39]
+          - paragraph [ref=f12e40]: The cookie notice stores a preference in local browser storage so it does not appear on every visit. The cart holds product selections in application memory. Clearing site data removes the saved preference.
+        - generic [ref=f12e41]:
+          - heading "Optional analytics" [level=2] [ref=f12e42]
+          - paragraph [ref=f12e43]: Optional analytics and advertising profiles are not active in this preview. If analytics are connected before launch, the consent controls and this policy must be updated to identify the provider, purpose, retention, and available choices.
+        - generic [ref=f12e44]:
+          - heading "Server requests" [level=2] [ref=f12e45]
+          - paragraph [ref=f12e46]: The storefront requests product and category data from its own API routes. Normal infrastructure logs may record technical request information when the site is hosted; the production host and retention policy will be reviewed before launch.
+        - generic [ref=f12e47]:
+          - heading "Your choices" [level=2] [ref=f12e48]
+          - paragraph [ref=f12e49]: You can clear site data in your browser to remove the saved preference. A production privacy contact and rights-request process will be added only after verified company details are supplied.
+  - contentinfo [ref=f12e50]:
+    - generic [ref=f12e51]:
+      - generic [ref=f12e52]:
+        - generic [ref=f12e53]:
+          - paragraph [ref=f12e54]: Less searching. More settling in.
+          - paragraph [ref=f12e55]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f12e56]:
+          - generic [ref=f12e57]: Email address
+          - textbox "Email address" [ref=f12e62]
+          - button "Join the edit" [ref=f12e63] [cursor=pointer]
+      - generic [ref=f12e66]:
+        - generic [ref=f12e67]:
+          - heading "Brand" [level=2] [ref=f12e68]
+          - list [ref=f12e69]:
+            - listitem [ref=f12e70]:
+              - link "Our story" [ref=f12e71] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f12e72]:
+              - link "Selection standards" [ref=f12e73] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f12e74]:
+              - link "Guides" [ref=f12e75] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f12e76]:
+          - heading "Shop" [level=2] [ref=f12e77]
+          - list [ref=f12e78]:
+            - listitem [ref=f12e79]:
+              - link "All products" [ref=f12e80] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f12e81]:
+              - link "Featured" [ref=f12e82] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f12e83]:
+              - link "Top rated" [ref=f12e84] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f12e85]:
+          - heading "Rooms" [level=2] [ref=f12e86]
+          - list [ref=f12e87]:
+            - listitem [ref=f12e88]:
+              - link "Kitchen & Pantry" [ref=f12e89] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f12e90]:
+              - link "Bathroom Storage" [ref=f12e91] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f12e92]:
+              - link "Baskets & Bins" [ref=f12e93] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f12e94]:
+              - link "Office & Desk" [ref=f12e95] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f12e96]:
+              - link "Closet & Entryway" [ref=f12e97] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f12e98]:
+              - link "Garage & Utility" [ref=f12e99] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f12e100]:
+          - heading "Help" [level=2] [ref=f12e101]
+          - list [ref=f12e102]:
+            - listitem [ref=f12e103]:
+              - link "Returns" [ref=f12e104] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f12e105]:
+              - link "Refunds" [ref=f12e106] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f12e107]:
+              - link "Shipping" [ref=f12e108] [cursor=pointer]:
+                - /url: /terms#shipping
+            - listitem [ref=f12e109]:
+              - link "Your cart" [ref=f12e110] [cursor=pointer]:
+                - /url: /cart
+        - generic [ref=f12e111]:
+          - heading "Legal" [level=2] [ref=f12e112]
+          - list [ref=f12e113]:
+            - listitem [ref=f12e114]:
+              - link "Privacy" [ref=f12e115] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f12e116]:
+              - link "Terms" [ref=f12e117] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f12e118]:
+              - button "Cookie choices" [ref=f12e119] [cursor=pointer]
+      - generic [ref=f12e120]:
+        - generic [ref=f12e121]:
+          - link "Organize Home" [ref=f12e122] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f12e123]: © 2026 Organize Home. All rights reserved.
+        - generic [ref=f12e124]:
+          - paragraph [ref=f12e125]: Planned payment methods
+          - list "Planned payment methods" [ref=f12e126]:
+            - listitem [ref=f12e127]:
+              - generic [ref=f12e130]: Visa
+            - listitem [ref=f12e131]:
+              - generic [ref=f12e134]: Mastercard
+            - listitem [ref=f12e135]:
+              - generic [ref=f12e138]: American Express
+            - listitem [ref=f12e139]:
+              - generic [ref=f12e142]: Discover
+            - listitem [ref=f12e143]:
+              - generic [ref=f12e146]: PayPal
+            - listitem [ref=f12e147]:
+              - generic [ref=f12e150]: Apple Pay
+  - alert [ref=f12e151]

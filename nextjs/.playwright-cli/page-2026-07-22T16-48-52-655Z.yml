@@ -1,0 +1,173 @@
+- generic [active] [ref=f6e1]:
+  - link "Skip to content" [ref=f6e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f6e3]:
+    - generic [ref=f6e4]: Free shipping over $50
+    - generic [ref=f6e5]:
+      - link "Organize Home, home" [ref=f6e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - generic [ref=f6e7]:
+        - button "Search products" [ref=f6e8] [cursor=pointer]
+        - button "Open cart with 0 items" [ref=f6e12] [cursor=pointer]
+        - button "Open menu" [ref=f6e16] [cursor=pointer]
+  - main [ref=f6e18]:
+    - generic [ref=f6e19]:
+      - navigation "Breadcrumb" [ref=f6e20]:
+        - link "Home" [ref=f6e21] [cursor=pointer]:
+          - /url: /
+        - text: /
+        - link "Kitchen & Pantry" [ref=f6e22] [cursor=pointer]:
+          - /url: /shop?cat=kitchen
+        - text: /
+        - generic [ref=f6e23]: MagicTrack™ Spice Turntable
+      - generic [ref=f6e24]:
+        - generic [ref=f6e25]:
+          - generic [ref=f6e26]:
+            - button "View image 1 of MagicTrack™ Spice Turntable" [pressed] [ref=f6e27] [cursor=pointer]
+            - button "View image 2 of MagicTrack™ Spice Turntable" [ref=f6e28] [cursor=pointer]
+            - button "View image 3 of MagicTrack™ Spice Turntable" [ref=f6e29] [cursor=pointer]
+            - button "View image 4 of MagicTrack™ Spice Turntable" [ref=f6e30] [cursor=pointer]
+            - button "View image 5 of MagicTrack™ Spice Turntable" [ref=f6e31] [cursor=pointer]
+            - button "View image 6 of MagicTrack™ Spice Turntable" [ref=f6e32] [cursor=pointer]
+            - button "View image 7 of MagicTrack™ Spice Turntable" [ref=f6e33] [cursor=pointer]
+            - button "View image 8 of MagicTrack™ Spice Turntable" [ref=f6e34] [cursor=pointer]
+          - generic [ref=f6e35]:
+            - img "MagicTrack™ Spice Turntable, view 1" [ref=f6e36]
+            - generic [ref=f6e37]: 1 / 8
+        - generic [ref=f6e38]:
+          - paragraph [ref=f6e39]: Kitchen & Pantry
+          - heading "MagicTrack™ Spice Turntable" [level=1] [ref=f6e40]
+          - paragraph [ref=f6e42]: $29.99
+          - paragraph [ref=f6e43]: MagicTrack Spice Turntable adds some spinning magic to your cabinets. Forget circles! Four corners maximize precious space to store 24 spice bottles on two tiers. A patent-pending design rotates the tray forward and around so you can easily access spices while cooking. With a rectangle turntable, your spice cabinet stays organized (and fun). Holds 24 spice bottles on rectangle turntable to maximize cabinet space Patent-pending MagicTrack design spins forward for easy access Two tiers provide full view of spice bottle labels with hidden bin underneath Smoothly rotates 360° on stainless steel ball bearings and non-slip feet Measures 10.2" D x 12.5" W x 3.6" H; no tools or installation required; made with high-quality, recycled plastic in speckled white color
+          - generic [ref=f6e44]:
+            - generic [ref=f6e45]:
+              - button "Decrease quantity" [ref=f6e46] [cursor=pointer]
+              - generic [ref=f6e48]: "1"
+              - button "Increase quantity" [ref=f6e49] [cursor=pointer]
+            - button "Add to cart" [ref=f6e51] [cursor=pointer]
+          - generic [ref=f6e52]:
+            - generic [ref=f6e53]: Shipping options, costs, and delivery estimates are confirmed by the retailer for the selected variant and destination at checkout.
+            - generic [ref=f6e60]: Return eligibility and deadlines follow the retailer policy displayed for this product at the time of purchase.
+            - generic [ref=f6e65]: Secure checkout interface
+      - generic [ref=f6e70]:
+        - generic [ref=f6e71]:
+          - heading "Why it made the catalog" [level=2] [ref=f6e72]
+          - paragraph [ref=f6e73]: MagicTrack Spice Turntable adds some spinning magic to your cabinets. Forget circles! Four corners maximize precious space to store 24 spice bottles on two tiers. A patent-pending design rotates the tray forward and around so you can easily access spices while cooking. With a rectangle turntable, your spice cabinet stays organized (and fun). Holds 24 spice bottles on rectangle turntable to maximize cabinet space Patent-pending MagicTrack design spins forward for easy access Two tiers provide full view of spice bottle labels with hidden bin underneath Smoothly rotates 360° on stainless steel ball bearings and non-slip feet Measures 10.2" D x 12.5" W x 3.6" H; no tools or installation required; made with high-quality, recycled plastic in speckled white color
+          - list [ref=f6e74]:
+            - listitem [ref=f6e75]: Kitchen & Pantry
+            - listitem [ref=f6e78]: Organization
+        - generic [ref=f6e81]:
+          - heading "Product details" [level=2] [ref=f6e82]
+          - generic [ref=f6e83]:
+            - generic [ref=f6e84]:
+              - term [ref=f6e85]: Brand
+              - definition [ref=f6e86]: YouCopia
+            - generic [ref=f6e87]:
+              - term [ref=f6e88]: Product type
+              - definition [ref=f6e89]: Home organization
+            - generic [ref=f6e90]:
+              - term [ref=f6e91]: Materials
+              - definition [ref=f6e92]: Steel, Plastic
+      - generic [ref=f6e94]:
+        - heading "Customer reviews" [level=2] [ref=f6e95]
+        - paragraph [ref=f6e96]: No traceable review is published for this product yet.
+  - contentinfo [ref=f6e97]:
+    - generic [ref=f6e98]:
+      - generic [ref=f6e99]:
+        - generic [ref=f6e100]:
+          - paragraph [ref=f6e101]: Less searching. More settling in.
+          - paragraph [ref=f6e102]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f6e103]:
+          - generic [ref=f6e104]: Email address
+          - textbox "Email address" [ref=f6e109]
+          - button "Join the edit" [ref=f6e110] [cursor=pointer]
+      - generic [ref=f6e113]:
+        - generic [ref=f6e114]:
+          - heading "Brand" [level=2] [ref=f6e115]
+          - list [ref=f6e116]:
+            - listitem [ref=f6e117]:
+              - link "Our story" [ref=f6e118] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f6e119]:
+              - link "Selection standards" [ref=f6e120] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f6e121]:
+              - link "Guides" [ref=f6e122] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f6e123]:
+          - heading "Shop" [level=2] [ref=f6e124]
+          - list [ref=f6e125]:
+            - listitem [ref=f6e126]:
+              - link "All products" [ref=f6e127] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f6e128]:
+              - link "Featured" [ref=f6e129] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f6e130]:
+              - link "Top rated" [ref=f6e131] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f6e132]:
+          - heading "Rooms" [level=2] [ref=f6e133]
+          - list [ref=f6e134]:
+            - listitem [ref=f6e135]:
+              - link "Kitchen & Pantry" [ref=f6e136] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f6e137]:
+              - link "Bathroom Storage" [ref=f6e138] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f6e139]:
+              - link "Baskets & Bins" [ref=f6e140] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f6e141]:
+              - link "Office & Desk" [ref=f6e142] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f6e143]:
+              - link "Closet & Entryway" [ref=f6e144] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f6e145]:
+              - link "Garage & Utility" [ref=f6e146] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f6e147]:
+          - heading "Help" [level=2] [ref=f6e148]
+          - list [ref=f6e149]:
+            - listitem [ref=f6e150]:
+              - link "Returns" [ref=f6e151] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f6e152]:
+              - link "Refunds" [ref=f6e153] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f6e154]:
+              - link "Shipping" [ref=f6e155] [cursor=pointer]:
+                - /url: /terms#shipping
+            - listitem [ref=f6e156]:
+              - link "Your cart" [ref=f6e157] [cursor=pointer]:
+                - /url: /cart
+        - generic [ref=f6e158]:
+          - heading "Legal" [level=2] [ref=f6e159]
+          - list [ref=f6e160]:
+            - listitem [ref=f6e161]:
+              - link "Privacy" [ref=f6e162] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f6e163]:
+              - link "Terms" [ref=f6e164] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f6e165]:
+              - button "Cookie choices" [ref=f6e166] [cursor=pointer]
+      - generic [ref=f6e167]:
+        - generic [ref=f6e168]:
+          - link "Organize Home" [ref=f6e169] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f6e170]: © 2026 Organize Home. All rights reserved.
+        - generic "Accepted payment methods" [ref=f6e171]:
+          - img "Visa" [ref=f6e172]
+          - img "Mastercard" [ref=f6e175]
+          - img "American Express" [ref=f6e179]:
+            - generic [ref=f6e182]: AMEX
+          - img "Discover" [ref=f6e183]:
+            - generic [ref=f6e185]: DISC
+            - generic [ref=f6e187]: VER
+          - img "PayPal" [ref=f6e188]
+          - img "Apple Pay" [ref=f6e192]:
+            - generic [ref=f6e195]: Pay
+  - alert [ref=f6e196]

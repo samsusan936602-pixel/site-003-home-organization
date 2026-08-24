@@ -1,0 +1,175 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]: Planned free shipping over $50
+    - generic [ref=f1e5]:
+      - link "Organize Home, home" [ref=f1e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - navigation "Room categories" [ref=f1e7]:
+        - link "Kitchen & Pantry" [ref=f1e8] [cursor=pointer]:
+          - /url: /shop?cat=kitchen
+        - link "Bathroom Storage" [ref=f1e9] [cursor=pointer]:
+          - /url: /shop?cat=bathroom
+        - link "Baskets & Bins" [ref=f1e10] [cursor=pointer]:
+          - /url: /shop?cat=storage
+        - link "Office & Desk" [ref=f1e11] [cursor=pointer]:
+          - /url: /shop?cat=office
+        - link "Closet & Entryway" [ref=f1e12] [cursor=pointer]:
+          - /url: /shop?cat=closet
+        - link "Garage & Utility" [ref=f1e13] [cursor=pointer]:
+          - /url: /shop?cat=garage
+      - generic [ref=f1e14]:
+        - button "Search products" [ref=f1e15] [cursor=pointer]
+        - link "Account" [ref=f1e19] [cursor=pointer]:
+          - /url: /account
+        - button "Open cart with 0 items" [ref=f1e23] [cursor=pointer]
+  - main [ref=f1e27]:
+    - generic [ref=f1e28]:
+      - generic [ref=f1e29]:
+        - paragraph [ref=f1e30]: Returns
+        - heading "A clear path back, before money moves." [level=1] [ref=f1e31]
+        - paragraph [ref=f1e32]: The planned return request window is 7 calendar days after delivery. Starting a request within this window does not automatically approve the return, exchange, or refund.
+      - generic [ref=f1e33]:
+        - article [ref=f1e34]:
+          - paragraph [ref=f1e35]: "01"
+          - heading "Request a return" [level=2] [ref=f1e39]
+          - paragraph [ref=f1e40]: Start the request within the stated window using the verified support channel that will be published before launch. Include the order number and reason.
+        - article [ref=f1e41]:
+          - paragraph [ref=f1e42]: "02"
+          - heading "Receive instructions" [level=2] [ref=f1e46]
+          - paragraph [ref=f1e47]: Eligible requests receive the correct return address and packing directions. Do not send a parcel without these instructions.
+        - article [ref=f1e48]:
+          - paragraph [ref=f1e49]: "03"
+          - heading "Pack the item" [level=2] [ref=f1e55]
+          - paragraph [ref=f1e56]: Return the product unused and complete, with its included parts and original packaging where practical.
+        - article [ref=f1e57]:
+          - paragraph [ref=f1e58]: "04"
+          - heading "Inspection and outcome" [level=2] [ref=f1e62]
+          - paragraph [ref=f1e63]: The returned item is inspected before an exchange or refund decision is issued.
+      - generic [ref=f1e64]:
+        - heading "Eligibility at a glance" [level=2] [ref=f1e65]
+        - list [ref=f1e66]:
+          - listitem [ref=f1e67]: Request begins within 7 calendar days of delivery.
+          - listitem [ref=f1e68]: Item is unused and has not been installed.
+          - listitem [ref=f1e69]: All included parts are returned.
+          - listitem [ref=f1e70]: Proof of purchase can be matched to the request.
+        - paragraph [ref=f1e71]:
+          - text: Already completed a return? The
+          - link "Refund policy" [ref=f1e72] [cursor=pointer]:
+            - /url: /refund
+          - text: explains the approval and payment stage.
+      - generic [ref=f1e73]:
+        - heading "Details still required before launch" [level=2] [ref=f1e74]
+        - paragraph [ref=f1e75]: Return-shipping responsibility, exclusions, restocking fees, the verified support channel, and the return address have not been finalized. They must be reviewed before real orders are accepted.
+  - contentinfo [ref=f1e76]:
+    - generic [ref=f1e77]:
+      - generic [ref=f1e78]:
+        - generic [ref=f1e79]:
+          - paragraph [ref=f1e80]: Less searching. More settling in.
+          - paragraph [ref=f1e81]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f1e82]:
+          - generic [ref=f1e83]: Email address
+          - textbox "Email address" [ref=f1e88]
+          - button "Join the edit" [ref=f1e89] [cursor=pointer]
+      - generic [ref=f1e92]:
+        - generic [ref=f1e93]:
+          - heading "Brand" [level=2] [ref=f1e94]
+          - list [ref=f1e95]:
+            - listitem [ref=f1e96]:
+              - link "Our story" [ref=f1e97] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f1e98]:
+              - link "Selection standards" [ref=f1e99] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f1e100]:
+              - link "Guides" [ref=f1e101] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f1e102]:
+          - heading "Shop" [level=2] [ref=f1e103]
+          - list [ref=f1e104]:
+            - listitem [ref=f1e105]:
+              - link "All products" [ref=f1e106] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f1e107]:
+              - link "Featured" [ref=f1e108] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f1e109]:
+              - link "Top rated" [ref=f1e110] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f1e111]:
+          - heading "Rooms" [level=2] [ref=f1e112]
+          - list [ref=f1e113]:
+            - listitem [ref=f1e114]:
+              - link "Kitchen & Pantry" [ref=f1e115] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f1e116]:
+              - link "Bathroom Storage" [ref=f1e117] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f1e118]:
+              - link "Baskets & Bins" [ref=f1e119] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f1e120]:
+              - link "Office & Desk" [ref=f1e121] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f1e122]:
+              - link "Closet & Entryway" [ref=f1e123] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f1e124]:
+              - link "Garage & Utility" [ref=f1e125] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f1e126]:
+          - heading "Help" [level=2] [ref=f1e127]
+          - list [ref=f1e128]:
+            - listitem [ref=f1e129]:
+              - link "Returns" [ref=f1e130] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f1e131]:
+              - link "Refunds" [ref=f1e132] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f1e133]:
+              - link "Shipping" [ref=f1e134] [cursor=pointer]:
+                - /url: /terms#shipping
+            - listitem [ref=f1e135]:
+              - link "Your cart" [ref=f1e136] [cursor=pointer]:
+                - /url: /cart
+        - generic [ref=f1e137]:
+          - heading "Legal" [level=2] [ref=f1e138]
+          - list [ref=f1e139]:
+            - listitem [ref=f1e140]:
+              - link "Privacy" [ref=f1e141] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f1e142]:
+              - link "Terms" [ref=f1e143] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f1e144]:
+              - button "Cookie choices" [expanded] [ref=f1e145] [cursor=pointer]
+      - generic [ref=f1e146]:
+        - generic [ref=f1e147]:
+          - link "Organize Home" [ref=f1e148] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f1e149]: © 2026 Organize Home. All rights reserved.
+        - generic [ref=f1e150]:
+          - paragraph [ref=f1e151]: Planned payment methods
+          - list "Planned payment methods" [ref=f1e152]:
+            - listitem [ref=f1e153]:
+              - generic [ref=f1e156]: Visa
+            - listitem [ref=f1e157]:
+              - generic [ref=f1e160]: Mastercard
+            - listitem [ref=f1e161]:
+              - generic [ref=f1e164]: American Express
+            - listitem [ref=f1e165]:
+              - generic [ref=f1e168]: Discover
+            - listitem [ref=f1e169]:
+              - generic [ref=f1e172]: PayPal
+            - listitem [ref=f1e173]:
+              - generic [ref=f1e176]: Apple Pay
+  - complementary "Cookie preferences" [ref=f1e177]:
+    - generic [ref=f1e181]:
+      - heading "A calmer cookie choice" [level=2] [ref=f1e182]
+      - paragraph [ref=f1e183]: This preview stores your choice in local browser storage. Optional analytics are not active in this preview; if they are connected before launch, this saved choice will control them.
+      - generic [ref=f1e184]:
+        - button "Accept optional cookies" [ref=f1e185] [cursor=pointer]
+        - button "Necessary only" [ref=f1e186] [cursor=pointer]
+  - alert [ref=f1e187]

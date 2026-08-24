@@ -1,0 +1,1 @@
+export default function Loading() { return <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 lg:grid-cols-2"><div className="aspect-square bg-surface skeleton-shimmer" /><div className="h-96 bg-surface skeleton-shimmer" /></div>; }

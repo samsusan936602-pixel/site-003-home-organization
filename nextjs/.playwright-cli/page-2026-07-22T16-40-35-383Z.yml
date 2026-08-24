@@ -1,0 +1,394 @@
+- generic [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]: Free shipping over $50
+    - generic [ref=f1e5]:
+      - link "Organize Home, home" [ref=f1e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - generic [ref=f1e7]:
+        - button "Search products" [ref=f1e8] [cursor=pointer]
+        - button "Open cart with 2 items" [ref=f1e785] [cursor=pointer]:
+          - generic [ref=f1e734]: "2"
+        - button "Open menu" [ref=f1e425] [cursor=pointer]
+  - main [ref=f1e18]:
+    - generic [ref=f1e427]:
+      - generic [ref=f1e428]:
+        - navigation "Breadcrumb" [ref=f1e429]:
+          - link "Home" [ref=f1e430] [cursor=pointer]:
+            - /url: /
+          - text: /Shop/Kitchen & Pantry
+        - generic [ref=f1e431]:
+          - generic [ref=f1e432]:
+            - heading "Storage for every working room." [level=1] [ref=f1e433]
+            - paragraph [ref=f1e434]: Compare dimensions, photos, and practical fit across the full 120-product catalog.
+          - generic [ref=f1e435]:
+            - text: Sort
+            - combobox "Sort" [ref=f1e436]:
+              - option "Featured" [selected]
+              - 'option "Price: low to high"'
+              - 'option "Price: high to low"'
+              - option "Top rated"
+      - generic "Product categories" [ref=f1e437]:
+        - button "All rooms 120" [ref=f1e438] [cursor=pointer]
+        - button "Kitchen & Pantry 20" [pressed] [ref=f1e439] [cursor=pointer]
+        - button "Bathroom Storage 20" [ref=f1e440] [cursor=pointer]
+        - button "Baskets & Bins 20" [ref=f1e441] [cursor=pointer]
+        - button "Office & Desk 20" [ref=f1e442] [cursor=pointer]
+        - button "Closet & Entryway 20" [ref=f1e443] [cursor=pointer]
+        - button "Garage & Utility 20" [ref=f1e444] [cursor=pointer]
+      - paragraph [ref=f1e446]: 20 products
+      - generic [ref=f1e447]:
+        - article [ref=f1e448]:
+          - generic [ref=f1e449]:
+            - link "View MagicTrack™ Spice Turntable" [ref=f1e450] [cursor=pointer]:
+              - /url: /product/oh-9e1b7498e270
+              - img "MagicTrack™ Spice Turntable" [ref=f1e451]
+              - img "MagicTrack™ Spice Turntable, alternate view" [ref=f1e452]
+            - button "Quick add" [ref=f1e454] [cursor=pointer]
+          - generic [ref=f1e458]:
+            - link "MagicTrack™ Spice Turntable" [ref=f1e459] [cursor=pointer]:
+              - /url: /product/oh-9e1b7498e270
+            - generic [ref=f1e460]: $29.99
+        - article [ref=f1e462]:
+          - generic [ref=f1e463]:
+            - link "View DrawerFit® Sliding Drawer Sorter with SlideLock™ Technology" [ref=f1e464] [cursor=pointer]:
+              - /url: /product/oh-7234e83e4f76
+              - img "DrawerFit® Sliding Drawer Sorter with SlideLock™ Technology" [ref=f1e465]
+              - img "DrawerFit® Sliding Drawer Sorter with SlideLock™ Technology, alternate view" [ref=f1e466]
+            - button "Quick add" [ref=f1e468] [cursor=pointer]
+          - generic [ref=f1e472]:
+            - link "DrawerFit® Sliding Drawer Sorter with SlideLock™ Technology" [ref=f1e473] [cursor=pointer]:
+              - /url: /product/oh-7234e83e4f76
+            - generic [ref=f1e474]: $21.99
+        - article [ref=f1e476]:
+          - generic [ref=f1e477]:
+            - link "View SpiceStack® Spice Organizer, 24 Bottle" [ref=f1e478] [cursor=pointer]:
+              - /url: /product/oh-a704a7751dcd
+              - img "SpiceStack® Spice Organizer, 24 Bottle" [ref=f1e479]
+              - img "SpiceStack® Spice Organizer, 24 Bottle, alternate view" [ref=f1e480]
+            - button "Quick add" [ref=f1e482] [cursor=pointer]
+          - generic [ref=f1e486]:
+            - link "SpiceStack® Spice Organizer, 24 Bottle" [ref=f1e487] [cursor=pointer]:
+              - /url: /product/oh-a704a7751dcd
+            - generic [ref=f1e488]: $39.99
+        - article [ref=f1e490]:
+          - generic [ref=f1e491]:
+            - link "View UpSpace® Cabinet Organizer, Small" [ref=f1e492] [cursor=pointer]:
+              - /url: /product/oh-d0e561ead1b5
+              - img "UpSpace® Cabinet Organizer, Small" [ref=f1e493]
+              - img "UpSpace® Cabinet Organizer, Small, alternate view" [ref=f1e494]
+            - button "Quick add" [ref=f1e496] [cursor=pointer]
+          - generic [ref=f1e500]:
+            - link "UpSpace® Cabinet Organizer, Small" [ref=f1e501] [cursor=pointer]:
+              - /url: /product/oh-d0e561ead1b5
+            - generic [ref=f1e502]: $22.99
+        - article [ref=f1e504]:
+          - generic [ref=f1e505]:
+            - link "View ShelfBin™ Stacking Pantry Bins, 2-Pack" [ref=f1e506] [cursor=pointer]:
+              - /url: /product/oh-4fb5368fd051
+              - img "ShelfBin™ Stacking Pantry Bins, 2-Pack" [ref=f1e507]
+              - img "ShelfBin™ Stacking Pantry Bins, 2-Pack, alternate view" [ref=f1e508]
+            - button "Quick add" [ref=f1e510] [cursor=pointer]
+          - generic [ref=f1e514]:
+            - link "ShelfBin™ Stacking Pantry Bins, 2-Pack" [ref=f1e515] [cursor=pointer]:
+              - /url: /product/oh-4fb5368fd051
+            - generic [ref=f1e516]: $24.99
+        - article [ref=f1e518]:
+          - generic [ref=f1e519]:
+            - link "View SinkSuite® Under Sink Turntable" [ref=f1e520] [cursor=pointer]:
+              - /url: /product/oh-85d0fe99b27c
+              - img "SinkSuite® Under Sink Turntable" [ref=f1e521]
+              - img "SinkSuite® Under Sink Turntable, alternate view" [ref=f1e522]
+            - button "Quick add" [ref=f1e524] [cursor=pointer]
+          - generic [ref=f1e528]:
+            - link "SinkSuite® Under Sink Turntable" [ref=f1e529] [cursor=pointer]:
+              - /url: /product/oh-85d0fe99b27c
+            - generic [ref=f1e530]: $24.99
+        - article [ref=f1e532]:
+          - generic [ref=f1e533]:
+            - link "View 1Pc Garbage Bag Holder Kitchen Cupboard Storage Holder Rack Stand Rubbish Bag Towel Storage Rack#260567" [ref=f1e534] [cursor=pointer]:
+              - /url: /product/oh-fae2e79e55f9
+              - img "1Pc Garbage Bag Holder Kitchen Cupboard Storage Holder Rack Stand Rubbish Bag Towel Storage Rack#260567" [ref=f1e535]
+              - img "1Pc Garbage Bag Holder Kitchen Cupboard Storage Holder Rack Stand Rubbish Bag Towel Storage Rack#260567, alternate view" [ref=f1e536]
+            - button "Quick add" [ref=f1e538] [cursor=pointer]
+          - generic [ref=f1e542]:
+            - link "1Pc Garbage Bag Holder Kitchen Cupboard Storage Holder Rack Stand Rubbish Bag Towel Storage Rack#260567" [ref=f1e543] [cursor=pointer]:
+              - /url: /product/oh-fae2e79e55f9
+            - generic [ref=f1e544]: $2.61
+        - article [ref=f1e546]:
+          - generic [ref=f1e547]:
+            - link "View 1Pc Drainer Foldable Wooden Dish Rack Kitchen Storage Rack Plate Cups Stand Display Holder Drying Rack Kitchen Storage Organizer" [ref=f1e548] [cursor=pointer]:
+              - /url: /product/oh-09746c2c253f
+              - img "1Pc Drainer Foldable Wooden Dish Rack Kitchen Storage Rack Plate Cups Stand Display Holder Drying Rack Kitchen Storage Organizer" [ref=f1e549]
+              - img "1Pc Drainer Foldable Wooden Dish Rack Kitchen Storage Rack Plate Cups Stand Display Holder Drying Rack Kitchen Storage Organizer, alternate view" [ref=f1e550]
+            - button "Quick add" [ref=f1e552] [cursor=pointer]
+          - generic [ref=f1e556]:
+            - link "1Pc Drainer Foldable Wooden Dish Rack Kitchen Storage Rack Plate Cups Stand Display Holder Drying Rack Kitchen Storage Organizer" [ref=f1e557] [cursor=pointer]:
+              - /url: /product/oh-09746c2c253f
+            - generic [ref=f1e558]: $3.49
+        - article [ref=f1e560]:
+          - generic [ref=f1e561]:
+            - link "View Dish Plate Storage Organizer Antibacterial Vertical Dish Rack Transparent Kitchen Dish Rack Space-Saving Convenient" [ref=f1e562] [cursor=pointer]:
+              - /url: /product/oh-1074191137d8
+              - img "Dish Plate Storage Organizer Antibacterial Vertical Dish Rack Transparent Kitchen Dish Rack Space-Saving Convenient" [ref=f1e563]
+              - img "Dish Plate Storage Organizer Antibacterial Vertical Dish Rack Transparent Kitchen Dish Rack Space-Saving Convenient, alternate view" [ref=f1e564]
+            - button "Quick add" [ref=f1e566] [cursor=pointer]
+          - generic [ref=f1e570]:
+            - link "Dish Plate Storage Organizer Antibacterial Vertical Dish Rack Transparent Kitchen Dish Rack Space-Saving Convenient" [ref=f1e571] [cursor=pointer]:
+              - /url: /product/oh-1074191137d8
+            - generic [ref=f1e572]: $0.84
+        - article [ref=f1e574]:
+          - generic [ref=f1e575]:
+            - link "View Under Shelf Storage Basket Pull Out Sliding Basket Drawer Storage Cabinet 500mm" [ref=f1e576] [cursor=pointer]:
+              - /url: /product/oh-9f5c843d6816
+              - img "Under Shelf Storage Basket Pull Out Sliding Basket Drawer Storage Cabinet 500mm" [ref=f1e577]
+              - img "Under Shelf Storage Basket Pull Out Sliding Basket Drawer Storage Cabinet 500mm, alternate view" [ref=f1e578]
+            - button "Quick add" [ref=f1e580] [cursor=pointer]
+          - generic [ref=f1e584]:
+            - link "Under Shelf Storage Basket Pull Out Sliding Basket Drawer Storage Cabinet 500mm" [ref=f1e585] [cursor=pointer]:
+              - /url: /product/oh-9f5c843d6816
+            - generic [ref=f1e586]: $22.88
+        - article [ref=f1e588]:
+          - generic [ref=f1e589]:
+            - link "View 4 Compartment Tableware Storage Box Drawer Cutlery Tray Kitchen Accessories Spoon Fork Organizer Plastic Tableware Storage Box" [ref=f1e590] [cursor=pointer]:
+              - /url: /product/oh-9dc94b945cb8
+              - img "4 Compartment Tableware Storage Box Drawer Cutlery Tray Kitchen Accessories Spoon Fork Organizer Plastic Tableware Storage Box" [ref=f1e591]
+              - img "4 Compartment Tableware Storage Box Drawer Cutlery Tray Kitchen Accessories Spoon Fork Organizer Plastic Tableware Storage Box, alternate view" [ref=f1e592]
+            - button "Quick add" [ref=f1e594] [cursor=pointer]
+          - generic [ref=f1e598]:
+            - link "4 Compartment Tableware Storage Box Drawer Cutlery Tray Kitchen Accessories Spoon Fork Organizer Plastic Tableware Storage Box" [ref=f1e599] [cursor=pointer]:
+              - /url: /product/oh-9dc94b945cb8
+            - generic [ref=f1e600]: $13.43
+        - article [ref=f1e602]:
+          - generic [ref=f1e603]:
+            - link "View 2021Refrigerator Storage Holders Kitchen Article Storage Shelf Drawer Shelves Plate Layer Storage Rack Kitchen Product Organizer" [ref=f1e604] [cursor=pointer]:
+              - /url: /product/oh-8ca2e6c04435
+              - img "2021Refrigerator Storage Holders Kitchen Article Storage Shelf Drawer Shelves Plate Layer Storage Rack Kitchen Product Organizer" [ref=f1e605]
+              - img "2021Refrigerator Storage Holders Kitchen Article Storage Shelf Drawer Shelves Plate Layer Storage Rack Kitchen Product Organizer, alternate view" [ref=f1e606]
+            - button "Quick add" [ref=f1e608] [cursor=pointer]
+          - generic [ref=f1e612]:
+            - link "2021Refrigerator Storage Holders Kitchen Article Storage Shelf Drawer Shelves Plate Layer Storage Rack Kitchen Product Organizer" [ref=f1e613] [cursor=pointer]:
+              - /url: /product/oh-8ca2e6c04435
+            - generic [ref=f1e614]: $2.22
+        - article [ref=f1e616]:
+          - generic [ref=f1e617]:
+            - link "View Small 2 Tier Plastic Dish Drying Plate Fruit Tableware Cup Drinkware Drainer Tray Kitchen Organizer Accessories Storage Drain" [ref=f1e618] [cursor=pointer]:
+              - /url: /product/oh-ea5cd40c4b03
+              - img "Small 2 Tier Plastic Dish Drying Plate Fruit Tableware Cup Drinkware Drainer Tray Kitchen Organizer Accessories Storage Drain" [ref=f1e619]
+              - img "Small 2 Tier Plastic Dish Drying Plate Fruit Tableware Cup Drinkware Drainer Tray Kitchen Organizer Accessories Storage Drain, alternate view" [ref=f1e620]
+            - button "Quick add" [ref=f1e622] [cursor=pointer]
+          - generic [ref=f1e626]:
+            - link "Small 2 Tier Plastic Dish Drying Plate Fruit Tableware Cup Drinkware Drainer Tray Kitchen Organizer Accessories Storage Drain" [ref=f1e627] [cursor=pointer]:
+              - /url: /product/oh-ea5cd40c4b03
+            - generic [ref=f1e628]: $20.71
+        - article [ref=f1e630]:
+          - generic [ref=f1e631]:
+            - link "View PP Drain Rack Dish Drainer Dryer Tray Sink Drying Rack Worktop Kitchen Organizer Water Filter Tray For Dishes Fruit" [ref=f1e632] [cursor=pointer]:
+              - /url: /product/oh-af9a83687382
+              - img "PP Drain Rack Dish Drainer Dryer Tray Sink Drying Rack Worktop Kitchen Organizer Water Filter Tray For Dishes Fruit" [ref=f1e633]
+              - img "PP Drain Rack Dish Drainer Dryer Tray Sink Drying Rack Worktop Kitchen Organizer Water Filter Tray For Dishes Fruit, alternate view" [ref=f1e634]
+            - button "Quick add" [ref=f1e636] [cursor=pointer]
+          - generic [ref=f1e640]:
+            - link "PP Drain Rack Dish Drainer Dryer Tray Sink Drying Rack Worktop Kitchen Organizer Water Filter Tray For Dishes Fruit" [ref=f1e641] [cursor=pointer]:
+              - /url: /product/oh-af9a83687382
+            - generic [ref=f1e642]: $5.74
+        - article [ref=f1e644]:
+          - generic [ref=f1e645]:
+            - link "View REALINN Under Sink Organizer, Pull Out Cabinet Organizer, 2 Tier Metal Slide Out Shelf with L Shaped Design for Kitchen, Bath" [ref=f1e646] [cursor=pointer]:
+              - /url: /product/oh-53411c2fb5bc
+              - img "REALINN Under Sink Organizer, Pull Out Cabinet Organizer, 2 Tier Metal Slide Out Shelf with L Shaped Design for Kitchen, Bath" [ref=f1e647]
+              - img "REALINN Under Sink Organizer, Pull Out Cabinet Organizer, 2 Tier Metal Slide Out Shelf with L Shaped Design for Kitchen, Bath, alternate view" [ref=f1e648]
+            - button "Quick add" [ref=f1e650] [cursor=pointer]
+          - generic [ref=f1e654]:
+            - link "REALINN Under Sink Organizer, Pull Out Cabinet Organizer, 2 Tier Metal Slide Out Shelf with L Shaped Design for Kitchen, Bath" [ref=f1e655] [cursor=pointer]:
+              - /url: /product/oh-53411c2fb5bc
+            - generic [ref=f1e656]: $37.39
+        - article [ref=f1e658]:
+          - generic [ref=f1e659]:
+            - link "View Vtopmart 4 Pack Bathroom Under Sink Organizers Organizer, 2 Tier Clear Pull-Out Organization (S-Standard)" [ref=f1e660] [cursor=pointer]:
+              - /url: /product/oh-e7ba73e7bcbf
+              - img "Vtopmart 4 Pack Bathroom Under Sink Organizers Organizer, 2 Tier Clear Pull-Out Organization (S-Standard)" [ref=f1e661]
+              - img "Vtopmart 4 Pack Bathroom Under Sink Organizers Organizer, 2 Tier Clear Pull-Out Organization (S-Standard), alternate view" [ref=f1e662]
+            - button "Quick add" [ref=f1e664] [cursor=pointer]
+          - generic [ref=f1e668]:
+            - link "Vtopmart 4 Pack Bathroom Under Sink Organizers Organizer, 2 Tier Clear Pull-Out Organization (S-Standard)" [ref=f1e669] [cursor=pointer]:
+              - /url: /product/oh-e7ba73e7bcbf
+            - generic [ref=f1e670]: $29.44
+        - article [ref=f1e672]:
+          - generic [ref=f1e673]:
+            - link "View Ukeetap Multi-Purpose Pull-Out Storage Organizers, Under Sink/Cabinet Organizers and Storage for Bathroom & Kitchen, Black, 1" [ref=f1e674] [cursor=pointer]:
+              - /url: /product/oh-fe747cbe9bfd
+              - img "Ukeetap Multi-Purpose Pull-Out Storage Organizers, Under Sink/Cabinet Organizers and Storage for Bathroom & Kitchen, Black, 1" [ref=f1e675]
+              - img "Ukeetap Multi-Purpose Pull-Out Storage Organizers, Under Sink/Cabinet Organizers and Storage for Bathroom & Kitchen, Black, 1, alternate view" [ref=f1e676]
+            - button "Quick add" [ref=f1e678] [cursor=pointer]
+          - generic [ref=f1e682]:
+            - link "Ukeetap Multi-Purpose Pull-Out Storage Organizers, Under Sink/Cabinet Organizers and Storage for Bathroom & Kitchen, Black, 1" [ref=f1e683] [cursor=pointer]:
+              - /url: /product/oh-fe747cbe9bfd
+            - generic [ref=f1e684]: $16.99
+        - article [ref=f1e686]:
+          - generic [ref=f1e687]:
+            - link "View Besilord Silverware Organizer Kitchen Drawer Organizer Utensil Organizer Bamboo Silverware Holder Cutlery Organizer in Drawer" [ref=f1e688] [cursor=pointer]:
+              - /url: /product/oh-c6ba6baeedb8
+              - img "Besilord Silverware Organizer Kitchen Drawer Organizer Utensil Organizer Bamboo Silverware Holder Cutlery Organizer in Drawer" [ref=f1e689]
+              - img "Besilord Silverware Organizer Kitchen Drawer Organizer Utensil Organizer Bamboo Silverware Holder Cutlery Organizer in Drawer, alternate view" [ref=f1e690]
+            - button "Quick add" [ref=f1e692] [cursor=pointer]
+          - generic [ref=f1e696]:
+            - link "Besilord Silverware Organizer Kitchen Drawer Organizer Utensil Organizer Bamboo Silverware Holder Cutlery Organizer in Drawer" [ref=f1e697] [cursor=pointer]:
+              - /url: /product/oh-c6ba6baeedb8
+            - generic [ref=f1e698]: $12.98
+        - article [ref=f1e700]:
+          - generic [ref=f1e701]:
+            - link "View Kitstorack Under Sink Organizer, 2 Tier Under the Sink Storage, Slide out Pull out Cabinet Organizer Shelf, Metal Sliding Dra" [ref=f1e702] [cursor=pointer]:
+              - /url: /product/oh-37ce4be15483
+              - img "Kitstorack Under Sink Organizer, 2 Tier Under the Sink Storage, Slide out Pull out Cabinet Organizer Shelf, Metal Sliding Dra" [ref=f1e703]
+              - img "Kitstorack Under Sink Organizer, 2 Tier Under the Sink Storage, Slide out Pull out Cabinet Organizer Shelf, Metal Sliding Dra, alternate view" [ref=f1e704]
+            - button "Quick add" [ref=f1e706] [cursor=pointer]
+          - generic [ref=f1e710]:
+            - link "Kitstorack Under Sink Organizer, 2 Tier Under the Sink Storage, Slide out Pull out Cabinet Organizer Shelf, Metal Sliding Dra" [ref=f1e711] [cursor=pointer]:
+              - /url: /product/oh-37ce4be15483
+            - generic [ref=f1e712]: $39.08
+        - article [ref=f1e714]:
+          - generic [ref=f1e715]:
+            - link "View ROYAL CRAFT WOOD Luxury Bamboo Kitchen Drawer Organizer - Silverware Organizer, Utensil Holder & Cutlery Tray Drawer Dividers" [ref=f1e716] [cursor=pointer]:
+              - /url: /product/oh-426694c8ad52
+              - img "ROYAL CRAFT WOOD Luxury Bamboo Kitchen Drawer Organizer - Silverware Organizer, Utensil Holder & Cutlery Tray Drawer Dividers" [ref=f1e717]
+              - img "ROYAL CRAFT WOOD Luxury Bamboo Kitchen Drawer Organizer - Silverware Organizer, Utensil Holder & Cutlery Tray Drawer Dividers, alternate view" [ref=f1e718]
+            - button "Quick add" [ref=f1e720] [cursor=pointer]
+          - generic [ref=f1e724]:
+            - link "ROYAL CRAFT WOOD Luxury Bamboo Kitchen Drawer Organizer - Silverware Organizer, Utensil Holder & Cutlery Tray Drawer Dividers" [ref=f1e725] [cursor=pointer]:
+              - /url: /product/oh-426694c8ad52
+            - generic "5 out of 5 stars from 1 reviews" [ref=f1e726]:
+              - generic [ref=f1e729]: "5.0"
+              - generic [ref=f1e730]: (1)
+            - generic [ref=f1e731]: $35.87
+  - contentinfo [ref=f1e253]:
+    - generic [ref=f1e254]:
+      - generic [ref=f1e255]:
+        - generic [ref=f1e256]:
+          - paragraph [ref=f1e257]: Less searching. More settling in.
+          - paragraph [ref=f1e258]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f1e259]:
+          - generic [ref=f1e260]: Email address
+          - textbox "Email address" [ref=f1e265]
+          - button "Join the edit" [ref=f1e266] [cursor=pointer]
+      - generic [ref=f1e269]:
+        - generic [ref=f1e270]:
+          - heading "Brand" [level=2] [ref=f1e271]
+          - list [ref=f1e272]:
+            - listitem [ref=f1e273]:
+              - link "Our story" [ref=f1e274] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f1e275]:
+              - link "Selection standards" [ref=f1e276] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f1e277]:
+              - link "Guides" [ref=f1e278] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f1e279]:
+          - heading "Shop" [level=2] [ref=f1e280]
+          - list [ref=f1e281]:
+            - listitem [ref=f1e282]:
+              - link "All products" [ref=f1e283] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f1e284]:
+              - link "Featured" [ref=f1e285] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f1e286]:
+              - link "Top rated" [ref=f1e287] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f1e288]:
+          - heading "Rooms" [level=2] [ref=f1e289]
+          - list [ref=f1e290]:
+            - listitem [ref=f1e291]:
+              - link "Kitchen & Pantry" [ref=f1e292] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f1e293]:
+              - link "Bathroom Storage" [ref=f1e294] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f1e295]:
+              - link "Baskets & Bins" [ref=f1e296] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f1e297]:
+              - link "Office & Desk" [ref=f1e298] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f1e299]:
+              - link "Closet & Entryway" [ref=f1e300] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f1e301]:
+              - link "Garage & Utility" [ref=f1e302] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f1e303]:
+          - heading "Help" [level=2] [ref=f1e304]
+          - list [ref=f1e305]:
+            - listitem [ref=f1e306]:
+              - link "Returns" [ref=f1e307] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f1e308]:
+              - link "Refunds" [ref=f1e309] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f1e310]:
+              - link "Shipping" [ref=f1e311] [cursor=pointer]:
+                - /url: /terms#shipping
+            - listitem [ref=f1e312]:
+              - link "Your cart" [ref=f1e313] [cursor=pointer]:
+                - /url: /cart
+        - generic [ref=f1e314]:
+          - heading "Legal" [level=2] [ref=f1e315]
+          - list [ref=f1e316]:
+            - listitem [ref=f1e317]:
+              - link "Privacy" [ref=f1e318] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f1e319]:
+              - link "Terms" [ref=f1e320] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f1e321]:
+              - button "Cookie choices" [ref=f1e322] [cursor=pointer]
+      - generic [ref=f1e323]:
+        - generic [ref=f1e324]:
+          - link "Organize Home" [ref=f1e325] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f1e326]: © 2026 Organize Home. All rights reserved.
+        - generic "Accepted payment methods" [ref=f1e327]:
+          - img "Visa" [ref=f1e328]
+          - img "Mastercard" [ref=f1e331]
+          - img "American Express" [ref=f1e335]:
+            - generic [ref=f1e338]: AMEX
+          - img "Discover" [ref=f1e339]:
+            - generic [ref=f1e341]: DISC
+            - generic [ref=f1e343]: VER
+          - img "PayPal" [ref=f1e344]
+          - img "Apple Pay" [ref=f1e348]:
+            - generic [ref=f1e351]: Pay
+  - generic [ref=f1e747]:
+    - button "Close cart" [ref=f1e748] [cursor=pointer]
+    - dialog [ref=f1e749]:
+      - generic [ref=f1e750]:
+        - generic [ref=f1e751]:
+          - heading "Your cart" [level=2] [ref=f1e752]
+          - paragraph [ref=f1e753]: 2 items
+        - button "Close cart" [ref=f1e754] [cursor=pointer]
+      - list [ref=f1e759]:
+        - listitem [ref=f1e760]:
+          - img "MagicTrack™ Spice Turntable" [ref=f1e762]
+          - generic [ref=f1e763]:
+            - link "MagicTrack™ Spice Turntable" [ref=f1e764] [cursor=pointer]:
+              - /url: /product/oh-9e1b7498e270
+            - paragraph [ref=f1e765]: Default Title
+            - generic "Quantity for MagicTrack™ Spice Turntable" [ref=f1e766]:
+              - button "Decrease MagicTrack™ Spice Turntable quantity" [ref=f1e767] [cursor=pointer]
+              - generic [ref=f1e769]: "2"
+              - button "Increase MagicTrack™ Spice Turntable quantity" [active] [ref=f1e770] [cursor=pointer]
+          - generic [ref=f1e772]:
+            - button "Remove MagicTrack™ Spice Turntable" [ref=f1e773] [cursor=pointer]
+            - generic [ref=f1e777]: $59.98
+      - generic [ref=f1e778]:
+        - generic [ref=f1e779]:
+          - generic [ref=f1e780]: Subtotal
+          - generic [ref=f1e781]: $59.98
+        - paragraph [ref=f1e782]: Shipping and taxes are calculated at checkout.
+        - link "Checkout" [ref=f1e783] [cursor=pointer]:
+          - /url: /checkout
+        - button "Continue shopping" [ref=f1e784] [cursor=pointer]
+  - alert [ref=f1e408]: kitchen storage — Shop | Organize Home

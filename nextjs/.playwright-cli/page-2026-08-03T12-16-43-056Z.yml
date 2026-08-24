@@ -1,0 +1,199 @@
+- generic [active] [ref=f3e1]:
+  - link "Skip to content" [ref=f3e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f3e3]:
+    - generic [ref=f3e4]: Planned free shipping over $50
+    - generic [ref=f3e5]:
+      - link "Organize Home, home" [ref=f3e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - generic [ref=f3e7]:
+        - button "Search products" [ref=f3e8] [cursor=pointer]
+        - button "Open cart with 0 items" [ref=f3e12] [cursor=pointer]
+        - button "Open menu" [ref=f3e16] [cursor=pointer]
+  - main [ref=f3e18]:
+    - generic [ref=f3e19]:
+      - generic [ref=f3e20]:
+        - paragraph [ref=f3e21]: Store policy
+        - heading "Terms of use" [level=1] [ref=f3e22]
+        - paragraph [ref=f3e23]: These development terms describe the current catalog experience. Commercial terms require verified company, payment, support, and fulfillment details before launch.
+        - paragraph [ref=f3e24]: Last reviewed August 3, 2026 · Development policy pending pre-launch legal and operational review
+      - generic [ref=f3e25]:
+        - generic [ref=f3e26]:
+          - heading "Eligibility and service boundary" [level=2] [ref=f3e27]
+          - paragraph [ref=f3e28]: The website currently presents a static product catalog, a cart interface, an account prototype, and a checkout prototype. It does not accept real orders, payments, newsletter subscriptions, or account registrations. Production age and contract-capacity requirements must be reviewed for the seller's jurisdiction before launch.
+        - generic [ref=f3e29]:
+          - heading "Website operator and contact" [level=2] [ref=f3e30]
+          - paragraph [ref=f3e31]:
+            - text: This website is operated by RAMIREZ TRADE LLC. Support questions may be sent to
+            - link "support@ramireztrade.com" [ref=f3e32] [cursor=pointer]:
+              - /url: mailto:support@ramireztrade.com
+            - text: .
+          - generic [ref=f3e33]:
+            - generic [ref=f3e34]: 5701 Truxtun Ave, Suite 200
+            - generic [ref=f3e35]: Bakersfield, CA 93309
+            - generic [ref=f3e36]: United States
+        - generic [ref=f3e37]:
+          - heading "Product information, prices, and availability" [level=2] [ref=f3e38]
+          - paragraph [ref=f3e39]: Prices and availability are dated snapshots from retained source pages, not a promise of live source pricing or inventory. Images, descriptions, dimensions, and materials aid comparison and must be checked again before production sales begin. A production policy must explain how pricing, typographical, specification, and inventory errors are corrected before or after an order.
+        - generic [ref=f3e40]:
+          - heading "Orders, payments, taxes, and cancellation" [level=2] [ref=f3e41]
+          - paragraph [ref=f3e42]: No order contract or payment authorization is created by the preview. Production terms must identify when an order is accepted, supported payment methods, currency, tax calculation, fraud review, cancellation and address-change cutoffs, and what happens when an item becomes unavailable.
+        - generic [ref=f3e43]:
+          - heading "Shipping and delivery" [level=2] [ref=f3e44]
+          - paragraph [ref=f3e45]:
+            - text: The interface displays a planned free-shipping threshold. Destinations, carriers, processing and delivery windows, exclusions, delay notices, taxes or duties, and fulfillment responsibility remain subject to pre-launch operational and legal review. Read the development
+            - link "Shipping and delivery page" [ref=f3e46] [cursor=pointer]:
+              - /url: /shipping
+            - text: .
+        - generic [ref=f3e47]:
+          - heading "Returns and refunds" [level=2] [ref=f3e48]
+          - paragraph [ref=f3e49]:
+            - text: The planned return-request window is 7 calendar days after delivery. Read the separate
+            - link "Returns process" [ref=f3e50] [cursor=pointer]:
+              - /url: /returns
+            - text: and
+            - link "Refund policy" [ref=f3e51] [cursor=pointer]:
+              - /url: /refund
+            - text: ; neither page overrides rights that may apply under governing law.
+        - generic [ref=f3e52]:
+          - heading "Third-party links and product sources" [level=2] [ref=f3e53]
+          - paragraph [ref=f3e54]: The catalog is assembled from retained third-party source listings. External sites, manufacturer materials, marketplace reviews, and third-party services have their own content and terms. Their availability or wording is not controlled by Organize Home and does not automatically become this store's policy.
+        - generic [ref=f3e55]:
+          - heading "Intellectual property and acceptable use" [level=2] [ref=f3e56]
+          - paragraph [ref=f3e57]: Do not interfere with the site, attempt unauthorized access, scrape protected areas, impersonate another person, or misuse its content. Brand elements, product photography, descriptions, and third-party marks remain subject to their respective rights.
+        - generic [ref=f3e58]:
+          - heading "Warranty boundary" [level=2] [ref=f3e59]
+          - paragraph [ref=f3e60]:
+            - text: No Organize Home written commercial warranty is active in the preview. Manufacturer coverage applies only when product-specific documentation confirms it. Read the
+            - link "Product warranty information" [ref=f3e61] [cursor=pointer]:
+              - /url: /warranty
+            - text: .
+        - generic [ref=f3e62]:
+          - heading "Rights that cannot be waived" [level=2] [ref=f3e63]
+          - paragraph [ref=f3e64]: Nothing in these development terms excludes or limits consumer rights, remedies, or liabilities that cannot lawfully be excluded. Warranty disclaimers, liability limits, governing law, venue, arbitration, and dispute terms require the verified seller and jurisdiction and are not invented here.
+        - generic [ref=f3e65]:
+          - heading "Changes to these terms" [level=2] [ref=f3e66]
+          - paragraph [ref=f3e67]: Policy changes will be dated and published on this page. Material production changes require a notice process appropriate to the final service. A verified company identity and support contact must be added before these terms govern real transactions.
+  - contentinfo [ref=f3e68]:
+    - generic [ref=f3e69]:
+      - generic [ref=f3e70]:
+        - generic [ref=f3e71]:
+          - paragraph [ref=f3e72]: Less searching. More settling in.
+          - paragraph [ref=f3e73]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f3e74]:
+          - generic [ref=f3e75]: Email address
+          - textbox "Email address" [ref=f3e80]
+          - button "Join the edit" [ref=f3e81] [cursor=pointer]
+      - generic [ref=f3e84]:
+        - generic [ref=f3e85]:
+          - heading "Brand" [level=2] [ref=f3e86]
+          - list [ref=f3e87]:
+            - listitem [ref=f3e88]:
+              - link "Our story" [ref=f3e89] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f3e90]:
+              - link "Selection standards" [ref=f3e91] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f3e92]:
+              - link "Guides" [ref=f3e93] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f3e94]:
+          - heading "Shop" [level=2] [ref=f3e95]
+          - list [ref=f3e96]:
+            - listitem [ref=f3e97]:
+              - link "All products" [ref=f3e98] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f3e99]:
+              - link "Featured" [ref=f3e100] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f3e101]:
+              - link "Top rated" [ref=f3e102] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f3e103]:
+          - heading "Rooms" [level=2] [ref=f3e104]
+          - list [ref=f3e105]:
+            - listitem [ref=f3e106]:
+              - link "Kitchen & Pantry" [ref=f3e107] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f3e108]:
+              - link "Bathroom Storage" [ref=f3e109] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f3e110]:
+              - link "Baskets & Bins" [ref=f3e111] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f3e112]:
+              - link "Office & Desk" [ref=f3e113] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f3e114]:
+              - link "Closet & Entryway" [ref=f3e115] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f3e116]:
+              - link "Garage & Utility" [ref=f3e117] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f3e118]:
+          - heading "Help" [level=2] [ref=f3e119]
+          - list [ref=f3e120]:
+            - listitem [ref=f3e121]:
+              - link "Contact" [ref=f3e122] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=f3e123]:
+              - link "Returns" [ref=f3e124] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f3e125]:
+              - link "Refunds" [ref=f3e126] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f3e127]:
+              - link "Shipping & delivery" [ref=f3e128] [cursor=pointer]:
+                - /url: /shipping
+            - listitem [ref=f3e129]:
+              - link "Order issues" [ref=f3e130] [cursor=pointer]:
+                - /url: /order-issues
+            - listitem [ref=f3e131]:
+              - link "Warranty" [ref=f3e132] [cursor=pointer]:
+                - /url: /warranty
+        - generic [ref=f3e133]:
+          - heading "Legal" [level=2] [ref=f3e134]
+          - list [ref=f3e135]:
+            - listitem [ref=f3e136]:
+              - link "Privacy" [ref=f3e137] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f3e138]:
+              - link "Terms" [ref=f3e139] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f3e140]:
+              - link "Accessibility" [ref=f3e141] [cursor=pointer]:
+                - /url: /accessibility
+            - listitem [ref=f3e142]:
+              - link "Review transparency" [ref=f3e143] [cursor=pointer]:
+                - /url: /review-policy
+            - listitem [ref=f3e144]:
+              - button "Cookie information" [ref=f3e145] [cursor=pointer]
+      - generic [ref=f3e146]:
+        - generic [ref=f3e147]:
+          - link "Organize Home" [ref=f3e148] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f3e149]: Operated by RAMIREZ TRADE LLC
+          - generic [ref=f3e150]:
+            - generic [ref=f3e151]: 5701 Truxtun Ave, Suite 200
+            - generic [ref=f3e152]: Bakersfield, CA 93309
+            - generic [ref=f3e153]: United States
+          - link "support@ramireztrade.com" [ref=f3e154] [cursor=pointer]:
+            - /url: mailto:support@ramireztrade.com
+          - paragraph [ref=f3e155]: © 2026 RAMIREZ TRADE LLC. All rights reserved.
+        - generic [ref=f3e156]:
+          - paragraph [ref=f3e157]: Planned payment methods
+          - list "Planned payment methods" [ref=f3e158]:
+            - listitem [ref=f3e159]:
+              - generic [ref=f3e162]: Visa
+            - listitem [ref=f3e163]:
+              - generic [ref=f3e166]: Mastercard
+            - listitem [ref=f3e167]:
+              - generic [ref=f3e170]: American Express
+            - listitem [ref=f3e171]:
+              - generic [ref=f3e174]: Discover
+            - listitem [ref=f3e175]:
+              - generic [ref=f3e178]: PayPal
+            - listitem [ref=f3e179]:
+              - generic [ref=f3e182]: Apple Pay
+  - alert [ref=f3e183]

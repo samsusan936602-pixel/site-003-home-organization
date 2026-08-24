@@ -1,0 +1,146 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]: Free shipping over $50
+    - generic [ref=f1e5]:
+      - link "Organize Home, home" [ref=f1e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - generic [ref=f1e7]:
+        - button "Search products" [ref=f1e8] [cursor=pointer]
+        - button "Open cart with 0 items" [ref=f1e786] [cursor=pointer]
+        - button "Open menu" [ref=f1e425] [cursor=pointer]
+  - main [ref=f1e18]:
+    - generic [ref=f1e427]:
+      - generic [ref=f1e428]:
+        - navigation "Breadcrumb" [ref=f1e429]:
+          - link "Home" [ref=f1e430] [cursor=pointer]:
+            - /url: /
+          - text: /Shop
+        - generic [ref=f1e431]:
+          - generic [ref=f1e432]:
+            - heading "Results for “velvet hanger”" [level=1] [ref=f1e800]
+            - paragraph [ref=f1e434]: Compare dimensions, photos, and practical fit across the full 120-product catalog.
+          - generic [ref=f1e435]:
+            - text: Sort
+            - combobox "Sort" [ref=f1e436]:
+              - option "Featured" [selected]
+              - 'option "Price: low to high"'
+              - 'option "Price: high to low"'
+              - option "Top rated"
+      - generic "Product categories" [ref=f1e437]:
+        - button "All rooms 120" [pressed] [ref=f1e438] [cursor=pointer]
+        - button "Kitchen & Pantry 20" [ref=f1e439] [cursor=pointer]
+        - button "Bathroom Storage 20" [ref=f1e440] [cursor=pointer]
+        - button "Baskets & Bins 20" [ref=f1e441] [cursor=pointer]
+        - button "Office & Desk 20" [ref=f1e442] [cursor=pointer]
+        - button "Closet & Entryway 20" [ref=f1e443] [cursor=pointer]
+        - button "Garage & Utility 20" [ref=f1e444] [cursor=pointer]
+      - generic [ref=f1e445]:
+        - paragraph [ref=f1e446]: 0 products
+        - button "Clear search" [ref=f1e801] [cursor=pointer]
+      - generic [ref=f1e802]:
+        - heading "No products match this combination." [level=2] [ref=f1e808]
+        - paragraph [ref=f1e809]: Try another room or remove the search term.
+        - link "View all products" [ref=f1e810] [cursor=pointer]:
+          - /url: /shop
+  - contentinfo [ref=f1e253]:
+    - generic [ref=f1e254]:
+      - generic [ref=f1e255]:
+        - generic [ref=f1e256]:
+          - paragraph [ref=f1e257]: Less searching. More settling in.
+          - paragraph [ref=f1e258]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f1e259]:
+          - generic [ref=f1e260]: Email address
+          - textbox "Email address" [ref=f1e265]
+          - button "Join the edit" [ref=f1e266] [cursor=pointer]
+      - generic [ref=f1e269]:
+        - generic [ref=f1e270]:
+          - heading "Brand" [level=2] [ref=f1e271]
+          - list [ref=f1e272]:
+            - listitem [ref=f1e273]:
+              - link "Our story" [ref=f1e274] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f1e275]:
+              - link "Selection standards" [ref=f1e276] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f1e277]:
+              - link "Guides" [ref=f1e278] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f1e279]:
+          - heading "Shop" [level=2] [ref=f1e280]
+          - list [ref=f1e281]:
+            - listitem [ref=f1e282]:
+              - link "All products" [ref=f1e283] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f1e284]:
+              - link "Featured" [ref=f1e285] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f1e286]:
+              - link "Top rated" [ref=f1e287] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f1e288]:
+          - heading "Rooms" [level=2] [ref=f1e289]
+          - list [ref=f1e290]:
+            - listitem [ref=f1e291]:
+              - link "Kitchen & Pantry" [ref=f1e292] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f1e293]:
+              - link "Bathroom Storage" [ref=f1e294] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f1e295]:
+              - link "Baskets & Bins" [ref=f1e296] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f1e297]:
+              - link "Office & Desk" [ref=f1e298] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f1e299]:
+              - link "Closet & Entryway" [ref=f1e300] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f1e301]:
+              - link "Garage & Utility" [ref=f1e302] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f1e303]:
+          - heading "Help" [level=2] [ref=f1e304]
+          - list [ref=f1e305]:
+            - listitem [ref=f1e306]:
+              - link "Returns" [ref=f1e307] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f1e308]:
+              - link "Refunds" [ref=f1e309] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f1e310]:
+              - link "Shipping" [ref=f1e311] [cursor=pointer]:
+                - /url: /terms#shipping
+            - listitem [ref=f1e312]:
+              - link "Your cart" [ref=f1e313] [cursor=pointer]:
+                - /url: /cart
+        - generic [ref=f1e314]:
+          - heading "Legal" [level=2] [ref=f1e315]
+          - list [ref=f1e316]:
+            - listitem [ref=f1e317]:
+              - link "Privacy" [ref=f1e318] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f1e319]:
+              - link "Terms" [ref=f1e320] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f1e321]:
+              - button "Cookie choices" [ref=f1e322] [cursor=pointer]
+      - generic [ref=f1e323]:
+        - generic [ref=f1e324]:
+          - link "Organize Home" [ref=f1e325] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f1e326]: © 2026 Organize Home. All rights reserved.
+        - generic "Accepted payment methods" [ref=f1e327]:
+          - img "Visa" [ref=f1e328]
+          - img "Mastercard" [ref=f1e331]
+          - img "American Express" [ref=f1e335]:
+            - generic [ref=f1e338]: AMEX
+          - img "Discover" [ref=f1e339]:
+            - generic [ref=f1e341]: DISC
+            - generic [ref=f1e343]: VER
+          - img "PayPal" [ref=f1e344]
+          - img "Apple Pay" [ref=f1e348]:
+            - generic [ref=f1e351]: Pay
+  - alert [ref=f1e408]: “velvet hanger” — Shop | Organize Home

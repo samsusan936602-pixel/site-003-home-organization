@@ -1,0 +1,135 @@
+- generic [active] [ref=f2e1]:
+  - link "Skip to content" [ref=f2e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f2e3]:
+    - generic [ref=f2e4]: Free shipping over $50
+    - generic [ref=f2e5]:
+      - link "Organize Home, home" [ref=f2e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - generic [ref=f2e7]:
+        - button "Search products" [ref=f2e8] [cursor=pointer]
+        - button "Open cart with 0 items" [ref=f2e12] [cursor=pointer]
+        - button "Open menu" [ref=f2e16] [cursor=pointer]
+  - main [ref=f2e18]:
+    - generic [ref=f2e19]:
+      - generic [ref=f2e20]:
+        - navigation "Breadcrumb" [ref=f2e21]:
+          - link "Home" [ref=f2e22] [cursor=pointer]:
+            - /url: /
+          - text: /Shop
+        - generic [ref=f2e23]:
+          - generic [ref=f2e24]:
+            - heading "Results for “velvet”" [level=1] [ref=f2e25]
+            - paragraph [ref=f2e26]: Compare dimensions, photos, and practical fit across the full 120-product catalog.
+          - generic [ref=f2e27]:
+            - text: Sort
+            - combobox "Sort" [ref=f2e28]:
+              - option "Featured" [selected]
+              - 'option "Price: low to high"'
+              - 'option "Price: high to low"'
+              - option "Top rated"
+      - generic "Product categories" [ref=f2e29]:
+        - button "All rooms 120" [pressed] [ref=f2e30] [cursor=pointer]
+      - generic [ref=f2e31]:
+        - paragraph [ref=f2e32]: Checking the catalog…
+        - button "Clear search" [ref=f2e33] [cursor=pointer]
+  - contentinfo [ref=f2e43]:
+    - generic [ref=f2e44]:
+      - generic [ref=f2e45]:
+        - generic [ref=f2e46]:
+          - paragraph [ref=f2e47]: Less searching. More settling in.
+          - paragraph [ref=f2e48]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f2e49]:
+          - generic [ref=f2e50]: Email address
+          - textbox "Email address" [ref=f2e55]
+          - button "Join the edit" [ref=f2e56] [cursor=pointer]
+      - generic [ref=f2e59]:
+        - generic [ref=f2e60]:
+          - heading "Brand" [level=2] [ref=f2e61]
+          - list [ref=f2e62]:
+            - listitem [ref=f2e63]:
+              - link "Our story" [ref=f2e64] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f2e65]:
+              - link "Selection standards" [ref=f2e66] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f2e67]:
+              - link "Guides" [ref=f2e68] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f2e69]:
+          - heading "Shop" [level=2] [ref=f2e70]
+          - list [ref=f2e71]:
+            - listitem [ref=f2e72]:
+              - link "All products" [ref=f2e73] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f2e74]:
+              - link "Featured" [ref=f2e75] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f2e76]:
+              - link "Top rated" [ref=f2e77] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f2e78]:
+          - heading "Rooms" [level=2] [ref=f2e79]
+          - list [ref=f2e80]:
+            - listitem [ref=f2e81]:
+              - link "Kitchen & Pantry" [ref=f2e82] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f2e83]:
+              - link "Bathroom Storage" [ref=f2e84] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f2e85]:
+              - link "Baskets & Bins" [ref=f2e86] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f2e87]:
+              - link "Office & Desk" [ref=f2e88] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f2e89]:
+              - link "Closet & Entryway" [ref=f2e90] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f2e91]:
+              - link "Garage & Utility" [ref=f2e92] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f2e93]:
+          - heading "Help" [level=2] [ref=f2e94]
+          - list [ref=f2e95]:
+            - listitem [ref=f2e96]:
+              - link "Returns" [ref=f2e97] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f2e98]:
+              - link "Refunds" [ref=f2e99] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f2e100]:
+              - link "Shipping" [ref=f2e101] [cursor=pointer]:
+                - /url: /terms#shipping
+            - listitem [ref=f2e102]:
+              - link "Your cart" [ref=f2e103] [cursor=pointer]:
+                - /url: /cart
+        - generic [ref=f2e104]:
+          - heading "Legal" [level=2] [ref=f2e105]
+          - list [ref=f2e106]:
+            - listitem [ref=f2e107]:
+              - link "Privacy" [ref=f2e108] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f2e109]:
+              - link "Terms" [ref=f2e110] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f2e111]:
+              - button "Cookie choices" [ref=f2e112] [cursor=pointer]
+      - generic [ref=f2e113]:
+        - generic [ref=f2e114]:
+          - link "Organize Home" [ref=f2e115] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f2e116]: © 2026 Organize Home. All rights reserved.
+        - generic "Accepted payment methods" [ref=f2e117]:
+          - img "Visa" [ref=f2e118]
+          - img "Mastercard" [ref=f2e121]
+          - img "American Express" [ref=f2e125]:
+            - generic [ref=f2e128]: AMEX
+          - img "Discover" [ref=f2e129]:
+            - generic [ref=f2e131]: DISC
+            - generic [ref=f2e133]: VER
+          - img "PayPal" [ref=f2e134]
+          - img "Apple Pay" [ref=f2e138]:
+            - generic [ref=f2e141]: Pay
+  - alert [ref=f2e142]

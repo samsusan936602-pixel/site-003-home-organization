@@ -1,0 +1,162 @@
+- generic [active] [ref=f19e1]:
+  - link "Skip to content" [ref=f19e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f19e3]:
+    - generic [ref=f19e4]: Planned free shipping over $50
+    - generic [ref=f19e5]:
+      - link "Organize Home, home" [ref=f19e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - navigation "Room categories" [ref=f19e7]:
+        - link "Kitchen & Pantry" [ref=f19e8] [cursor=pointer]:
+          - /url: /shop?cat=kitchen
+        - link "Bathroom Storage" [ref=f19e9] [cursor=pointer]:
+          - /url: /shop?cat=bathroom
+        - link "Baskets & Bins" [ref=f19e10] [cursor=pointer]:
+          - /url: /shop?cat=storage
+        - link "Office & Desk" [ref=f19e11] [cursor=pointer]:
+          - /url: /shop?cat=office
+        - link "Closet & Entryway" [ref=f19e12] [cursor=pointer]:
+          - /url: /shop?cat=closet
+        - link "Garage & Utility" [ref=f19e13] [cursor=pointer]:
+          - /url: /shop?cat=garage
+      - generic [ref=f19e14]:
+        - button "Search products" [ref=f19e15] [cursor=pointer]
+        - link "Account" [ref=f19e19] [cursor=pointer]:
+          - /url: /account
+        - button "Open cart with 0 items" [ref=f19e23] [cursor=pointer]
+  - main [ref=f19e27]:
+    - generic [ref=f19e28]:
+      - generic [ref=f19e29]:
+        - paragraph [ref=f19e30]: Transparency
+        - heading "How review sourcing works" [level=1] [ref=f19e31]
+        - paragraph [ref=f19e32]: The current catalog has no Organize Home customer orders. Public review summaries are therefore labeled according to the external source where the experience was recorded.
+        - paragraph [ref=f19e33]: Last reviewed July 23, 2026 · Development policy pending pre-launch legal and operational review
+      - generic [ref=f19e34]:
+        - generic [ref=f19e35]:
+          - heading "Verified on source marketplace" [level=2] [ref=f19e36]
+          - paragraph [ref=f19e37]: This label means the original marketplace marked the reviewer as a verified purchaser. It does not mean the reviewer purchased from Organize Home, and it is not an Organize Home verification program.
+        - generic [ref=f19e38]:
+          - heading "A selected promotional subset" [level=2] [ref=f19e39]
+          - paragraph [ref=f19e40]: The three homepage testimonials are a selected promotional subset of traceable external reviews, not all reviews submitted for those products and not a statistically representative sample. Product pages publish only reviews that meet the current traceability rules.
+        - generic [ref=f19e41]:
+          - heading "Summaries and source records" [level=2] [ref=f19e42]
+          - paragraph [ref=f19e43]: Review text may be shortened into a faithful summary for space and clarity without changing the reviewer's expressed experience. The external review URL, product mapping, and capture record remain in the internal source audit manifest and are not exposed through the public products API.
+        - generic [ref=f19e44]:
+          - heading "No incentives from Organize Home" [level=2] [ref=f19e45]
+          - paragraph [ref=f19e46]: Organize Home did not pay, discount, gift, or otherwise reward the displayed reviewers. If a future review has a material connection or incentive, that relationship must be displayed clearly beside the review.
+        - generic [ref=f19e47]:
+          - heading "Future first-party reviews" [level=2] [ref=f19e48]
+          - paragraph [ref=f19e49]: Collecting Organize Home customer reviews will require real orders, a moderation policy that treats positive and negative sentiment consistently, disclosure controls, reporting tools, and a process for suspected fraud. None is active in this preview.
+  - contentinfo [ref=f19e50]:
+    - generic [ref=f19e51]:
+      - generic [ref=f19e52]:
+        - generic [ref=f19e53]:
+          - paragraph [ref=f19e54]: Less searching. More settling in.
+          - paragraph [ref=f19e55]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f19e56]:
+          - generic [ref=f19e57]: Email address
+          - textbox "Email address" [ref=f19e62]
+          - button "Join the edit" [ref=f19e63] [cursor=pointer]
+      - generic [ref=f19e66]:
+        - generic [ref=f19e67]:
+          - heading "Brand" [level=2] [ref=f19e68]
+          - list [ref=f19e69]:
+            - listitem [ref=f19e70]:
+              - link "Our story" [ref=f19e71] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f19e72]:
+              - link "Selection standards" [ref=f19e73] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f19e74]:
+              - link "Guides" [ref=f19e75] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f19e76]:
+          - heading "Shop" [level=2] [ref=f19e77]
+          - list [ref=f19e78]:
+            - listitem [ref=f19e79]:
+              - link "All products" [ref=f19e80] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f19e81]:
+              - link "Featured" [ref=f19e82] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f19e83]:
+              - link "Top rated" [ref=f19e84] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f19e85]:
+          - heading "Rooms" [level=2] [ref=f19e86]
+          - list [ref=f19e87]:
+            - listitem [ref=f19e88]:
+              - link "Kitchen & Pantry" [ref=f19e89] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f19e90]:
+              - link "Bathroom Storage" [ref=f19e91] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f19e92]:
+              - link "Baskets & Bins" [ref=f19e93] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f19e94]:
+              - link "Office & Desk" [ref=f19e95] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f19e96]:
+              - link "Closet & Entryway" [ref=f19e97] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f19e98]:
+              - link "Garage & Utility" [ref=f19e99] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f19e100]:
+          - heading "Help" [level=2] [ref=f19e101]
+          - list [ref=f19e102]:
+            - listitem [ref=f19e103]:
+              - link "Returns" [ref=f19e104] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f19e105]:
+              - link "Refunds" [ref=f19e106] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f19e107]:
+              - link "Shipping & delivery" [ref=f19e108] [cursor=pointer]:
+                - /url: /shipping
+            - listitem [ref=f19e109]:
+              - link "Order issues" [ref=f19e110] [cursor=pointer]:
+                - /url: /order-issues
+            - listitem [ref=f19e111]:
+              - link "Warranty" [ref=f19e112] [cursor=pointer]:
+                - /url: /warranty
+        - generic [ref=f19e113]:
+          - heading "Legal" [level=2] [ref=f19e114]
+          - list [ref=f19e115]:
+            - listitem [ref=f19e116]:
+              - link "Privacy" [ref=f19e117] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f19e118]:
+              - link "Terms" [ref=f19e119] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f19e120]:
+              - link "Accessibility" [ref=f19e121] [cursor=pointer]:
+                - /url: /accessibility
+            - listitem [ref=f19e122]:
+              - link "Review transparency" [ref=f19e123] [cursor=pointer]:
+                - /url: /review-policy
+            - listitem [ref=f19e124]:
+              - button "Cookie information" [ref=f19e125] [cursor=pointer]
+      - generic [ref=f19e126]:
+        - generic [ref=f19e127]:
+          - link "Organize Home" [ref=f19e128] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f19e129]: © 2026 Organize Home. All rights reserved.
+        - generic [ref=f19e130]:
+          - paragraph [ref=f19e131]: Planned payment methods
+          - list "Planned payment methods" [ref=f19e132]:
+            - listitem [ref=f19e133]:
+              - generic [ref=f19e136]: Visa
+            - listitem [ref=f19e137]:
+              - generic [ref=f19e140]: Mastercard
+            - listitem [ref=f19e141]:
+              - generic [ref=f19e144]: American Express
+            - listitem [ref=f19e145]:
+              - generic [ref=f19e148]: Discover
+            - listitem [ref=f19e149]:
+              - generic [ref=f19e152]: PayPal
+            - listitem [ref=f19e153]:
+              - generic [ref=f19e156]: Apple Pay
+  - alert [ref=f19e157]

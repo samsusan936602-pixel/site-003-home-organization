@@ -1,0 +1,48 @@
+{
+  "category": "home-organization",
+  "keywords": [
+    "storage bins",
+    "closet organizers",
+    "desk organizers",
+    "pantry containers",
+    "drawer dividers",
+    "wall hooks"
+  ],
+  "discoveredAt": "2026-07-18T18:37:12.919Z",
+  "count": 4,
+  "sources": [
+    {
+      "id": "src-1",
+      "url": "https://www.containerstore.com",
+      "keyword": "storage bins",
+      "score": 19.8,
+      "type": "generic",
+      "robotsAllowed": true
+    },
+    {
+      "id": "src-2",
+      "url": "https://www.thesill.com",
+      "keyword": "storage bins",
+      "score": 19.8,
+      "type": "generic",
+      "robotsAllowed": true
+    },
+    {
+      "id": "src-3",
+      "url": "https://www.westelm.com",
+      "keyword": "storage bins",
+      "score": 19.8,
+      "type": "generic",
+      "robotsAllowed": false
+    },
+    {
+      "id": "src-4",
+      "url": "https://www.yamazakihome.com",
+      "keyword": "storage bins",
+      "score": 19.8,
+      "type": "generic",
+      "robotsAllowed": true
+    }
+  ],
+  "policy": "no-auth-required (LESSONS_LEARNED.md: 免授权直抓，可抓即上)"
+}

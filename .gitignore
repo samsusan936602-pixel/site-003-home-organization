@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Local environment and deployment state
+.env
+.env.*
+!.env.example
+.vercel/
+
+# Generated logs, reports, and browser artifacts
+*.log
+*.err.log
+output/
+playwright-report/
+test-results/
+
+# TypeScript and tooling caches
+*.tsbuildinfo
+.eslintcache
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

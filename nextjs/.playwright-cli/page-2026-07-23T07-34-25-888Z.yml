@@ -1,0 +1,157 @@
+- generic [active] [ref=f10e1]:
+  - link "Skip to content" [ref=f10e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f10e3]:
+    - generic [ref=f10e4]: Planned free shipping over $50
+    - generic [ref=f10e5]:
+      - link "Organize Home, home" [ref=f10e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - navigation "Room categories" [ref=f10e7]:
+        - link "Kitchen & Pantry" [ref=f10e8] [cursor=pointer]:
+          - /url: /shop?cat=kitchen
+        - link "Bathroom Storage" [ref=f10e9] [cursor=pointer]:
+          - /url: /shop?cat=bathroom
+        - link "Baskets & Bins" [ref=f10e10] [cursor=pointer]:
+          - /url: /shop?cat=storage
+        - link "Office & Desk" [ref=f10e11] [cursor=pointer]:
+          - /url: /shop?cat=office
+        - link "Closet & Entryway" [ref=f10e12] [cursor=pointer]:
+          - /url: /shop?cat=closet
+        - link "Garage & Utility" [ref=f10e13] [cursor=pointer]:
+          - /url: /shop?cat=garage
+      - generic [ref=f10e14]:
+        - button "Search products" [ref=f10e15] [cursor=pointer]
+        - link "Account" [ref=f10e19] [cursor=pointer]:
+          - /url: /account
+        - button "Open cart with 0 items" [ref=f10e23] [cursor=pointer]
+  - main [ref=f10e27]:
+    - generic [ref=f10e28]:
+      - generic [ref=f10e29]:
+        - paragraph [ref=f10e30]: Store policy
+        - heading "Refund policy" [level=1] [ref=f10e31]
+        - paragraph [ref=f10e32]: A refund follows an approved return or a documented order problem. The return-request deadline, eligibility review, and payment processing are separate stages.
+        - paragraph [ref=f10e33]: Last reviewed July 23, 2026 · Development policy pending pre-launch legal and operational review
+      - generic [ref=f10e34]:
+        - generic [ref=f10e35]:
+          - heading "Return window and approval" [level=2] [ref=f10e36]
+          - paragraph [ref=f10e37]: Starting a return request within 7 calendar days after delivery does not automatically approve the return or determine when a refund will be issued.
+        - generic [ref=f10e38]:
+          - heading "Refund review" [level=2] [ref=f10e39]
+          - paragraph [ref=f10e40]: After an eligible return is received and inspected, the customer will be notified whether the refund is approved. Original-order details, the stated reason, and the item condition are used for that review.
+        - generic [ref=f10e41]:
+          - heading "Where a refund goes" [level=2] [ref=f10e42]
+          - paragraph [ref=f10e43]: An approved refund is intended for the original payment method. Processing targets and bank posting expectations will be verified with the production payment provider before launch.
+        - generic [ref=f10e44]:
+          - heading "Shipping charges" [level=2] [ref=f10e45]
+          - paragraph [ref=f10e46]: Whether original or return shipping is refundable depends on the reason for return and the final commercial policy. Defective or incorrect items will not be treated the same as a change-of-mind return.
+        - generic [ref=f10e47]:
+          - heading "Before requesting a refund" [level=2] [ref=f10e48]
+          - paragraph [ref=f10e49]:
+            - text: Follow the steps on the
+            - link "Returns page" [ref=f10e50] [cursor=pointer]:
+              - /url: /returns
+            - text: . A verified support channel and order lookup process must be added before this storefront accepts real purchases.
+  - contentinfo [ref=f10e51]:
+    - generic [ref=f10e52]:
+      - generic [ref=f10e53]:
+        - generic [ref=f10e54]:
+          - paragraph [ref=f10e55]: Less searching. More settling in.
+          - paragraph [ref=f10e56]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f10e57]:
+          - generic [ref=f10e58]: Email address
+          - textbox "Email address" [ref=f10e63]
+          - button "Join the edit" [ref=f10e64] [cursor=pointer]
+      - generic [ref=f10e67]:
+        - generic [ref=f10e68]:
+          - heading "Brand" [level=2] [ref=f10e69]
+          - list [ref=f10e70]:
+            - listitem [ref=f10e71]:
+              - link "Our story" [ref=f10e72] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f10e73]:
+              - link "Selection standards" [ref=f10e74] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f10e75]:
+              - link "Guides" [ref=f10e76] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f10e77]:
+          - heading "Shop" [level=2] [ref=f10e78]
+          - list [ref=f10e79]:
+            - listitem [ref=f10e80]:
+              - link "All products" [ref=f10e81] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f10e82]:
+              - link "Featured" [ref=f10e83] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f10e84]:
+              - link "Top rated" [ref=f10e85] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f10e86]:
+          - heading "Rooms" [level=2] [ref=f10e87]
+          - list [ref=f10e88]:
+            - listitem [ref=f10e89]:
+              - link "Kitchen & Pantry" [ref=f10e90] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f10e91]:
+              - link "Bathroom Storage" [ref=f10e92] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f10e93]:
+              - link "Baskets & Bins" [ref=f10e94] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f10e95]:
+              - link "Office & Desk" [ref=f10e96] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f10e97]:
+              - link "Closet & Entryway" [ref=f10e98] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f10e99]:
+              - link "Garage & Utility" [ref=f10e100] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f10e101]:
+          - heading "Help" [level=2] [ref=f10e102]
+          - list [ref=f10e103]:
+            - listitem [ref=f10e104]:
+              - link "Returns" [ref=f10e105] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f10e106]:
+              - link "Refunds" [ref=f10e107] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f10e108]:
+              - link "Shipping" [ref=f10e109] [cursor=pointer]:
+                - /url: /terms#shipping
+            - listitem [ref=f10e110]:
+              - link "Your cart" [ref=f10e111] [cursor=pointer]:
+                - /url: /cart
+        - generic [ref=f10e112]:
+          - heading "Legal" [level=2] [ref=f10e113]
+          - list [ref=f10e114]:
+            - listitem [ref=f10e115]:
+              - link "Privacy" [ref=f10e116] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f10e117]:
+              - link "Terms" [ref=f10e118] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f10e119]:
+              - button "Cookie choices" [ref=f10e120] [cursor=pointer]
+      - generic [ref=f10e121]:
+        - generic [ref=f10e122]:
+          - link "Organize Home" [ref=f10e123] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f10e124]: © 2026 Organize Home. All rights reserved.
+        - generic [ref=f10e125]:
+          - paragraph [ref=f10e126]: Planned payment methods
+          - list "Planned payment methods" [ref=f10e127]:
+            - listitem [ref=f10e128]:
+              - generic [ref=f10e131]: Visa
+            - listitem [ref=f10e132]:
+              - generic [ref=f10e135]: Mastercard
+            - listitem [ref=f10e136]:
+              - generic [ref=f10e139]: American Express
+            - listitem [ref=f10e140]:
+              - generic [ref=f10e143]: Discover
+            - listitem [ref=f10e144]:
+              - generic [ref=f10e147]: PayPal
+            - listitem [ref=f10e148]:
+              - generic [ref=f10e151]: Apple Pay
+  - alert [ref=f10e152]

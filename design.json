@@ -1,0 +1,30 @@
+{
+  "category": "Home Organization & Storage",
+  "mood": "tidy",
+  "palette": {
+    "name": "Pure White",
+    "tokens": {
+      "--paper": "#FAFAFA",
+      "--ink": "#1A1A1A",
+      "--primary": "#212121",
+      "--accent": "#757575",
+      "--lavender": "#F5F5F5",
+      "--peach": "#EEEEEE",
+      "--chartreuse": "#E0E0E0",
+      "--surface": "#FFFFFF",
+      "--surface-elevated": "#F5F5F5",
+      "--border": "#EEEEEE",
+      "--glow": "rgba(33,33,33,0.08)",
+      "--glow-strong": "rgba(33,33,33,0.18)"
+    }
+  },
+  "fonts": {
+    "display": "Space Grotesk",
+    "body": "Inter",
+    "axes": "wght"
+  },
+  "layout": "grid-showcase",
+  "navMode": "sidebar",
+  "cardStyle": "minimal",
+  "spacing": "standard"
+}

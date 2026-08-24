@@ -1,0 +1,187 @@
+- generic [active] [ref=f14e1]:
+  - link "Skip to content" [ref=f14e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f14e3]:
+    - generic [ref=f14e4]: Planned free shipping over $50
+    - generic [ref=f14e5]:
+      - link "Organize Home, home" [ref=f14e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - navigation "Room categories" [ref=f14e7]:
+        - link "Kitchen & Pantry" [ref=f14e8] [cursor=pointer]:
+          - /url: /shop?cat=kitchen
+        - link "Bathroom Storage" [ref=f14e9] [cursor=pointer]:
+          - /url: /shop?cat=bathroom
+        - link "Baskets & Bins" [ref=f14e10] [cursor=pointer]:
+          - /url: /shop?cat=storage
+        - link "Office & Desk" [ref=f14e11] [cursor=pointer]:
+          - /url: /shop?cat=office
+        - link "Closet & Entryway" [ref=f14e12] [cursor=pointer]:
+          - /url: /shop?cat=closet
+        - link "Garage & Utility" [ref=f14e13] [cursor=pointer]:
+          - /url: /shop?cat=garage
+      - generic [ref=f14e14]:
+        - button "Search products" [ref=f14e15] [cursor=pointer]
+        - link "Account" [ref=f14e19] [cursor=pointer]:
+          - /url: /account
+        - button "Open cart with 0 items" [ref=f14e23] [cursor=pointer]
+  - main [ref=f14e27]:
+    - generic [ref=f14e28]:
+      - generic [ref=f14e29]:
+        - paragraph [ref=f14e30]: Store policy
+        - heading "Privacy policy" [level=1] [ref=f14e31]
+        - paragraph [ref=f14e32]: This development storefront minimizes data collection and does not yet accept real account registrations, orders, newsletter subscriptions, or payments.
+        - paragraph [ref=f14e33]: Last reviewed July 23, 2026 · Development policy pending pre-launch legal and operational review
+      - generic [ref=f14e34]:
+        - generic [ref=f14e35]:
+          - heading "Data inventory" [level=2] [ref=f14e36]
+          - paragraph [ref=f14e37]: The preview stores a cookie-information preference in local browser storage. Cart selections live in application memory. Product and category requests reach the site's own API routes. A production host may create ordinary technical logs such as IP address, request time, browser details, and requested path.
+        - generic [ref=f14e38]:
+          - heading "Information entered in demos" [level=2] [ref=f14e39]
+          - paragraph [ref=f14e40]: The Account and Checkout pages are interface prototypes. Their forms do not send credentials, shipping details, or payment details to an Organize Home server. The Newsletter form provides local feedback and does not store the address. Do not enter sensitive information during development testing.
+        - generic [ref=f14e41]:
+          - heading "How information is used" [level=2] [ref=f14e42]
+          - paragraph [ref=f14e43]: The local preference prevents the information banner from reopening on every visit. In-memory cart state supports the cart interface. API requests deliver catalog data. Production infrastructure logs, if enabled, must be limited to security, reliability, debugging, and abuse prevention under a documented retention schedule.
+        - generic [ref=f14e44]:
+          - heading "Sharing and sale" [level=2] [ref=f14e45]
+          - paragraph [ref=f14e46]: The preview does not sell or share personal information for cross-context behavioral advertising and does not run optional analytics or advertising profiles. Production processors for hosting, payments, fulfillment, support, email, fraud prevention, and analytics must be identified here before those services are connected.
+        - generic [ref=f14e47]:
+          - heading "Retention" [level=2] [ref=f14e48]
+          - paragraph [ref=f14e49]: The local preference remains until site data is cleared. Cart selections remain only in the current application state. Production log, account, order, support, marketing, and legal-retention periods are not active and must be set by data category before launch.
+        - generic [ref=f14e50]:
+          - heading "Security" [level=2] [ref=f14e51]
+          - paragraph [ref=f14e52]: No internet transmission or storage system can be guaranteed completely secure. Production safeguards, access controls, incident response, payment-provider boundaries, and vendor review must be documented after the final services are selected.
+        - generic [ref=f14e53]:
+          - heading "Children" [level=2] [ref=f14e54]
+          - paragraph [ref=f14e55]: The preview is not directed to children and does not knowingly collect children's personal information through an account or order flow. The production age threshold and process for addressing a verified child-data request require legal review.
+        - generic [ref=f14e56]:
+          - heading "Browser signals" [level=2] [ref=f14e57]
+          - paragraph [ref=f14e58]: Because optional analytics and advertising are inactive, the preview does not create a targeted-ad profile in response to Do Not Track or Global Privacy Control signals. If production tracking is added, signal handling and the Cookie information control must be updated together.
+        - generic [ref=f14e59]:
+          - heading "State privacy rights" [level=2] [ref=f14e60]
+          - paragraph [ref=f14e61]: Access, correction, deletion, portability, appeal, and opt-out rights vary by jurisdiction and business applicability. A verified privacy contact, identity-verification method, authorized-agent process, and response workflow must be published before real personal information is collected.
+        - generic [ref=f14e62]:
+          - heading "Policy changes and contact" [level=2] [ref=f14e63]
+          - paragraph [ref=f14e64]: Material changes will be dated and described on this page. A production privacy contact and mailing address will be added only after verified company details are supplied; no contact identity is invented for the preview.
+  - contentinfo [ref=f14e65]:
+    - generic [ref=f14e66]:
+      - generic [ref=f14e67]:
+        - generic [ref=f14e68]:
+          - paragraph [ref=f14e69]: Less searching. More settling in.
+          - paragraph [ref=f14e70]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f14e71]:
+          - generic [ref=f14e72]: Email address
+          - textbox "Email address" [ref=f14e77]
+          - button "Join the edit" [ref=f14e78] [cursor=pointer]
+      - generic [ref=f14e81]:
+        - generic [ref=f14e82]:
+          - heading "Brand" [level=2] [ref=f14e83]
+          - list [ref=f14e84]:
+            - listitem [ref=f14e85]:
+              - link "Our story" [ref=f14e86] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f14e87]:
+              - link "Selection standards" [ref=f14e88] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f14e89]:
+              - link "Guides" [ref=f14e90] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f14e91]:
+          - heading "Shop" [level=2] [ref=f14e92]
+          - list [ref=f14e93]:
+            - listitem [ref=f14e94]:
+              - link "All products" [ref=f14e95] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f14e96]:
+              - link "Featured" [ref=f14e97] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f14e98]:
+              - link "Top rated" [ref=f14e99] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f14e100]:
+          - heading "Rooms" [level=2] [ref=f14e101]
+          - list [ref=f14e102]:
+            - listitem [ref=f14e103]:
+              - link "Kitchen & Pantry" [ref=f14e104] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f14e105]:
+              - link "Bathroom Storage" [ref=f14e106] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f14e107]:
+              - link "Baskets & Bins" [ref=f14e108] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f14e109]:
+              - link "Office & Desk" [ref=f14e110] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f14e111]:
+              - link "Closet & Entryway" [ref=f14e112] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f14e113]:
+              - link "Garage & Utility" [ref=f14e114] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f14e115]:
+          - heading "Help" [level=2] [ref=f14e116]
+          - list [ref=f14e117]:
+            - listitem [ref=f14e118]:
+              - link "Returns" [ref=f14e119] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f14e120]:
+              - link "Refunds" [ref=f14e121] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f14e122]:
+              - link "Shipping & delivery" [ref=f14e123] [cursor=pointer]:
+                - /url: /shipping
+            - listitem [ref=f14e124]:
+              - link "Order issues" [ref=f14e125] [cursor=pointer]:
+                - /url: /order-issues
+            - listitem [ref=f14e126]:
+              - link "Warranty" [ref=f14e127] [cursor=pointer]:
+                - /url: /warranty
+        - generic [ref=f14e128]:
+          - heading "Legal" [level=2] [ref=f14e129]
+          - list [ref=f14e130]:
+            - listitem [ref=f14e131]:
+              - link "Privacy" [ref=f14e132] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f14e133]:
+              - link "Terms" [ref=f14e134] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f14e135]:
+              - link "Accessibility" [ref=f14e136] [cursor=pointer]:
+                - /url: /accessibility
+            - listitem [ref=f14e137]:
+              - link "Review transparency" [ref=f14e138] [cursor=pointer]:
+                - /url: /review-policy
+            - listitem [ref=f14e139]:
+              - button "Cookie information" [expanded] [ref=f14e140] [cursor=pointer]
+      - generic [ref=f14e141]:
+        - generic [ref=f14e142]:
+          - link "Organize Home" [ref=f14e143] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f14e144]: © 2026 Organize Home. All rights reserved.
+        - generic [ref=f14e145]:
+          - paragraph [ref=f14e146]: Planned payment methods
+          - list "Planned payment methods" [ref=f14e147]:
+            - listitem [ref=f14e148]:
+              - generic [ref=f14e151]: Visa
+            - listitem [ref=f14e152]:
+              - generic [ref=f14e155]: Mastercard
+            - listitem [ref=f14e156]:
+              - generic [ref=f14e159]: American Express
+            - listitem [ref=f14e160]:
+              - generic [ref=f14e163]: Discover
+            - listitem [ref=f14e164]:
+              - generic [ref=f14e167]: PayPal
+            - listitem [ref=f14e168]:
+              - generic [ref=f14e171]: Apple Pay
+  - complementary "Cookie preferences" [ref=f14e172]:
+    - generic [ref=f14e176]:
+      - heading "Cookies in this preview" [level=2] [ref=f14e177]
+      - paragraph [ref=f14e178]: This preview stores one necessary preference in local browser storage so this notice stays dismissed. Optional analytics are not active in this preview.
+      - paragraph [ref=f14e179]:
+        - text: Read the
+        - link "Privacy policy" [ref=f14e180] [cursor=pointer]:
+          - /url: /privacy
+        - text: for the current data inventory and launch requirements.
+      - button "Save necessary-only setting" [ref=f14e182] [cursor=pointer]
+  - alert [ref=f14e183]

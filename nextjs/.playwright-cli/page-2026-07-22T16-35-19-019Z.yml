@@ -1,0 +1,255 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]: Free shipping over $50
+    - generic [ref=f1e5]:
+      - link "Organize Home, home" [ref=f1e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - generic [ref=f1e7]:
+        - button "Search products" [ref=f1e8] [cursor=pointer]
+        - button "Open cart with 0 items" [ref=f1e12] [cursor=pointer]
+        - button "Open menu" [ref=f1e16] [cursor=pointer]
+  - main [ref=f1e18]:
+    - generic [ref=f1e19]:
+      - region [ref=f1e20]:
+        - generic [ref=f1e21]:
+          - generic [ref=f1e22]:
+            - paragraph [ref=f1e23]: Storage that earns its space
+            - heading "Make room for the way you live." [level=1] [ref=f1e24]
+            - paragraph [ref=f1e25]: 120 storage tools checked for clear dimensions, usable photos, and a real place in one of six rooms.
+            - generic [ref=f1e26]:
+              - button "Shop all 120" [ref=f1e27] [cursor=pointer]
+              - link "See how we choose" [ref=f1e30] [cursor=pointer]:
+                - /url: /about
+            - link "Scroll to explore" [ref=f1e31] [cursor=pointer]:
+              - /url: "#trust"
+          - img "MagicTrack™ Spice Turntable shown in the source listing's product-use photograph" [ref=f1e37]
+      - region "Trust Bar" [ref=f1e39]:
+        - generic [ref=f1e40]:
+          - generic [ref=f1e41]:
+            - heading "Free shipping over $50" [level=2] [ref=f1e47]
+            - paragraph [ref=f1e48]: Threshold applies at checkout.
+          - generic [ref=f1e49]:
+            - heading "Secure checkout" [level=2] [ref=f1e53]
+            - paragraph [ref=f1e54]: Checkout details are protected.
+          - generic [ref=f1e55]:
+            - heading "30-day returns" [level=2] [ref=f1e59]
+            - paragraph [ref=f1e60]: Review the return steps before buying.
+          - generic [ref=f1e61]:
+            - heading "120 listings reviewed" [level=2] [ref=f1e66]
+            - paragraph [ref=f1e67]: Images, dimensions, and source retained.
+      - region [ref=f1e68]:
+        - generic [ref=f1e69]:
+          - paragraph [ref=f1e70]: Category Tiles
+          - heading "Start with the room that asks the most of you." [level=2] [ref=f1e71]
+        - generic [ref=f1e72]:
+          - link [ref=f1e74] [cursor=pointer]:
+            - /url: /shop?cat=kitchen
+            - img "MagicTrack™ Spice Turntable shown in the source listing's product-use photograph" [ref=f1e75]
+            - generic [ref=f1e77]:
+              - heading "Kitchen & Pantry" [level=3] [ref=f1e83]
+              - paragraph [ref=f1e84]: Reduce counter noise and make pantry staples easier to see.
+          - link [ref=f1e86] [cursor=pointer]:
+            - /url: /shop?cat=bathroom
+            - img "Rolling Bathroom Organizer - Steel shown in the source listing's product-use photograph" [ref=f1e87]
+            - generic [ref=f1e89]:
+              - heading "Bathroom Storage" [level=3] [ref=f1e94]
+              - paragraph [ref=f1e95]: Give compact vanities, showers, and towels a clearer place.
+          - link [ref=f1e97] [cursor=pointer]:
+            - /url: /shop?cat=closet
+            - img "Shoe Organizer & Bench (18\" H) - Steel + Wood shown in the source listing's product-use photograph" [ref=f1e98]
+            - generic [ref=f1e100]:
+              - heading "Closet & Entryway" [level=3] [ref=f1e105]
+              - paragraph [ref=f1e106]: Set up a calmer landing zone for shoes, clothes, and daily carry.
+          - link [ref=f1e108] [cursor=pointer]:
+            - /url: /shop?cat=garage
+            - img "12-Drawer Pegboard Bin Cabinet - 10-10-112B shown in the source listing's product-use photograph" [ref=f1e109]
+            - generic [ref=f1e111]:
+              - heading "Garage & Utility" [level=3] [ref=f1e115]
+              - paragraph [ref=f1e116]: Keep tools and utility supplies visible, reachable, and off the floor.
+      - region [ref=f1e117]:
+        - generic [ref=f1e118]:
+          - paragraph [ref=f1e119]: Featured Products
+          - heading "Four useful places to begin." [level=2] [ref=f1e120]
+          - paragraph [ref=f1e121]: Selected from all six rooms, with source records and two usable product images retained.
+          - generic [ref=f1e123]:
+            - generic [ref=f1e124]:
+              - generic "Loading product" [ref=f1e125]
+              - generic "Loading product" [ref=f1e126]
+              - generic "Loading product" [ref=f1e127]
+              - generic "Loading product" [ref=f1e128]
+            - link "View all 120" [ref=f1e130] [cursor=pointer]:
+              - /url: /shop
+      - region [ref=f1e131]:
+        - generic [ref=f1e132]:
+          - paragraph [ref=f1e133]: Guides
+          - heading "Measure once. Make the next reset easier." [level=2] [ref=f1e134]
+        - generic [ref=f1e135]:
+          - link "4 min read Measure a cabinet before you buy another bin Read the guide" [ref=f1e137] [cursor=pointer]:
+            - /url: /guides#measure-a-cabinet
+            - generic [ref=f1e138]: 4 min read
+            - heading "Measure a cabinet before you buy another bin" [level=3] [ref=f1e139]
+            - generic [ref=f1e140]: Read the guide
+          - link "5 min read The 20-minute bathroom reset Read the guide" [ref=f1e144] [cursor=pointer]:
+            - /url: /guides#bathroom-reset
+            - generic [ref=f1e145]: 5 min read
+            - heading "The 20-minute bathroom reset" [level=3] [ref=f1e146]
+            - generic [ref=f1e147]: Read the guide
+          - link "6 min read Build a garage drop zone that stays usable Read the guide" [ref=f1e151] [cursor=pointer]:
+            - /url: /guides#garage-drop-zone
+            - generic [ref=f1e152]: 6 min read
+            - heading "Build a garage drop zone that stays usable" [level=3] [ref=f1e153]
+            - generic [ref=f1e154]: Read the guide
+      - region [ref=f1e157]:
+        - generic [ref=f1e158]:
+          - paragraph [ref=f1e159]: Brand Proof
+          - heading "The listing has to help you decide." [level=2] [ref=f1e160]
+          - generic [ref=f1e161]:
+            - generic [ref=f1e162]:
+              - heading "Dimensions before adjectives" [level=3] [ref=f1e169]
+              - paragraph [ref=f1e170]: We keep measurable specifications and reject vague descriptions that cannot establish fit.
+            - generic [ref=f1e171]:
+              - heading "Two usable images minimum" [level=3] [ref=f1e177]
+              - paragraph [ref=f1e178]: Every product needs more than one clear view from the same source listing.
+            - generic [ref=f1e179]:
+              - heading "Source page retained" [level=3] [ref=f1e183]
+              - paragraph [ref=f1e184]: An internal audit record connects every product to the page used for review.
+      - region [ref=f1e185]:
+        - img "Storage products arranged in a practical home setting" [ref=f1e187]
+        - generic [ref=f1e188]:
+          - paragraph [ref=f1e189]: Brand Story
+          - heading "We cut the list before asking you to browse it." [level=2] [ref=f1e190]
+          - generic [ref=f1e191]:
+            - paragraph [ref=f1e192]: The first pass held 223 listings from four Shopify stores. The rooms were uneven, and garage products often lacked enough useful image and specification detail.
+            - paragraph [ref=f1e193]: We rebuilt the catalog across six rooms and three source types. Each room now holds 20 products with enough information to make a practical comparison.
+          - link "Read our selection notes" [ref=f1e194] [cursor=pointer]:
+            - /url: /about
+      - region [ref=f1e197]:
+        - generic [ref=f1e198]:
+          - paragraph [ref=f1e199]: Reviews
+          - heading "Notes tied to real product pages." [level=2] [ref=f1e200]
+          - generic [ref=f1e201]:
+            - article [ref=f1e202]:
+              - generic "5 out of 5 stars" [ref=f1e203]
+              - paragraph [ref=f1e214]: “Ashley found the six cubes quick to unfold, steady once the base inserts were in place, and better built than expected at the price.”
+              - generic [ref=f1e215]:
+                - paragraph [ref=f1e216]: Ashley Weigel
+                - paragraph [ref=f1e217]: United States · Verified purchase
+                - link "Basics Collapsible Fabric Storage Cubes Organizer with Handles, Sturdy Storage Bins for Organization, 10.5\" x 10.5\" x" [ref=f1e218] [cursor=pointer]:
+                  - /url: /product/oh-2ed9e32e2c6b
+            - article [ref=f1e219]:
+              - generic "5 out of 5 stars" [ref=f1e220]
+              - paragraph [ref=f1e231]: “Constance highlighted the sturdy, easy-clean bamboo and said the adjustable dividers made utensils simpler to sort and reach.”
+              - generic [ref=f1e232]:
+                - paragraph [ref=f1e233]: Constance Miller
+                - paragraph [ref=f1e234]: United States · Verified purchase
+                - link "ROYAL CRAFT WOOD Luxury Bamboo Kitchen Drawer Organizer - Silverware Organizer, Utensil Holder & Cutlery Tray Drawer Dividers" [ref=f1e235] [cursor=pointer]:
+                  - /url: /product/oh-426694c8ad52
+            - article [ref=f1e236]:
+              - generic "5 out of 5 stars" [ref=f1e237]
+              - paragraph [ref=f1e248]: “Emily said the slim velvet profile stopped garments from slipping and created noticeably more usable closet space, while the hooks still felt durable.”
+              - generic [ref=f1e249]:
+                - paragraph [ref=f1e250]: Emily Nicole
+                - paragraph [ref=f1e251]: United States · Verified purchase
+                - link "Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers for Closet Organization, Black/Silver, 30-Pack" [ref=f1e252] [cursor=pointer]:
+                  - /url: /product/oh-8c6f3b600ec7
+  - contentinfo [ref=f1e253]:
+    - generic [ref=f1e254]:
+      - generic [ref=f1e255]:
+        - generic [ref=f1e256]:
+          - paragraph [ref=f1e257]: Less searching. More settling in.
+          - paragraph [ref=f1e258]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f1e259]:
+          - generic [ref=f1e260]: Email address
+          - textbox "Email address" [ref=f1e265]
+          - button "Join the edit" [ref=f1e266] [cursor=pointer]
+      - generic [ref=f1e269]:
+        - generic [ref=f1e270]:
+          - heading "Brand" [level=2] [ref=f1e271]
+          - list [ref=f1e272]:
+            - listitem [ref=f1e273]:
+              - link "Our story" [ref=f1e274] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f1e275]:
+              - link "Selection standards" [ref=f1e276] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f1e277]:
+              - link "Guides" [ref=f1e278] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f1e279]:
+          - heading "Shop" [level=2] [ref=f1e280]
+          - list [ref=f1e281]:
+            - listitem [ref=f1e282]:
+              - link "All products" [ref=f1e283] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f1e284]:
+              - link "Featured" [ref=f1e285] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f1e286]:
+              - link "Top rated" [ref=f1e287] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f1e288]:
+          - heading "Rooms" [level=2] [ref=f1e289]
+          - list [ref=f1e290]:
+            - listitem [ref=f1e291]:
+              - link "Kitchen & Pantry" [ref=f1e292] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f1e293]:
+              - link "Bathroom Storage" [ref=f1e294] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f1e295]:
+              - link "Baskets & Bins" [ref=f1e296] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f1e297]:
+              - link "Office & Desk" [ref=f1e298] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f1e299]:
+              - link "Closet & Entryway" [ref=f1e300] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f1e301]:
+              - link "Garage & Utility" [ref=f1e302] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f1e303]:
+          - heading "Help" [level=2] [ref=f1e304]
+          - list [ref=f1e305]:
+            - listitem [ref=f1e306]:
+              - link "Returns" [ref=f1e307] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f1e308]:
+              - link "Refunds" [ref=f1e309] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f1e310]:
+              - link "Shipping" [ref=f1e311] [cursor=pointer]:
+                - /url: /terms#shipping
+            - listitem [ref=f1e312]:
+              - link "Your cart" [ref=f1e313] [cursor=pointer]:
+                - /url: /cart
+        - generic [ref=f1e314]:
+          - heading "Legal" [level=2] [ref=f1e315]
+          - list [ref=f1e316]:
+            - listitem [ref=f1e317]:
+              - link "Privacy" [ref=f1e318] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f1e319]:
+              - link "Terms" [ref=f1e320] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f1e321]:
+              - button "Cookie choices" [ref=f1e322] [cursor=pointer]
+      - generic [ref=f1e323]:
+        - generic [ref=f1e324]:
+          - link "Organize Home" [ref=f1e325] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f1e326]: © 2026 Organize Home. All rights reserved.
+        - generic "Accepted payment methods" [ref=f1e327]:
+          - img "Visa" [ref=f1e328]
+          - img "Mastercard" [ref=f1e331]
+          - img "American Express" [ref=f1e335]:
+            - generic [ref=f1e338]: AMEX
+          - img "Discover" [ref=f1e339]:
+            - generic [ref=f1e341]: DISC
+            - generic [ref=f1e343]: VER
+          - img "PayPal" [ref=f1e344]
+          - img "Apple Pay" [ref=f1e348]:
+            - generic [ref=f1e351]: Pay

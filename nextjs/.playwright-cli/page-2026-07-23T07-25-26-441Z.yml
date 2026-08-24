@@ -1,0 +1,159 @@
+- generic [active] [ref=f5e1]:
+  - link "Skip to content" [ref=f5e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f5e3]:
+    - generic [ref=f5e4]: Planned free shipping over $50
+    - generic [ref=f5e5]:
+      - link "Organize Home, home" [ref=f5e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - navigation "Room categories" [ref=f5e7]:
+        - link "Kitchen & Pantry" [ref=f5e8] [cursor=pointer]:
+          - /url: /shop?cat=kitchen
+        - link "Bathroom Storage" [ref=f5e9] [cursor=pointer]:
+          - /url: /shop?cat=bathroom
+        - link "Baskets & Bins" [ref=f5e10] [cursor=pointer]:
+          - /url: /shop?cat=storage
+        - link "Office & Desk" [ref=f5e11] [cursor=pointer]:
+          - /url: /shop?cat=office
+        - link "Closet & Entryway" [ref=f5e12] [cursor=pointer]:
+          - /url: /shop?cat=closet
+        - link "Garage & Utility" [ref=f5e13] [cursor=pointer]:
+          - /url: /shop?cat=garage
+      - generic [ref=f5e14]:
+        - button "Search products" [ref=f5e15] [cursor=pointer]
+        - link "Account" [ref=f5e19] [cursor=pointer]:
+          - /url: /account
+        - button "Open cart with 0 items" [ref=f5e23] [cursor=pointer]
+  - main [ref=f5e27]:
+    - generic [ref=f5e28]:
+      - generic [ref=f5e29]:
+        - paragraph [ref=f5e30]: Store policy
+        - heading "Terms of use" [level=1] [ref=f5e31]
+        - paragraph [ref=f5e32]: These development terms describe the current catalog experience. Commercial terms require verified company, payment, support, and fulfillment details before launch.
+        - paragraph [ref=f5e33]: Last reviewed July 23, 2026 · Development policy pending pre-launch legal and operational review
+      - generic [ref=f5e34]:
+        - generic [ref=f5e35]:
+          - heading "Current service boundary" [level=2] [ref=f5e36]
+          - paragraph [ref=f5e37]: The website currently presents a static product catalog, a cart interface, an account prototype, and a checkout prototype. It does not accept real orders, payments, newsletter subscriptions, or account registrations.
+        - generic [ref=f5e38]:
+          - heading "Product information" [level=2] [ref=f5e39]
+          - paragraph [ref=f5e40]: Prices are dated snapshots from retained source pages, not a promise of live source pricing or inventory. Images, descriptions, dimensions, and materials aid comparison and must be checked again before production sales begin.
+        - generic [ref=f5e41]:
+          - heading "Shipping" [level=2] [ref=f5e42]
+          - paragraph [ref=f5e43]: The interface displays a planned free-shipping threshold. Destinations, carriers, dispatch and delivery windows, exclusions, delay notices, and fulfillment responsibility remain subject to pre-launch operational and legal review.
+        - generic [ref=f5e44]:
+          - heading "Returns and refunds" [level=2] [ref=f5e45]
+          - paragraph [ref=f5e46]:
+            - text: The planned return-request window is 7 calendar days after delivery. Read the separate
+            - link "Returns process" [ref=f5e47] [cursor=pointer]:
+              - /url: /returns
+            - text: and
+            - link "Refund policy" [ref=f5e48] [cursor=pointer]:
+              - /url: /refund
+            - text: ; neither page overrides rights that may apply under governing law.
+        - generic [ref=f5e49]:
+          - heading "Acceptable use" [level=2] [ref=f5e50]
+          - paragraph [ref=f5e51]: Do not interfere with the site, attempt unauthorized access, or misuse its content. Product photography and third-party marks remain subject to their respective rights.
+  - contentinfo [ref=f5e52]:
+    - generic [ref=f5e53]:
+      - generic [ref=f5e54]:
+        - generic [ref=f5e55]:
+          - paragraph [ref=f5e56]: Less searching. More settling in.
+          - paragraph [ref=f5e57]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f5e58]:
+          - generic [ref=f5e59]: Email address
+          - textbox "Email address" [ref=f5e64]
+          - button "Join the edit" [ref=f5e65] [cursor=pointer]
+      - generic [ref=f5e68]:
+        - generic [ref=f5e69]:
+          - heading "Brand" [level=2] [ref=f5e70]
+          - list [ref=f5e71]:
+            - listitem [ref=f5e72]:
+              - link "Our story" [ref=f5e73] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f5e74]:
+              - link "Selection standards" [ref=f5e75] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f5e76]:
+              - link "Guides" [ref=f5e77] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f5e78]:
+          - heading "Shop" [level=2] [ref=f5e79]
+          - list [ref=f5e80]:
+            - listitem [ref=f5e81]:
+              - link "All products" [ref=f5e82] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f5e83]:
+              - link "Featured" [ref=f5e84] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f5e85]:
+              - link "Top rated" [ref=f5e86] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f5e87]:
+          - heading "Rooms" [level=2] [ref=f5e88]
+          - list [ref=f5e89]:
+            - listitem [ref=f5e90]:
+              - link "Kitchen & Pantry" [ref=f5e91] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f5e92]:
+              - link "Bathroom Storage" [ref=f5e93] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f5e94]:
+              - link "Baskets & Bins" [ref=f5e95] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f5e96]:
+              - link "Office & Desk" [ref=f5e97] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f5e98]:
+              - link "Closet & Entryway" [ref=f5e99] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f5e100]:
+              - link "Garage & Utility" [ref=f5e101] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f5e102]:
+          - heading "Help" [level=2] [ref=f5e103]
+          - list [ref=f5e104]:
+            - listitem [ref=f5e105]:
+              - link "Returns" [ref=f5e106] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f5e107]:
+              - link "Refunds" [ref=f5e108] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f5e109]:
+              - link "Shipping" [ref=f5e110] [cursor=pointer]:
+                - /url: /terms#shipping
+            - listitem [ref=f5e111]:
+              - link "Your cart" [ref=f5e112] [cursor=pointer]:
+                - /url: /cart
+        - generic [ref=f5e113]:
+          - heading "Legal" [level=2] [ref=f5e114]
+          - list [ref=f5e115]:
+            - listitem [ref=f5e116]:
+              - link "Privacy" [ref=f5e117] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f5e118]:
+              - link "Terms" [ref=f5e119] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f5e120]:
+              - button "Cookie choices" [ref=f5e121] [cursor=pointer]
+      - generic [ref=f5e122]:
+        - generic [ref=f5e123]:
+          - link "Organize Home" [ref=f5e124] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f5e125]: © 2026 Organize Home. All rights reserved.
+        - generic [ref=f5e126]:
+          - paragraph [ref=f5e127]: Planned payment methods
+          - list "Planned payment methods" [ref=f5e128]:
+            - listitem [ref=f5e129]:
+              - generic [ref=f5e132]: Visa
+            - listitem [ref=f5e133]:
+              - generic [ref=f5e136]: Mastercard
+            - listitem [ref=f5e137]:
+              - generic [ref=f5e140]: American Express
+            - listitem [ref=f5e141]:
+              - generic [ref=f5e144]: Discover
+            - listitem [ref=f5e145]:
+              - generic [ref=f5e148]: PayPal
+            - listitem [ref=f5e149]:
+              - generic [ref=f5e152]: Apple Pay

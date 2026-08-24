@@ -1,0 +1,182 @@
+- generic [active] [ref=f4e1]:
+  - link "Skip to content" [ref=f4e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f4e3]:
+    - generic [ref=f4e4]: Planned free shipping over $50
+    - generic [ref=f4e5]:
+      - link "Organize Home, home" [ref=f4e6] [cursor=pointer]:
+        - /url: /
+        - text: Organize Home
+      - generic [ref=f4e7]:
+        - button "Search products" [ref=f4e8] [cursor=pointer]
+        - button "Open cart with 0 items" [ref=f4e12] [cursor=pointer]
+        - button "Open menu" [ref=f4e16] [cursor=pointer]
+  - main [ref=f4e18]:
+    - generic [ref=f4e19]:
+      - generic [ref=f4e20]:
+        - paragraph [ref=f4e21]: Store policy
+        - heading "Privacy policy" [level=1] [ref=f4e22]
+        - paragraph [ref=f4e23]: This development storefront minimizes data collection and does not yet accept real account registrations, orders, newsletter subscriptions, or payments.
+        - paragraph [ref=f4e24]: Last reviewed August 3, 2026 · Development policy pending pre-launch legal and operational review
+      - generic [ref=f4e25]:
+        - generic [ref=f4e26]:
+          - heading "Data inventory" [level=2] [ref=f4e27]
+          - paragraph [ref=f4e28]: The preview stores a cookie-information preference in local browser storage. Cart selections live in application memory. Product and category requests reach the site's own API routes. A production host may create ordinary technical logs such as IP address, request time, browser details, and requested path.
+        - generic [ref=f4e29]:
+          - heading "Information entered in demos" [level=2] [ref=f4e30]
+          - paragraph [ref=f4e31]: The Account and Checkout pages are interface prototypes. Their forms do not send credentials, shipping details, or payment details to an Organize Home server. The Newsletter form provides local feedback and does not store the address. Do not enter sensitive information during development testing.
+        - generic [ref=f4e32]:
+          - heading "How information is used" [level=2] [ref=f4e33]
+          - paragraph [ref=f4e34]: The local preference prevents the information banner from reopening on every visit. In-memory cart state supports the cart interface. API requests deliver catalog data. Production infrastructure logs, if enabled, must be limited to security, reliability, debugging, and abuse prevention under a documented retention schedule.
+        - generic [ref=f4e35]:
+          - heading "Sharing and sale" [level=2] [ref=f4e36]
+          - paragraph [ref=f4e37]: The preview does not sell or share personal information for cross-context behavioral advertising and does not run optional analytics or advertising profiles. Production processors for hosting, payments, fulfillment, support, email, fraud prevention, and analytics must be identified here before those services are connected.
+        - generic [ref=f4e38]:
+          - heading "Retention" [level=2] [ref=f4e39]
+          - paragraph [ref=f4e40]: The local preference remains until site data is cleared. Cart selections remain only in the current application state. Production log, account, order, support, marketing, and legal-retention periods are not active and must be set by data category before launch.
+        - generic [ref=f4e41]:
+          - heading "Security" [level=2] [ref=f4e42]
+          - paragraph [ref=f4e43]: No internet transmission or storage system can be guaranteed completely secure. Production safeguards, access controls, incident response, payment-provider boundaries, and vendor review must be documented after the final services are selected.
+        - generic [ref=f4e44]:
+          - heading "Children" [level=2] [ref=f4e45]
+          - paragraph [ref=f4e46]: The preview is not directed to children and does not knowingly collect children's personal information through an account or order flow. The production age threshold and process for addressing a verified child-data request require legal review.
+        - generic [ref=f4e47]:
+          - heading "Browser signals" [level=2] [ref=f4e48]
+          - paragraph [ref=f4e49]: Because optional analytics and advertising are inactive, the preview does not create a targeted-ad profile in response to Do Not Track or Global Privacy Control signals. If production tracking is added, signal handling and the Cookie information control must be updated together.
+        - generic [ref=f4e50]:
+          - heading "State privacy rights" [level=2] [ref=f4e51]
+          - paragraph [ref=f4e52]: Access, correction, deletion, portability, appeal, and opt-out rights vary by jurisdiction and business applicability. A verified privacy contact, identity-verification method, authorized-agent process, and response workflow must be published before real personal information is collected.
+        - generic [ref=f4e53]:
+          - heading "Policy changes and contact" [level=2] [ref=f4e54]
+          - paragraph [ref=f4e55]:
+            - text: This website is operated by RAMIREZ TRADE LLC. Privacy and support requests may be sent to
+            - link "support@ramireztrade.com" [ref=f4e56] [cursor=pointer]:
+              - /url: mailto:support@ramireztrade.com
+            - text: .
+          - generic [ref=f4e57]:
+            - generic [ref=f4e58]: 5701 Truxtun Ave, Suite 200
+            - generic [ref=f4e59]: Bakersfield, CA 93309
+            - generic [ref=f4e60]: United States
+          - paragraph [ref=f4e61]: Material changes will be dated and described on this page.
+  - contentinfo [ref=f4e62]:
+    - generic [ref=f4e63]:
+      - generic [ref=f4e64]:
+        - generic [ref=f4e65]:
+          - paragraph [ref=f4e66]: Less searching. More settling in.
+          - paragraph [ref=f4e67]: Useful room edits, measuring notes, and selected storage ideas. Occasional and practical.
+        - generic [ref=f4e68]:
+          - generic [ref=f4e69]: Email address
+          - textbox "Email address" [ref=f4e74]
+          - button "Join the edit" [ref=f4e75] [cursor=pointer]
+      - generic [ref=f4e78]:
+        - generic [ref=f4e79]:
+          - heading "Brand" [level=2] [ref=f4e80]
+          - list [ref=f4e81]:
+            - listitem [ref=f4e82]:
+              - link "Our story" [ref=f4e83] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=f4e84]:
+              - link "Selection standards" [ref=f4e85] [cursor=pointer]:
+                - /url: /about#standards
+            - listitem [ref=f4e86]:
+              - link "Guides" [ref=f4e87] [cursor=pointer]:
+                - /url: /guides
+        - generic [ref=f4e88]:
+          - heading "Shop" [level=2] [ref=f4e89]
+          - list [ref=f4e90]:
+            - listitem [ref=f4e91]:
+              - link "All products" [ref=f4e92] [cursor=pointer]:
+                - /url: /shop
+            - listitem [ref=f4e93]:
+              - link "Featured" [ref=f4e94] [cursor=pointer]:
+                - /url: /shop?sort=featured
+            - listitem [ref=f4e95]:
+              - link "Top rated" [ref=f4e96] [cursor=pointer]:
+                - /url: /shop?sort=rating
+        - generic [ref=f4e97]:
+          - heading "Rooms" [level=2] [ref=f4e98]
+          - list [ref=f4e99]:
+            - listitem [ref=f4e100]:
+              - link "Kitchen & Pantry" [ref=f4e101] [cursor=pointer]:
+                - /url: /shop?cat=kitchen
+            - listitem [ref=f4e102]:
+              - link "Bathroom Storage" [ref=f4e103] [cursor=pointer]:
+                - /url: /shop?cat=bathroom
+            - listitem [ref=f4e104]:
+              - link "Baskets & Bins" [ref=f4e105] [cursor=pointer]:
+                - /url: /shop?cat=storage
+            - listitem [ref=f4e106]:
+              - link "Office & Desk" [ref=f4e107] [cursor=pointer]:
+                - /url: /shop?cat=office
+            - listitem [ref=f4e108]:
+              - link "Closet & Entryway" [ref=f4e109] [cursor=pointer]:
+                - /url: /shop?cat=closet
+            - listitem [ref=f4e110]:
+              - link "Garage & Utility" [ref=f4e111] [cursor=pointer]:
+                - /url: /shop?cat=garage
+        - generic [ref=f4e112]:
+          - heading "Help" [level=2] [ref=f4e113]
+          - list [ref=f4e114]:
+            - listitem [ref=f4e115]:
+              - link "Contact" [ref=f4e116] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=f4e117]:
+              - link "Returns" [ref=f4e118] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f4e119]:
+              - link "Refunds" [ref=f4e120] [cursor=pointer]:
+                - /url: /refund
+            - listitem [ref=f4e121]:
+              - link "Shipping & delivery" [ref=f4e122] [cursor=pointer]:
+                - /url: /shipping
+            - listitem [ref=f4e123]:
+              - link "Order issues" [ref=f4e124] [cursor=pointer]:
+                - /url: /order-issues
+            - listitem [ref=f4e125]:
+              - link "Warranty" [ref=f4e126] [cursor=pointer]:
+                - /url: /warranty
+        - generic [ref=f4e127]:
+          - heading "Legal" [level=2] [ref=f4e128]
+          - list [ref=f4e129]:
+            - listitem [ref=f4e130]:
+              - link "Privacy" [ref=f4e131] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f4e132]:
+              - link "Terms" [ref=f4e133] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f4e134]:
+              - link "Accessibility" [ref=f4e135] [cursor=pointer]:
+                - /url: /accessibility
+            - listitem [ref=f4e136]:
+              - link "Review transparency" [ref=f4e137] [cursor=pointer]:
+                - /url: /review-policy
+            - listitem [ref=f4e138]:
+              - button "Cookie information" [ref=f4e139] [cursor=pointer]
+      - generic [ref=f4e140]:
+        - generic [ref=f4e141]:
+          - link "Organize Home" [ref=f4e142] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f4e143]: Operated by RAMIREZ TRADE LLC
+          - generic [ref=f4e144]:
+            - generic [ref=f4e145]: 5701 Truxtun Ave, Suite 200
+            - generic [ref=f4e146]: Bakersfield, CA 93309
+            - generic [ref=f4e147]: United States
+          - link "support@ramireztrade.com" [ref=f4e148] [cursor=pointer]:
+            - /url: mailto:support@ramireztrade.com
+          - paragraph [ref=f4e149]: © 2026 RAMIREZ TRADE LLC. All rights reserved.
+        - generic [ref=f4e150]:
+          - paragraph [ref=f4e151]: Planned payment methods
+          - list "Planned payment methods" [ref=f4e152]:
+            - listitem [ref=f4e153]:
+              - generic [ref=f4e156]: Visa
+            - listitem [ref=f4e157]:
+              - generic [ref=f4e160]: Mastercard
+            - listitem [ref=f4e161]:
+              - generic [ref=f4e164]: American Express
+            - listitem [ref=f4e165]:
+              - generic [ref=f4e168]: Discover
+            - listitem [ref=f4e169]:
+              - generic [ref=f4e172]: PayPal
+            - listitem [ref=f4e173]:
+              - generic [ref=f4e176]: Apple Pay
+  - alert [ref=f4e177]
