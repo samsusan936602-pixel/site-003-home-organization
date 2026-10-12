@@ -27,3 +27,6 @@ test-results/
 Thumbs.db
 .idea/
 .vscode/
+
+# Local deployment references and credentials retained after cleanup
+DEPLOYMENT-LOCAL/
